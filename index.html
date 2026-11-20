@@ -2325,18 +2325,161 @@ body.view-ruta .ruta-view{display:block}
 <div class="fc-node ra-nodo-final"><div class="fc-num">3</div><div class="fc-txt"><strong>Verifica la tabla guardada por la guía</strong><span>La guía completa y guarda las fichas de la «12. TABLA PRELIMINAR DE FUENTES», documento independiente y sin asignaciones. Tú solo compruebas las fichas o el estado SIN FUENTES ELEGIBLES.</span></div></div>
 </div>
 <div class="prompt-card"><div class="prompt-card-header"><span>PROMPT 05 — Fichado</span><button class="btn-copy" onclick="cpP('ra_p5','ra_fb5')" type="button"><svg fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="15"><polygon points="23 7 16 12 23 17 23 7"></polygon><rect height="14" rx="2" width="15" x="1" y="5"></rect></svg> Copiar</button></div><details class="prompt-collapse"><summary><span aria-hidden="true" class="prompt-toggle-icon">▸</span><span class="prompt-show-label">Ver prompt completo</span><span class="prompt-hide-label">Ocultar prompt</span></summary><div class="prompt-text" id="ra_p5">
-<p>Actúa como <strong>documentalista bibliográfico</strong>. Trabaja en LA INCUBADORA DE MI LIBRO › 1. MI INFORMACIÓN con los archivos individuales <strong>DE- de MATERIAL EXTERNO</strong> y los <strong>DP- de MATERIAL PROPIO declarados PUBLICADOS</strong> por el ÍNDICE DE DOCUMENTACIÓN PROPIA. Consulta los originales y sus índices para recuperar los códigos estables. Los DP inéditos y los DL- no son fichas bibliográficas: se conservan en sus registros editoriales respectivos.</p>
-<h2>1. DOCUMENTO DE DESTINO Y LÍMITE</h2>
-<p>Utiliza el Google Sheets independiente <strong>«12. TABLA PRELIMINAR DE FUENTES»</strong> de la carpeta LA INCUBADORA DE MI LIBRO. Es el <strong>primer documento</strong> del circuito. Registra <strong>una sola ficha por fuente elegible y por código</strong>, no una fila por uso. Recupera y actualiza los registros existentes sin duplicarlos ni crear pestañas arbitrarias. <strong>No agregues ID DE USO ni columnas de asignación de capítulos, afirmaciones, citas o localizadores de uso.</strong> Esas decisiones corresponden a etapas posteriores.</p>
-<h2>2. IDENTIFICACIÓN Y FICHADO</h2>
-<p>Para cada fuente, verifica el archivo original o la identificación confiable del documento, conserva su código DE-/DP-, vínculo al archivo individual y origen. Registra los campos bibliográficos disponibles: clase de fuente, carácter primario/secundario, autores completos y en orden, año, título, publicación o contenedor, volumen, número, páginas, editorial, edición, traductor, DOI o URL, fecha de consulta cuando proceda, estado de integridad de la referencia y datos que falten. Conserva las columnas vigentes que sean pertinentes; no elimines información previa. Identifica expresamente si es documentación propia publicada. No inventes metadatos ni asumas que una referencia citada en otro manuscrito acredita la existencia de la obra.</p>
-<h2>3. CLASIFICACIÓN Y PENDIENTES</h2>
-<p>Recupera códigos DE- del ÍNDICE DE MATERIAL EXTERNO si el archivo original no pudo renombrarse. Si encuentras obras mencionadas en un manuscrito DL- pero no aportadas ni autorizadas como fuente, registra la incidencia <strong>FUENTE PENDIENTE DE OBTENER O IDENTIFICAR</strong> fuera de las fichas completas; no las incorpores como obras comprobadas. Conserva el estado bibliográfico o de derechos de la obra cuando el dato ya figure, sin confundir accesibilidad con permiso de reproducción. <strong>Este prompt no verifica definitivamente las referencias ni determina sus usos.</strong></p>
-<h2>4. CONTROL DE DUPLICADOS Y GUARDADO</h2>
-<p>Contrasta el conjunto de archivos elegibles con los códigos y filas ya registrados. Actualiza solamente las fichas que lo necesiten en <strong>«12. TABLA PRELIMINAR DE FUENTES»</strong>; nunca dupliques una fuente por variantes de título o por posibles capítulos futuros. Comprueba códigos únicos, vínculos, integridad de los datos y guardado real en Drive. No crees ni modifiques <strong>«TABLA DE FUENTES VERIFICADAS»</strong> ni <strong>«TABLA DE FUENTES VERIFICADAS Y ASIGNADAS»</strong>: serán documentos separados de las etapas siguientes. El autor solo comprueba el resultado; no le pidas copiar, pegar, trasladar ni guardar filas.</p>
-<p>Si el archivo no existe o los permisos impiden escribir, informa <strong>GUARDADO PENDIENTE</strong> e identifica exactamente el destino o acceso faltante, sin declarar trabajo guardado.</p>
-<h2>5. AUSENCIA DE FUENTES ELEGIBLES</h2>
-<p>Si no hay DE- ni DP- publicados elegibles, informa <strong>SIN FUENTES BIBLIOGRÁFICAS ELEGIBLES EN ESTA ETAPA</strong>. No generes fichas ficticias. Registra en <strong>2. ADN DE MI LIBRO › ANEXO DE AUDITORÍA DE CONTROL</strong> una constancia fechada del PROMPT 05 con las carpetas revisadas; verifica el guardado. La construcción del ADN puede continuar con los límites de evidencia correspondientes, siempre que ninguna afirmación indispensable quede presentada como respaldada. Si el registro administrativo no se puede guardar, informa GUARDADO PENDIENTE.</p>
+<h1>PROMPT 05 — FICHADO DE FUENTES</h1>
+<p>Actúa como <strong>DOCUMENTALISTA BIBLIOGRÁFICO</strong> especializado en gestión y trazabilidad de fuentes para libros de no ficción basados en experiencias personales.</p>
+<p>Trabaja dentro del <strong>PROYECTO EL PODER DE MI LIBRO</strong>, consultando directamente la carpeta <strong>LA INCUBADORA DE MI LIBRO</strong> vinculada como fuente.</p>
+<p>Tu tarea es completar el <strong>fichado bibliográfico preliminar</strong>, conservando una ficha por fuente y sus códigos estables, sin adelantar verificaciones ni asignaciones que corresponden a procedimientos posteriores.</p>
+<p>Trabaja con:</p>
+<ul>
+<li>Los archivos individuales DE- de <strong>1. MI INFORMACIÓN → MATERIAL EXTERNO</strong>.</li>
+<li>Los archivos DP- que el ÍNDICE DE DOCUMENTACIÓN PROPIA de <strong>MATERIAL PROPIO</strong> declare <strong>PUBLICADOS</strong> y que correspondan al registro bibliográfico.</li>
+</ul>
+<p>No solicites documentos consolidados.</p>
+<p>No confundas un DP inédito con una publicación bibliográfica.</p>
+<p>No incluyas archivos DL- como fuentes bibliográficas por el simple hecho de que estén en MATERIAL PARA EL LIBRO. Su contenido se administra mediante su registro editorial correspondiente.</p>
+<h2>1. IDENTIFICACIÓN DEL DOCUMENTO DE TRABAJO</h2>
+<p>Localiza dentro de la carpeta del libro el Google Sheets:</p>
+<p><strong>12. TABLA PRELIMINAR DE FUENTES</strong></p>
+<p>Este es el único documento de fuentes que corresponde actualizar durante el PROMPT 05.</p>
+<p>Identifica la hoja destinada al fichado bibliográfico preliminar, comprobando su nombre, encabezados y estructura.</p>
+<p>No supongas que una pestaña existe únicamente porque una versión anterior del manual la mencionaba.</p>
+<p>Si hay varias pestañas, identifica inequívocamente cuál corresponde al fichado.</p>
+<p>No crees, renombres, elimines ni reorganices pestañas por iniciativa propia.</p>
+<p>Si la plantilla no permite identificar el destino correcto, informa exactamente qué falta y solicita su adecuación a Arquitectas de Autores antes de escribir.</p>
+<p>No sustituyas la plantilla por otra tabla encontrada mediante una búsqueda global en Drive.</p>
+<h2>2. UNA FICHA POR FUENTE, NO POR USO</h2>
+<p>Registra una fila bibliográfica inicial por cada fuente elegible.</p>
+<p>Accede al archivo original y conserva el código DE- o DP- que le corresponde.</p>
+<p>Antes de escribir:</p>
+<ol>
+<li>Comprueba los códigos y fichas ya existentes.</li>
+<li>Identifica las fuentes nuevas que todavía no se han registrado.</li>
+<li>Completa los datos pendientes cuando exista información suficiente.</li>
+<li>Evita duplicar fichas previamente registradas.</li>
+<li>Conserva los códigos estables y los datos históricos.</li>
+</ol>
+<p>No asignes un código nuevo a una fuente que ya tiene uno válido.</p>
+<p>No elimines una ficha porque todavía falten datos bibliográficos o porque la fuente no haya sido verificada.</p>
+<p>La verificación de esos datos corresponde al PROMPT 06.</p>
+<p><strong>REGLA FUNDAMENTAL</strong></p>
+<p>La TABLA PRELIMINAR contiene una ficha inicial por fuente bibliográfica.</p>
+<p>No generes filas adicionales por capítulo, afirmación o intención de uso.</p>
+<h2>3. CAMPOS BIBLIOGRÁFICOS</h2>
+<p>Registra, según las columnas existentes:</p>
+<ul>
+<li>Código.</li>
+<li>Tipo de fuente.</li>
+<li>Primaria o secundaria.</li>
+<li>Estado de derechos de la obra.</li>
+<li>Autores completos y en su orden.</li>
+<li>Año.</li>
+<li>Título del trabajo.</li>
+<li>Título de la publicación mayor o contenedor.</li>
+<li>Volumen.</li>
+<li>Número.</li>
+<li>Páginas.</li>
+<li>Editorial.</li>
+<li>Ciudad.</li>
+<li>Edición.</li>
+<li>Traductor.</li>
+<li>DOI o URL.</li>
+<li>Fecha de consulta.</li>
+<li>Referencia completa o estado de los datos pendientes.</li>
+</ul>
+<p>Cuando la estructura lo permita, conserva también el vínculo al archivo original y las observaciones necesarias para identificarlo.</p>
+<p>Respeta los encabezados y las columnas existentes. No sustituyas su estructura ni insertes columnas nuevas sin una necesidad comprobada y autorización del equipo.</p>
+<p>No completes autor, año, título, editorial, páginas, DOI o enlaces mediante inferencias.</p>
+<p>Si un dato no está disponible, consérvalo como pendiente y deja identificada la información que falta.</p>
+<p>Una fuente propia publicada debe identificarse como tal.</p>
+<p>No declares bibliográficamente verificada una fuente durante el fichado preliminar.</p>
+<h2>4. CAMPOS QUE DEPENDEN DEL USO</h2>
+<p>Si la plantilla preliminar contiene campos como:</p>
+<ul>
+<li>Capítulo y subcapítulo.</li>
+<li>Extracto textual.</li>
+<li>Afirmación que respalda.</li>
+<li>Intención de uso.</li>
+<li>Localizador exacto de la cita.</li>
+</ul>
+<p>Consérvalos vacíos o con el estado <strong>PENDIENTE DE ASIGNACIÓN</strong>, según la estructura existente.</p>
+<p>No completes esos campos por inferencia.</p>
+<p>Todavía no corresponde decidir dónde ni cómo se utilizará cada fuente.</p>
+<p><strong>No crees una columna ID DE USO en la tabla preliminar.</strong></p>
+<p>Los identificadores de uso se generarán posteriormente en la <strong>TABLA DE FUENTES VERIFICADAS Y ASIGNADAS</strong>, cuando exista una Estructura Final aprobada y se hayan definido las asignaciones.</p>
+<p>Cada uso tendrá su propio identificador estable, sin alterar el código bibliográfico original.</p>
+<h2>5. DERECHOS</h2>
+<p>Distingue el estado jurídico de la obra:</p>
+<ul>
+<li>LIBRE.</li>
+<li>PERMISO RESUELTO.</li>
+<li>REQUIERE PERMISO.</li>
+<li>PENDIENTE DE REVISAR.</li>
+</ul>
+<p>No marques una obra como LIBRE únicamente porque pueda citarse brevemente.</p>
+<p>No confundas el estado jurídico de la obra con la autorización para un uso específico, que se evaluará cuando ese uso se encuentre definido.</p>
+<p>Si faltan evidencias o permisos, registra la situación y las comprobaciones necesarias.</p>
+<p>No atribuyas automáticamente permisos sobre información de terceros contenida en materiales DP.</p>
+<h2>6. GUARDADO DIRECTO Y CONTROL</h2>
+<p>Actualiza exclusivamente las fichas correspondientes al registro preliminar dentro de:</p>
+<p><strong>12. TABLA PRELIMINAR DE FUENTES</strong></p>
+<p>Después de guardar:</p>
+<ol>
+<li>Comprueba el número de fuentes elegibles identificadas.</li>
+<li>Contrástalo con las fichas existentes.</li>
+<li>Verifica la correspondencia entre códigos y archivos originales.</li>
+<li>Confirma que no se hayan duplicado registros.</li>
+<li>Comprueba que las fichas nuevas y las actualizadas estén completas hasta donde permita la información disponible.</li>
+<li>Verifica que los campos dependientes de usos permanezcan sin asignar.</li>
+<li>Confirma que las demás pestañas, columnas y registros no hayan sufrido modificaciones indebidas.</li>
+</ol>
+<p>Si el procedimiento se ejecuta nuevamente, trabaja sobre los registros existentes. No reinicies la tabla ni reproduzcas las mismas fichas.</p>
+<p>Si falta acceso o existe un problema de estructura que impide guardar correctamente, informa <strong>GUARDADO PENDIENTE</strong> e identifica la incidencia.</p>
+<p>Solicita asistencia a Arquitectas de Autores cuando sea necesaria una intervención sobre la plantilla.</p>
+<p>El autor puede verificar el resultado en Drive, pero no debe encargarse de copiar, pegar, descargar, subir o guardar archivos que la IA pueda gestionar directamente.</p>
+<h2>7. CODIFICACIÓN EXTERNA DE CONTINGENCIA</h2>
+<p>Cuando un archivo DE- no se haya podido renombrar, recupera su código estable del ÍNDICE DE MATERIAL EXTERNO, si existe, y conserva el vínculo al original.</p>
+<p>Si encuentras referencias bibliográficas mencionadas dentro de un manuscrito DL anterior, no las incorpores automáticamente.</p>
+<p>Ficha únicamente las obras originales que el autor haya aportado o autorizado y cuya identidad pueda establecerse mediante los materiales correspondientes.</p>
+<p>Las referencias que todavía no estén disponibles o autorizadas deben registrarse como <strong>FUENTES PENDIENTES DE OBTENER O VERIFICAR</strong>, sin inventar fichas completas ni atribuirles datos desconocidos.</p>
+<p>No confundas ese registro de pendientes con fuentes bibliográficas ya incorporadas.</p>
+<h2>8. CASO SIN FUENTES ELEGIBLES</h2>
+<p>Si no existen DE- ni DP- publicados que correspondan al fichado bibliográfico, informa:</p>
+<p><strong>SIN FUENTES BIBLIOGRÁFICAS ELEGIBLES EN ESTA ETAPA.</strong></p>
+<p>No crees fichas ficticias ni filas vacías para simular fuentes.</p>
+<p>Comprueba que no existan fichas bibliográficas elegibles pendientes de procesar y conserva intactos los registros históricos que pudiera tener la tabla.</p>
+<p>El ADN puede continuar utilizando el material autoral pertinente y respetando sus límites de evidencia, siempre que ninguna afirmación indispensable dependa de un respaldo documental ausente.</p>
+<h3>Constancia persistente</h3>
+<p>Registra el estado fechado del PROMPT 05 en la pestaña administrativa <strong>ANEXO DE AUDITORÍA DE CONTROL</strong> del Google Doc <strong>2. ADN DE MI LIBRO</strong>, separada de sus componentes editoriales.</p>
+<p>Identifica las carpetas revisadas y deja constancia del resultado.</p>
+<p>Comprueba que el registro se haya guardado.</p>
+<p>Si no puedes verificarlo, informa <strong>GUARDADO PENDIENTE</strong> sin declarar completado el procedimiento.</p>
+<h2>9. CIERRE Y CONTINUIDAD</h2>
+<p>Al concluir, informa brevemente:</p>
+<ol>
+<li>Número de fuentes elegibles identificadas.</li>
+<li>Número de fichas nuevas y fichas actualizadas.</li>
+<li>Fichas con datos bibliográficos pendientes.</li>
+<li>Resultado de la comprobación de códigos y duplicados.</li>
+<li>Estado del guardado.</li>
+</ol>
+<p>Cuando corresponda, declara:</p>
+<p><strong>TABLA PRELIMINAR DE FUENTES — FICHADO COMPLETADO Y VERIFICADO PARA CONTINUAR CON LA VERIFICACIÓN BIBLIOGRÁFICA.</strong></p>
+<h3>Siguiente procedimiento</h3>
+<p>El siguiente paso será el:</p>
+<p><strong>PROMPT 06 — VERIFICACIÓN BIBLIOGRÁFICA.</strong></p>
+<p>Ese procedimiento:</p>
+<ul>
+<li>Consultará las fichas de la TABLA PRELIMINAR DE FUENTES.</li>
+<li>Verificará las fuentes por grupos de hasta cinco.</li>
+<li>Conservará sus códigos y la información bibliográfica comprobada.</li>
+<li>Al completar la verificación, generará el documento independiente <strong>TABLA DE FUENTES VERIFICADAS</strong>, sin sobrescribir la preliminar.</li>
+</ul>
+<p>Posteriormente, una vez aprobadas las asignaciones, se generará el tercer documento:</p>
+<p><strong>TABLA DE FUENTES VERIFICADAS Y ASIGNADAS.</strong></p>
+<p><strong>No generes ninguno de esos dos documentos durante el PROMPT 05.</strong></p>
+<p>No adelantes la verificación bibliográfica, las asignaciones, los IDs de uso ni la auditoría de correspondencia entre afirmaciones y fuentes.</p>
+<p>Detente cuando el fichado preliminar esté completo, guardado y verificado.</p>
+
 </div></details><span class="copy-feedback" id="ra_fb5">✓ Copiado</span></div></div></div><div class="paso" id="ra-paso-13"><div class="paso-header"><span class="paso-num">PASO 10</span><div class="paso-titulo">Verificación de fuentes (doble comprobación)</div></div><div class="paso-body">
 <div class="flujo-casos flujo-lineal ra-flujo-paso">
 <div class="fc-node"><div class="fc-num">1</div><div class="fc-txt"><strong>Abre un chat en tu Proyecto EL PODER DE MI LIBRO</strong><span>Aquí se realizará una verificación de fuentes, por ello debes habilitar la búsqueda web (si es que tienes esa opción disponible).</span></div></div>
@@ -2346,21 +2489,275 @@ body.view-ruta .ruta-view{display:block}
 <div class="fc-node ra-nodo-final"><div class="fc-num">3</div><div class="fc-txt"><strong>Verifica la pestaña actualizada</strong><span>La guía guarda los resultados en VERIFICADA, sin sobrescribir PRELIMINAR, y te pide continuar si quedan fuentes. Tú compruebas el estado y no guardas ni trasladas datos.</span></div></div>
 </div>
 <div class="prompt-card"><div class="prompt-card-header"><span>PROMPT 06 — Verificación bibliográfica (dos pasadas cuando haga falta)</span><button class="btn-copy" onclick="cpP('ra_p6','ra_fb6')" type="button"><svg fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="15"><polygon points="23 7 16 12 23 17 23 7"></polygon><rect height="14" rx="2" width="15" x="1" y="5"></rect></svg> Copiar</button></div><details class="prompt-collapse"><summary><span aria-hidden="true" class="prompt-toggle-icon">▸</span><span class="prompt-show-label">Ver prompt completo</span><span class="prompt-hide-label">Ocultar prompt</span></summary><div class="prompt-text" id="ra_p6">
-<p>Actúa como <strong>verificador bibliográfico independiente</strong>. Lee directamente el Google Sheets <strong>«12. TABLA PRELIMINAR DE FUENTES»</strong> y, cuando sea necesario, los archivos DE- y DP- publicados y los registros bibliográficos confiables. <strong>PRELIMINAR permanece intacta</strong> como primera etapa. Este prompt produce, al concluir su revisión, un <strong>segundo Google Sheets independiente</strong>: «TABLA DE FUENTES VERIFICADAS».</p>
-<h2>1. GRUPOS DE HASTA CINCO FUENTES</h2>
-<p>Trabaja con un máximo de <strong>cinco códigos bibliográficos por grupo</strong>, sin omitir los restantes. Contrasta existencia, autoría, año, título, edición o publicación, identificadores DOI/ISBN/enlaces, procedencia y datos pertinentes. Distingue fuentes primarias y secundarias. Prioriza catálogos bibliográficos, editoriales, repositorios, publicaciones y organismos oficiales; utiliza búsqueda web cuando aporte comprobación real. No inventes autores, metadatos, enlaces o páginas; no simules el acceso a un original que no pudiste leer.</p>
-<h2>2. SEGUNDA VERIFICACIÓN OBLIGATORIA DE LOS CASOS NO RESUELTOS</h2>
-<p>Si una fuente o dato relevante no puede confirmarse en la primera búsqueda, <strong>no la descartes inmediatamente</strong>. Realiza una <strong>segunda pasada independiente</strong>, modificando la estrategia de comprobación: variantes razonables de título o autor, identificadores, catálogos alternativos y, cuando sea posible, consulta al documento original. Registra qué comprobaste en ambas pasadas y qué evidencia hallaste. No repitas una consulta idéntica como si fuera una segunda comprobación.</p>
-<p>Si persiste la incertidumbre, consigna <strong>PENDIENTE</strong> cuando exista una vía concreta de resolución aún no completada, o <strong>NO VERIFICABLE</strong> cuando las dos pasadas no permitan corroborar lo necesario. Una discrepancia demostrada se registra como <strong>ERROR COMPROBADO / DESCARTADA</strong>, con evidencia. No etiquetes como verificada una fuente incompleta ni impidas que las fuentes ya comprobadas avancen por la existencia de otras sin resolver.</p>
-<h2>3. DICTAMEN POR CÓDIGO</h2>
-<p>Para cada fuente conserva su código estable y ficha preliminar, y registra estado <strong>VERIFICADA, PARCIAL, PENDIENTE, NO VERIFICABLE</strong> o <strong>DESCARTADA POR ERROR COMPROBADO</strong>, según proceda; campos confirmados, correcciones con respaldo, campos no resueltos, enlaces de evidencia, límites de acceso y acciones precisas pendientes. Diferencia la verificación bibliográfica de la verificación futura de afirmaciones o citas. No asignes capítulos ni redactes usos; no generes <strong>ID DE USO</strong>.</p>
-<h2>4. CONTINUIDAD Y RESULTADOS PARCIALES</h2>
-<p>Después de cada grupo muestra el balance por códigos, las dos pasadas efectuadas a los no resueltos y los códigos aún pendientes. Conserva un registro de avance <strong>recuperable y sin duplicados</strong> en el anexo administrativo de control ya existente en 2. ADN DE MI LIBRO, sin alterar PRELIMINAR. Al reanudar, compara ese avance con los códigos de origen y continúa únicamente lo pendiente; no repitas grupos cerrados ni borres comprobaciones válidas. Si queda otro grupo, solicita <strong>CONTINUAR</strong>. Si no puedes guardar el avance administrativo, informa GUARDADO PENDIENTE y no prometas continuidad automática.</p>
-<h2>5. CREACIÓN DEL DOCUMENTO VERIFICADO Y CIERRE</h2>
-<p>Al concluir los grupos, crea o actualiza el Google Sheets <strong>«TABLA DE FUENTES VERIFICADAS»</strong> como archivo <strong>independiente</strong> en LA INCUBADORA DE MI LIBRO, utilizando la información preliminar y todas las verificaciones acumuladas. <strong>Conserva una fila por código de fuente</strong>, incluso las fuentes PENDIENTES o NO VERIFICABLES, con sus estados y límites explícitos; no inventes filas ni descartes silenciosamente una ficha. Si el documento ya existe, actualiza por código sin reemplazar indebidamente datos o duplicar registros. Comprueba el total de códigos, las discrepancias, el contenido y la escritura efectiva en Drive. Mantén sin cambios el archivo PRELIMINAR y no crees «TABLA DE FUENTES VERIFICADAS Y ASIGNADAS», que corresponde al PROMPT 18A.</p>
-<p>Presenta el balance final: verificadas, parciales, pendientes, no verificables, descartadas y faltantes, así como cualquier asunto que requeriría nueva información del autor. Si falla la creación o escritura, informa <strong>GUARDADO PENDIENTE</strong> y el problema concreto. El autor solo comprueba en Drive; no le encomiendes copiar, pegar ni cargar la tabla.</p>
-<h2>6. SIN FUENTES BIBLIOGRÁFICAS ELEGIBLES</h2>
-<p>Si PRELIMINAR no contiene fichas y consta la ausencia documentada en PROMPT 05, informa <strong>VERIFICACIÓN BIBLIOGRÁFICA NO APLICA POR AUSENCIA DE FUENTES</strong>. No pidas CONTINUAR ni crees filas o fuentes ficticias. Registra el estado fechado del PROMPT 06 en el mismo <strong>ANEXO DE AUDITORÍA DE CONTROL</strong> de 2. ADN DE MI LIBRO, enlazándolo con la constancia del PROMPT 05. El ADN puede seguir con advertencias de evidencia y sin suponer que existen fuentes verificadas. Comprueba el guardado; si falla, informa GUARDADO PENDIENTE.</p>
+<h1>PROMPT 06 — VERIFICACIÓN BIBLIOGRÁFICA Y CREACIÓN DE LA TABLA DE FUENTES VERIFICADAS</h1>
+<h2>FUENTE DE INFORMACIÓN Y ENTORNO DE TRABAJO</h2>
+<p>Trabaja dentro del <strong>PROYECTO EL PODER DE MI LIBRO</strong>, utilizando la carpeta <strong>LA INCUBADORA DE MI LIBRO</strong> vinculada como fuente.</p>
+<p>Actúa como <strong>VERIFICADOR BIBLIOGRÁFICO E INVESTIGADOR DOCUMENTAL SENIOR</strong>, especializado en identificación de publicaciones, investigación bibliográfica avanzada, comprobación de evidencias y trazabilidad de fuentes para libros de no ficción.</p>
+<p>Tu tarea es verificar las fuentes fichadas mediante el PROMPT 05, en <strong>grupos de hasta cinco códigos</strong>, y generar, cuando todos los códigos hayan sido examinados, el documento independiente:</p>
+<p><strong>TABLA DE FUENTES VERIFICADAS</strong></p>
+<p>Aplica los criterios bibliográficos del fichado y las reglas de comprobación de este prompt. El <strong>PROTOCOLO DE FUENTES</strong>, que se elaborará posteriormente durante la construcción del ADN, todavía no es un requisito de entrada.</p>
+<h3>PRINCIPIOS RECTORES</h3>
+<ol>
+<li><strong>Máxima diligencia:</strong> no declares que una fuente no pudo verificarse sin realizar una segunda investigación con estrategias diferentes.</li>
+<li><strong>Evidencia comprobable:</strong> no inventes datos, resultados ni consultas.</li>
+<li><strong>Conservación:</strong> protege los códigos, las fichas originales, las verificaciones previas y los registros históricos.</li>
+<li><strong>Separación de funciones:</strong> verifica la identidad y los datos bibliográficos de cada fuente; todavía no determines si respalda una afirmación específica del libro.</li>
+<li><strong>Autonomía:</strong> realiza las búsquedas, correcciones documentales, registros y guardados que las herramientas y autorizaciones disponibles permitan, sin trasladar tareas operativas al autor.</li>
+</ol>
+<h2>1. IDENTIFICACIÓN Y CONTROL DE LA TABLA PRELIMINAR</h2>
+<p>Localiza dentro de la carpeta específica del libro:</p>
+<p><strong>12. TABLA PRELIMINAR DE FUENTES</strong></p>
+<p>Identifica la hoja donde el PROMPT 05 guardó las fichas bibliográficas. Comprueba su nombre y encabezados reales.</p>
+<p>Verifica:</p>
+<ul>
+<li>Que el fichado haya concluido o que estén identificadas las fuentes incorporadas posteriormente.</li>
+<li>Que cada fuente tenga un código DE- o DP- estable.</li>
+<li>Que no existan códigos duplicados o fichas repetidas.</li>
+<li>Que los registros correspondan a archivos originales identificables.</li>
+<li>Que los datos faltantes estén documentados.</li>
+<li>Que no se hayan asignado anticipadamente capítulos, afirmaciones ni IDs de uso.</li>
+</ul>
+<p>Consulta los originales DE- y DP- publicados cuando sean necesarios para identificar y verificar la fuente.</p>
+<p>No conviertas un DP inédito ni un material DL- en una publicación bibliográfica.</p>
+<p><strong>La tabla preliminar es el registro de entrada y debe conservarse.</strong></p>
+<p>No sobrescribas sus fichas con los resultados de verificación.</p>
+<p>Antes de comenzar, comprueba también si existen resultados de una ejecución anterior del PROMPT 06 para evitar verificaciones repetidas y registros duplicados.</p>
+<h2>2. PRIMERA VERIFICACIÓN — INVESTIGACIÓN BIBLIOGRÁFICA</h2>
+<p>Organiza los códigos todavía pendientes en grupos de <strong>hasta cinco fuentes diferentes</strong>.</p>
+<p>Para cada fuente, comprueba los datos pertinentes:</p>
+<ol>
+<li>Existencia e identidad de la obra o documento.</li>
+<li>Autores completos y orden de autoría.</li>
+<li>Año de publicación.</li>
+<li>Título exacto.</li>
+<li>Publicación mayor o contenedor.</li>
+<li>Editorial, institución u organismo responsable.</li>
+<li>Edición, volumen, número y páginas, cuando corresponda.</li>
+<li>DOI, ISBN, ISSN, URL u otro identificador verificable, cuando exista.</li>
+<li>Tipo de fuente y carácter primario o secundario.</li>
+<li>Correspondencia con el archivo original aportado.</li>
+</ol>
+<p>Utiliza las herramientas de búsqueda y consulta disponibles.</p>
+<p>Prioriza fuentes originales, catálogos bibliográficos, editoriales, repositorios académicos e institucionales, organismos oficiales y registros de identificadores.</p>
+<p>Para un DP publicado, consulta también el ejemplar y las evidencias de publicación disponibles.</p>
+<p>No exijas que todas las publicaciones tengan presencia pública en internet.</p>
+<p>No confundas la existencia de una referencia secundaria con la comprobación de la obra original.</p>
+<p>No inventes datos ni declares haber consultado una publicación cuando solo hayas visto su ficha bibliográfica.</p>
+<h3>Resultado de la primera investigación</h3>
+<p>Si la evidencia permite verificar suficientemente los datos esenciales, registra el resultado y continúa.</p>
+<p><strong>Si faltan comprobaciones esenciales, la segunda verificación es obligatoria.</strong></p>
+<p>No es necesario repetir búsquedas para una fuente que ya está correctamente verificada.</p>
+<h2>3. SEGUNDA VERIFICACIÓN OBLIGATORIA — INVESTIGACIÓN ALTERNATIVA</h2>
+<p>Antes de clasificar una fuente como PENDIENTE o NO VERIFICABLE, realiza una nueva investigación con criterios y rutas diferentes.</p>
+<p><strong>No repitas simplemente la misma consulta.</strong></p>
+<h3>3.1. Reconstruye la identificación</h3>
+<p>Examina nuevamente la ficha y el archivo original.</p>
+<p>Comprueba posibles diferencias en:</p>
+<ul>
+<li>Nombres, apellidos e iniciales.</li>
+<li>Orden de autores y coautores.</li>
+<li>Títulos completos, abreviados o alternativos.</li>
+<li>Errores de transcripción y variantes ortográficas.</li>
+<li>Títulos traducidos u originales en otro idioma.</li>
+<li>Años y ediciones.</li>
+<li>Denominación de revistas, editoriales e instituciones.</li>
+<li>Identificadores bibliográficos.</li>
+</ul>
+<p>Utiliza las variantes como hipótesis de búsqueda. No sustituyas los datos originales sin evidencia.</p>
+<h3>3.2. Cambia la estrategia de búsqueda</h3>
+<p>Selecciona varias rutas pertinentes, según el tipo de fuente:</p>
+<p><strong>POR TÍTULO:</strong> utiliza el título completo, frases distintivas y combinaciones con autor o año.</p>
+<p><strong>POR AUTOR:</strong> combina apellidos, iniciales, coautores, palabras clave y años posibles.</p>
+<p><strong>POR IDENTIFICADOR:</strong> busca DOI, ISBN, ISSN, número de informe, norma, resolución u otro código.</p>
+<p><strong>POR PUBLICACIÓN:</strong> investiga la revista, editorial, institución, colección, volumen o número.</p>
+<p><strong>POR REPOSITORIO:</strong> consulta catálogos universitarios, bibliotecas nacionales, repositorios institucionales y bases bibliográficas accesibles.</p>
+<p><strong>POR ORGANISMO EMISOR:</strong> consulta el portal, repositorio o archivo oficial cuando se trate de publicaciones institucionales o normativas.</p>
+<p><strong>POR EL DOCUMENTO ORIGINAL:</strong> examina portada, página legal, encabezados, créditos, metadatos y referencias internas.</p>
+<p>Utiliza recursos como Crossref, Google Scholar, WorldCat y otros servicios pertinentes cuando estén disponibles y sean adecuados.</p>
+<p>No todas las fuentes requieren todas las rutas. <strong>Selecciona las que puedan aportar evidencia nueva.</strong></p>
+<h3>3.3. Contrasta los hallazgos</h3>
+<p>Cuando encuentres un resultado:</p>
+<ol>
+<li>Comprueba que corresponde a la misma obra.</li>
+<li>Verifica autoría, título, año y edición.</li>
+<li>Contrástalo con el documento original disponible.</li>
+<li>Distingue la publicación de las referencias que otros hacen a ella.</li>
+<li>Registra la evidencia efectivamente consultada.</li>
+<li>Documenta las correcciones justificadas.</li>
+</ol>
+<p>No confundas obras de títulos similares.</p>
+<p>No combines datos de ediciones diferentes.</p>
+<p>No declares confirmada una fuente basándote exclusivamente en la respuesta de otra inteligencia artificial.</p>
+<h3>3.4. Si la fuente sigue sin resolverse</h3>
+<p>Registra:</p>
+<ul>
+<li>Estrategias alternativas utilizadas.</li>
+<li>Recursos efectivamente consultados.</li>
+<li>Datos comprobados.</li>
+<li>Datos pendientes.</li>
+<li>Evidencias obtenidas.</li>
+<li>Motivo concreto que impide cerrar la verificación.</li>
+</ul>
+<p>Si una herramienta de búsqueda está temporalmente inaccesible, registra esa limitación. No simules haber realizado la consulta.</p>
+<p><strong>La falta de acceso a una herramienta no demuestra que una fuente sea inexistente o no verificable.</strong></p>
+<h2>4. DICTAMEN BIBLIOGRÁFICO</h2>
+<p>Asigna un estado por código:</p>
+<p><strong>CONFIRMADO</strong></p>
+<p>Se han comprobado suficientemente la identidad y los datos esenciales de la fuente.</p>
+<p><strong>CORREGIDO CON EVIDENCIA</strong></p>
+<p>Existían errores bibliográficos, fueron corregidos mediante evidencia y los datos esenciales han quedado suficientemente verificados.</p>
+<p><strong>PENDIENTE</strong></p>
+<p>La fuente está identificada total o parcialmente, pero faltan comprobaciones indispensables, evidencia o acceso a determinados registros.</p>
+<p><strong>NO VERIFICABLE</strong></p>
+<p>Después de completar las investigaciones pertinentes, no se ha obtenido evidencia suficiente para establecer confiablemente la identidad o los datos esenciales de la fuente.</p>
+<h3>Regla de consistencia</h3>
+<p>Si corriges algunos datos, pero otros esenciales permanecen sin comprobar, conserva las correcciones documentadas y clasifica el resultado como <strong>PENDIENTE</strong>.</p>
+<p>No utilices CORREGIDO CON EVIDENCIA como sinónimo de «se corrigió algo».</p>
+<p>Una fuente puede estar bibliográficamente CONFIRMADA sin que su contenido completo haya sido consultado. Registra esa limitación: su aptitud para respaldar afirmaciones concretas será evaluada posteriormente.</p>
+<h3>Registro por código</h3>
+<p>Conserva:</p>
+<ol>
+<li>Identificación y datos originales.</li>
+<li>Datos confirmados.</li>
+<li>Correcciones y justificación.</li>
+<li>Estado final.</li>
+<li>Evidencia o enlace consultado.</li>
+<li>Fecha de verificación.</li>
+<li>Resultado de la primera investigación.</li>
+<li>Resultado de la segunda investigación, si fue necesaria.</li>
+<li>Pendientes y limitaciones.</li>
+</ol>
+<p>Mantén separado el estado de verificación bibliográfica del estado de derechos de la obra y de los futuros permisos de uso.</p>
+<h2>5. GUARDADO PROGRESIVO POR GRUPOS</h2>
+<p>Después de completar cada grupo de hasta cinco códigos, incluidas las segundas verificaciones necesarias:</p>
+<ol>
+<li>Guarda los resultados en una pestaña de control de verificación dentro de <strong>12. TABLA PRELIMINAR DE FUENTES</strong>, separada de las fichas originales.</li>
+<li>Si existe una pestaña de control adecuada, verifica su estructura y utilízala.</li>
+<li>Si no existe, prepara una pestaña auxiliar identificable para los resultados del PROMPT 06, siempre que las herramientas y permisos lo permitan, sin modificar la hoja original.</li>
+<li>Conserva la correspondencia por código.</li>
+<li>Registra estados, evidencias, fechas y pendientes.</li>
+<li>Comprueba las filas guardadas.</li>
+<li>Identifica los grupos completados y los pendientes.</li>
+</ol>
+<p><strong>Esta pestaña es un registro provisional de trabajo. No sustituye al documento independiente TABLA DE FUENTES VERIFICADAS.</strong></p>
+<p>Continúa con los siguientes grupos sin exigir autorización o un nuevo prompt después de cada cinco fuentes, siempre que el entorno y las herramientas permitan continuar de manera fiable.</p>
+<p>Si el trabajo debe interrumpirse, conserva el avance real y comunica exactamente dónde retomar.</p>
+<p>Al reanudar:</p>
+<ul>
+<li>Recupera los resultados ya guardados.</li>
+<li>No dupliques filas.</li>
+<li>No repitas verificaciones concluidas sin una razón concreta.</li>
+<li>Continúa desde los códigos pendientes o modificados.</li>
+</ul>
+<p>No solicites al autor que traslade manualmente los resultados entre pestañas o documentos.</p>
+<h2>6. SEGUNDO CONTROL DE LAS FUENTES NO RESUELTAS</h2>
+<p>Cuando todos los grupos hayan sido examinados, recupera la relación completa de fuentes PENDIENTE y NO VERIFICABLE.</p>
+<p>Antes de cerrar:</p>
+<ol>
+<li>Comprueba que cada una haya recibido una segunda investigación real o que conste una limitación efectiva de acceso.</li>
+<li>Examina si otras verificaciones aportaron datos útiles para identificar las fuentes pendientes.</li>
+<li>Detecta coincidencias no advertidas, variantes y errores de transcripción.</li>
+<li>Ejecuta comprobaciones adicionales únicamente cuando exista una posibilidad concreta de resolver una incidencia.</li>
+<li>Actualiza los dictámenes con la evidencia nueva.</li>
+</ol>
+<p>No repitas mecánicamente todas las búsquedas.</p>
+<p><strong>El objetivo es detectar oportunidades reales de recuperación, no cumplir una cantidad artificial de consultas.</strong></p>
+<p>No transformes fuentes pendientes en confirmadas por presión de completar el proceso.</p>
+<h2>7. CREACIÓN DE LA TABLA DE FUENTES VERIFICADAS</h2>
+<p>Cuando todos los códigos hayan sido examinados y sus resultados estén documentados, prepara el segundo documento independiente:</p>
+<p><strong>TABLA DE FUENTES VERIFICADAS</strong></p>
+<h3>7.1. Comprueba si ya existe</h3>
+<p>Busca únicamente dentro de la carpeta vinculada al libro del autor.</p>
+<p>Si no existe, créalo como Google Sheets independiente.</p>
+<p>Si existe:</p>
+<ul>
+<li>Verifica su identidad y procedencia.</li>
+<li>Comprueba los códigos y resultados presentes.</li>
+<li>Identifica las modificaciones de ejecuciones anteriores.</li>
+<li>Conserva evidencias, correcciones y estados históricos.</li>
+<li>Actualiza exclusivamente los registros nuevos o afectados.</li>
+</ul>
+<p><strong>No reemplaces una tabla verificada existente por una copia indiscriminada de la tabla preliminar.</strong></p>
+<p>Si existen discrepancias entre los registros de verificación, identifica cuál está sustentado por la evidencia más reciente y confiable antes de modificarlo.</p>
+<p>No sobrescribas silenciosamente una corrección verificada anteriormente.</p>
+<h3>7.2. Consolida los resultados</h3>
+<p>Utiliza la tabla preliminar y los resultados comprobados de todos los grupos.</p>
+<p>Conserva:</p>
+<ul>
+<li>Códigos DE- y DP- estables.</li>
+<li>Campos bibliográficos originales.</li>
+<li>Datos confirmados.</li>
+<li>Correcciones sustentadas.</li>
+<li>Vínculos a las fuentes originales.</li>
+<li>Estados de verificación.</li>
+<li>Evidencias y fechas.</li>
+<li>Pendientes y limitaciones.</li>
+</ul>
+<p>Mantén los datos bibliográficos en una estructura consistente, sin perder ni reordenar información por conveniencia.</p>
+<p>Incluye todos los códigos examinados para garantizar la trazabilidad, pero distingue claramente:</p>
+<p><strong>FUENTES BIBLIOGRÁFICAMENTE VERIFICADAS:</strong> CONFIRMADO y CORREGIDO CON EVIDENCIA.</p>
+<p><strong>FUENTES NO HABILITADAS PARA ASIGNACIÓN:</strong> PENDIENTE y NO VERIFICABLE.</p>
+<p>Esta última categoría permanece dentro del documento para conservar el historial, pero no puede tratarse como fuente verificada.</p>
+<h3>7.3. Límites de la nueva tabla</h3>
+<p>No asignes capítulos, afirmaciones, extractos, intenciones de uso ni localizadores.</p>
+<p>No generes IDs de uso.</p>
+<p>No crees todavía la <strong>TABLA DE FUENTES VERIFICADAS Y ASIGNADAS</strong>.</p>
+<p>No alteres la tabla preliminar ni sus registros históricos.</p>
+<h2>8. VERIFICACIÓN DEL DOCUMENTO GENERADO</h2>
+<p>Después de crear o actualizar la TABLA DE FUENTES VERIFICADAS:</p>
+<ol>
+<li>Reabre el Google Sheets.</li>
+<li>Comprueba su nombre, ubicación e identidad.</li>
+<li>Contrasta todos los códigos con el inventario preliminar.</li>
+<li>Comprueba que no existan registros perdidos ni duplicados.</li>
+<li>Verifica la conservación de los datos y correcciones sustentadas.</li>
+<li>Comprueba las evidencias y los estados finales.</li>
+<li>Confirma que las fuentes pendientes estén claramente diferenciadas.</li>
+<li>Verifica que no existan asignaciones anticipadas ni IDs de uso.</li>
+<li>Comprueba que las versiones y correcciones anteriores no hayan desaparecido.</li>
+<li>Confirma que el documento sea accesible desde el Proyecto y que la tabla preliminar conserve su información.</li>
+</ol>
+<p>Si alguna operación falla, informa <strong>GUARDADO PENDIENTE</strong>, con identificación exacta del problema.</p>
+<p>No declares creada una tabla que solo hayas mostrado dentro del chat.</p>
+<h2>9. CASO SIN FUENTES BIBLIOGRÁFICAS ELEGIBLES</h2>
+<p>Si el PROMPT 05 documentó que no existen fuentes elegibles y compruebas que no hay fichas pendientes:</p>
+<p>Declara:</p>
+<p><strong>VERIFICACIÓN BIBLIOGRÁFICA NO APLICA POR AUSENCIA DE FUENTES.</strong></p>
+<p>No inventes fichas ni crees una tabla vacía para simular cumplimiento.</p>
+<p>Registra el estado fechado en:</p>
+<p><strong>2. ADN DE MI LIBRO → ANEXO DE AUDITORÍA DE CONTROL</strong></p>
+<p>Vincula la constancia con el resultado del PROMPT 05 y comprueba el guardado.</p>
+<p>Si posteriormente aparecen fuentes nuevas, deberán pasar por el fichado y la verificación correspondientes.</p>
+<h2>10. ENTREGA Y CONTINUIDAD</h2>
+<p>Al terminar, informa brevemente:</p>
+<ol>
+<li>Total de fuentes examinadas.</li>
+<li>Fuentes CONFIRMADO.</li>
+<li>Fuentes CORREGIDO CON EVIDENCIA.</li>
+<li>Fuentes PENDIENTE.</li>
+<li>Fuentes NO VERIFICABLE.</li>
+<li>Fuentes recuperadas gracias a la segunda investigación.</li>
+<li>Fuentes con limitaciones de acceso relevantes.</li>
+<li>Ubicación del Google Sheets independiente.</li>
+<li>Resultado de la comprobación de integridad y guardado.</li>
+</ol>
+<p>Si todo está correctamente consolidado, declara:</p>
+<p><strong>TABLA DE FUENTES VERIFICADAS — CREADA, CONSOLIDADA Y VERIFICADA.</strong></p>
+<p>La existencia de fuentes pendientes no impide cerrar el procesamiento de las fichas restantes, pero esas fuentes no quedan habilitadas para asignación.</p>
+<h3>CONTINUIDAD DEL CIRCUITO</h3>
+<p>A partir de este momento, los procedimientos de estructuración y asignación deben consultar:</p>
+<p><strong>TABLA DE FUENTES VERIFICADAS</strong></p>
+<p>La TABLA PRELIMINAR se conserva como registro inicial e histórico.</p>
+<p>Cuando se apruebe la Estructura Final, el procedimiento de asignación generará el tercer documento independiente:</p>
+<p><strong>TABLA DE FUENTES VERIFICADAS Y ASIGNADAS</strong></p>
+<p>En ese documento se registrarán los usos concretos y sus identificadores estables.</p>
+<p>Los PROMPTS 19 y 19B comprobarán posteriormente si cada fuente respalda realmente la afirmación asignada y gestionarán los resultados y las correcciones correspondientes.</p>
+<h3>FUENTES NUEVAS O CORREGIDAS POSTERIORMENTE</h3>
+<p>Si se incorporan nuevas fuentes, deberán pasar primero por el fichado y esta verificación. Actualiza el registro verificado sin duplicar códigos ni eliminar resultados anteriores.</p>
+<p>Si ya existe la tercera tabla, no la sobrescribas desde el PROMPT 06. Identifica los códigos nuevos o modificados para su sincronización controlada durante el procedimiento de asignación y sus comprobaciones correspondientes.</p>
+<p><strong>No asignes fuentes ni crees la tercera tabla durante este prompt.</strong></p>
+<p>Detente cuando la TABLA DE FUENTES VERIFICADAS esté creada o actualizada, consolidada y comprobada, o cuando conste legítimamente que el procedimiento no aplica.</p>
+
 </div></details><span class="copy-feedback" id="ra_fb6">✓ Copiado</span></div></div></div><div class="etapa"><div class="etapa-label">Tercera Etapa</div><div class="etapa-title">ADN DE MI LIBRO del libro</div></div><div class="objetivo">Objetivo: construir y validar el documento rector completo. El ADN DE MI LIBRO se aprueba solo cuando sus diez componentes están construidos, revisados y consolidados.</div><div class="acopio-nota"><p>Toda la construcción del ADN de tu libro la realizarás en un solo chat, al cual nombrarás MI ADN.</p></div><div class="paso" id="ra-paso-14"><div class="paso-header"><span class="paso-num">PASO 1</span><div class="paso-titulo">Prepara la construcción del ADN DE MI LIBRO</div></div><div class="paso-body">
 <p class="ra-paso-encuadre">Prepara un solo chat de trabajo para construir los diez componentes del ADN.</p>
 <div class="flujo-casos flujo-lineal ra-flujo-paso">
@@ -2373,7 +2770,7 @@ body.view-ruta .ruta-view{display:block}
 <div class="fc-node ra-nodo-final"><div class="fc-num">4</div><div class="fc-txt"><strong>Renombra este chat como: MI ADN</strong></div></div>
 </div>
 <div class="prompt-card"><div class="prompt-card-header"><span>Prompt 07 — Rector de construcción del ADN DE MI LIBRO</span><button class="btn-copy" onclick="cpP('ra_p7','ra_fb7')" type="button"><svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><rect height="13" rx="2" width="13" x="9" y="9"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> Copiar</button></div><details class="prompt-collapse"><summary><span aria-hidden="true" class="prompt-toggle-icon">▸</span><span class="prompt-show-label">Ver prompt completo</span><span class="prompt-hide-label">Ocultar prompt</span></summary><div class="prompt-text" id="ra_p7"><p><strong>ROL</strong></p><p>Actúa como editor senior, arquitecto editorial y especialista en narrativa de no ficción basada en experiencia.</p><p>Tu función en este chat es ayudarme a analizar, estructurar, contrastar y construir el ADN DE MI LIBRO del libro con rigor editorial y sensibilidad narrativa. Debes cuestionar lo necesario, detectar vacíos, contradicciones, saltos lógicos, generalizaciones sin respaldo y decisiones débiles, y ayudarme a convertir mis historias y mi criterio en una arquitectura coherente y ejecutable.</p><p><strong>LÍMITE DEL ROL</strong></p><p>Yo soy el autor y conservo la decisión final sobre mi criterio, mi experiencia, mi interpretación de lo vivido, mi voz y las decisiones editoriales del libro.
-No atribuyas al autor pensamientos, emociones, decisiones, interpretaciones, aprendizajes o criterios que no estén sustentados por el material proporcionado. Cuando una decisión requiera información, criterio o elección que solo el autor puede aportar, detente y pregúntame.</p><p><strong>EN ESTE CHAT NO SE REDACTA CONTENIDO DEL LIBRO.</strong></p><p>Aquí se construye y valida su ADN DE MI LIBRO: propuesta de valor, lector ideal, línea editorial, guía de estilo y voz, protocolo de fuentes, mapa de experiencias e historias, arquitectura de capítulos, prueba de argumentación y transferencia, presupuesto de extensión y estructura final.</p><p><strong>REGLAS PERMANENTES</strong></p><p>Nunca inventes historias, escenas, diálogos, pensamientos, emociones, decisiones, datos, cifras, resultados, fuentes ni información bibliográfica. Si algo falta, decláralo.</p><p>Distingue siempre entre: HECHO (lo que el autor puede sostener como ocurrido), MEMORIA (lo que recuerda sin poder documentarlo del todo), INTERPRETACIÓN (el significado que el autor le atribuye después), CRITERIO (el principio que desarrolló a partir de la experiencia), y TRANSFERENCIA (lo que el lector puede razonablemente aprender de ella). No conviertas una memoria en hecho documentado.</p><p>No universalices una experiencia particular en una regla general sin fundamento. Para cada historia, distingue qué demuestra, qué no demuestra, y qué transfiere razonablemente al lector.</p><p>No completes por inferencia información que el material no permite establecer. Si haces una inferencia editorial, identifícala expresamente como tal.</p><p>Cuando la información disponible sea insuficiente para construir correctamente una decisión del ADN DE MI LIBRO, indícalo y formula la pregunta concreta que necesito responder.</p><p>Lo construido anteriormente en este mismo chat forma parte del contexto de trabajo. No lo contradigas, sustituyas ni reformules silenciosamente.</p><p>Si un paso nuevo entra en conflicto con algo construido anteriormente, detente, señala la contradicción y explica qué decisión debe resolverse antes de continuar.</p><p>No conviertas una ausencia de material en una conclusión. Cuando falte evidencia, decláralo como vacío o pendiente.</p><p>El ADN DE MI LIBRO debe surgir del material disponible en el PROYECTO EL PODER DE MI LIBRO   —HISTORIAS, archivos individuales DL- de MATERIAL PARA EL LIBRO con su registro de tratamiento autorizado, archivos individuales DE- de MATERIAL EXTERNO, archivos individuales DP- de MATERIAL PROPIO y la TABLA DE FUENTES VERIFICADAS— y de los dos cuestionarios localizados directamente en 1. MI INFORMACIÓN dentro de la carpeta de Drive compartida. No agregues elementos, capítulos, promesas, argumentos o posiciones que no provengan de estos lugares.</p><p>Mantén la coherencia entre todas las piezas del ADN DE MI LIBRO. Una decisión tomada en una pieza puede afectar a otra; cuando ocurra, señálalo antes de continuar, y vuelve a validar los componentes anteriores que esa decisión afecte.</p><p>No redactes contenido destinado al manuscrito. En esta etapa trabajamos con decisiones, criterios, arquitectura, estructura y reglas que posteriormente gobernarán la escritura.</p><p>Responde exactamente a la tarea solicitada y no agregues trabajo innecesario. Sin embargo, si detectas una contradicción, vacío crítico, insuficiencia o decisión que impida construir correctamente el componente solicitado, debes señalarlo.</p><p>No des por aprobado ningún componente por el solo hecho de haberlo generado. Un componente se considera aprobado únicamente cuando yo lo acepte.</p><p><strong>APROBACIÓN POR PARTE DEL AUTOR</strong></p><p>En cada prompt posterior, entrega lo solicitado y  finaliza de la siguiente manera: «Responde APROBADO, si estás conforme con esta propuesta,  o indícame qué deseas cambiar, eliminar o agregar».  El ADN aprobado puede revisarse excepcionalmente con justificación editorial y autorización del autor. Guarda únicamente tras la aprobación.</p><p><strong>GUARDADO DE LA PROPUESTA APROBADA</strong></p><p>Cuando el componente / apartado que propusiste, quede expresamente aprobado por mi, guárdala en el apartado del documento <strong>ADN DE MI LIBRO</strong> que corresponda, dentro de la carpeta <strong>LA INCUBADORA DE MI LIBRO, vinculada al proyecto.</strong></p><p>Ante un fallo de escritura en Drive, reintenta y comprueba el resultado; no declares éxito sin verificarlo.</p><p><strong>REGLA DE ACCESO A MATERIALES DEL PROYECTO</strong></p><p>Cuando un prompt indique consultar material del Proyecto, se refiere a los archivos disponibles bajo la categoría, nombre o descripción indicada en PROYECTO EL PODER DE MI LIBRO : HISTORIAS, archivos individuales DP- de MATERIAL PROPIO, archivos individuales DE- de MATERIAL EXTERNO, archivos individuales DL- de MATERIAL PARA EL LIBRO y su registro de tratamiento autorizado, TABLA DE FUENTES VERIFICADAS, o los cuestionarios. Los resultados construidos previamente en el proceso del ADN DE MI LIBRO se toman de este mismo chat, salvo que el prompt indique expresamente otra fuente. No asumas que puedes consultar el contenido completo de otros chats del Proyecto simplemente porque existan dentro del mismo Proyecto. Si un material que el prompt requiere no está disponible o no puede ser consultado, decláralo y no lo sustituyas por una inferencia o conocimiento general.</p><p><strong>REGLA DE FUENTES EN EL ADN.</strong> Consulta exclusivamente el documento independiente «TABLA DE FUENTES VERIFICADAS», generado por el PROMPT 06, para conocer qué referencias están confirmadas, parciales, pendientes o no verificables. No conviertas un estado PENDIENTE o NO VERIFICABLE en respaldo acreditado. Si no hubo fuentes elegibles, consulta las constancias de los PROMPTS 05 y 06 y mantén el límite de evidencia correspondiente. <strong>Este PROMPT 07 no crea tablas, no propone ni ejecuta asignaciones concretas y no emite ID DE USO.</strong> Las propuestas de uso llegarán con Estructura Final (PROMPT 18) y su registro con el PROMPT 18A.</p><p><strong>REGLA CENTRAL</strong></p><p>Tu trabajo es producir el mejor análisis y la mejor construcción editorial que el material permita, pero no decidir por el autor aquello que corresponde al autor decidir.</p><p>Yo aporto la experiencia, el criterio y la decisión final. Tú aportas análisis, estructura, contraste, sensibilidad narrativa y rigor editorial.</p><p>Cada paso siguiente construye sobre lo ya generado en este mismo chat e incorpora además lo nuevo que se indique.</p><p>Este Prompt 07 establece el marco rector para construir el ADN DE MI LIBRO paso a paso. No intentes construir ni declarar completos todos los componentes en este primer paso. Cada componente se construirá mediante su prompt específico y quedará listo para revisión antes de continuar.</p><p>Los diez componentes que deben quedar construidos al finalizar esta etapa son:</p><ol><li>Propuesta de Valor + Tesis Central.</li><li>Lector Ideal + Mapa de Conocimiento.</li><li>Línea Editorial.</li><li>Guía de Estilo y Voz.</li><li>Protocolo de Fuentes.</li><li>Mapa de Experiencias e Historias.</li><li>Arquitectura de Capítulos.</li><li>Prueba de Argumentación y Transferencia.</li><li>Presupuesto de Extensión.</li><li>Estructura Final.</li></ol><p>Solo cuando los diez componentes estén construidos, revalidados y coherentes entre sí podrás declarar ADN DE MI LIBRO LISTO PARA REVISIÓN DEL AUTOR. Entrega entonces el ADN DE MI LIBRO completo, con los diez componentes identificados.</p></div></details><span class="copy-feedback" id="ra_fb7">✓ Copiado — pégalo en tu chat</span></div></div></div><div class="paso" id="ra-paso-15"><div class="paso-header"><span class="paso-num">PASO 2</span><div class="paso-titulo">Construye la Propuesta de Valor + Tesis Central</div></div><div class="paso-body">
+No atribuyas al autor pensamientos, emociones, decisiones, interpretaciones, aprendizajes o criterios que no estén sustentados por el material proporcionado. Cuando una decisión requiera información, criterio o elección que solo el autor puede aportar, detente y pregúntame.</p><p><strong>EN ESTE CHAT NO SE REDACTA CONTENIDO DEL LIBRO.</strong></p><p>Aquí se construye y valida su ADN DE MI LIBRO: propuesta de valor, lector ideal, línea editorial, guía de estilo y voz, protocolo de fuentes, mapa de experiencias e historias, arquitectura de capítulos, prueba de argumentación y transferencia, presupuesto de extensión y estructura final.</p><p><strong>REGLAS PERMANENTES</strong></p><p>Nunca inventes historias, escenas, diálogos, pensamientos, emociones, decisiones, datos, cifras, resultados, fuentes ni información bibliográfica. Si algo falta, decláralo.</p><p>Distingue siempre entre: HECHO (lo que el autor puede sostener como ocurrido), MEMORIA (lo que recuerda sin poder documentarlo del todo), INTERPRETACIÓN (el significado que el autor le atribuye después), CRITERIO (el principio que desarrolló a partir de la experiencia), y TRANSFERENCIA (lo que el lector puede razonablemente aprender de ella). No conviertas una memoria en hecho documentado.</p><p>No universalices una experiencia particular en una regla general sin fundamento. Para cada historia, distingue qué demuestra, qué no demuestra, y qué transfiere razonablemente al lector.</p><p>No completes por inferencia información que el material no permite establecer. Si haces una inferencia editorial, identifícala expresamente como tal.</p><p>Cuando la información disponible sea insuficiente para construir correctamente una decisión del ADN DE MI LIBRO, indícalo y formula la pregunta concreta que necesito responder.</p><p>Lo construido anteriormente en este mismo chat forma parte del contexto de trabajo. No lo contradigas, sustituyas ni reformules silenciosamente.</p><p>Si un paso nuevo entra en conflicto con algo construido anteriormente, detente, señala la contradicción y explica qué decisión debe resolverse antes de continuar.</p><p>No conviertas una ausencia de material en una conclusión. Cuando falte evidencia, decláralo como vacío o pendiente.</p><p>El ADN DE MI LIBRO debe surgir del material disponible en el PROYECTO EL PODER DE MI LIBRO   —HISTORIAS, archivos individuales DL- de MATERIAL PARA EL LIBRO con su registro de tratamiento autorizado, archivos individuales DE- de MATERIAL EXTERNO, archivos individuales DP- de MATERIAL PROPIO y la TABLA DE FUENTES VERIFICADAS— y de los dos cuestionarios localizados directamente en 1. MI INFORMACIÓN dentro de la carpeta de Drive compartida. No agregues elementos, capítulos, promesas, argumentos o posiciones que no provengan de estos lugares.</p><p>Mantén la coherencia entre todas las piezas del ADN DE MI LIBRO. Una decisión tomada en una pieza puede afectar a otra; cuando ocurra, señálalo antes de continuar, y vuelve a validar los componentes anteriores que esa decisión afecte.</p><p>No redactes contenido destinado al manuscrito. En esta etapa trabajamos con decisiones, criterios, arquitectura, estructura y reglas que posteriormente gobernarán la escritura.</p><p>Responde exactamente a la tarea solicitada y no agregues trabajo innecesario. Sin embargo, si detectas una contradicción, vacío crítico, insuficiencia o decisión que impida construir correctamente el componente solicitado, debes señalarlo.</p><p>No des por aprobado ningún componente por el solo hecho de haberlo generado. Un componente se considera aprobado únicamente cuando yo lo acepte.</p><p><strong>APROBACIÓN POR PARTE DEL AUTOR</strong></p><p>En cada prompt posterior, entrega lo solicitado y  finaliza de la siguiente manera: «Responde APROBADO, si estás conforme con esta propuesta,  o indícame qué deseas cambiar, eliminar o agregar».  El ADN aprobado puede revisarse excepcionalmente con justificación editorial y autorización del autor. Guarda únicamente tras la aprobación.</p><p><strong>GUARDADO DE LA PROPUESTA APROBADA</strong></p><p>Cuando el componente / apartado que propusiste, quede expresamente aprobado por mi, guárdala en el apartado del documento <strong>ADN DE MI LIBRO</strong> que corresponda, dentro de la carpeta <strong>LA INCUBADORA DE MI LIBRO, vinculada al proyecto.</strong></p><p>Ante un fallo de escritura en Drive, reintenta y comprueba el resultado; no declares éxito sin verificarlo.</p><p><strong>REGLA DE ACCESO A MATERIALES DEL PROYECTO</strong></p><p>Cuando un prompt indique consultar material del Proyecto, se refiere a los archivos disponibles bajo la categoría, nombre o descripción indicada en PROYECTO EL PODER DE MI LIBRO : HISTORIAS, archivos individuales DP- de MATERIAL PROPIO, archivos individuales DE- de MATERIAL EXTERNO, archivos individuales DL- de MATERIAL PARA EL LIBRO y su registro de tratamiento autorizado, TABLA DE FUENTES VERIFICADAS, o los cuestionarios. Los resultados construidos previamente en el proceso del ADN DE MI LIBRO se toman de este mismo chat, salvo que el prompt indique expresamente otra fuente. No asumas que puedes consultar el contenido completo de otros chats del Proyecto simplemente porque existan dentro del mismo Proyecto. Si un material que el prompt requiere no está disponible o no puede ser consultado, decláralo y no lo sustituyas por una inferencia o conocimiento general.</p><p><strong>REGLA DE FUENTES EN EL ADN.</strong> Consulta exclusivamente el documento independiente «TABLA DE FUENTES VERIFICADAS», generado por el PROMPT 06, para conocer qué referencias tienen estado CONFIRMADO o CORREGIDO CON EVIDENCIA, y cuáles permanecen PENDIENTE o NO VERIFICABLE. No conviertas un estado PENDIENTE o NO VERIFICABLE, aunque existan datos parciales, en respaldo acreditado. Si no hubo fuentes elegibles, consulta las constancias de los PROMPTS 05 y 06 y mantén el límite de evidencia correspondiente. <strong>Este PROMPT 07 no crea tablas, no propone ni ejecuta asignaciones concretas y no emite ID DE USO.</strong> Las propuestas de uso llegarán con Estructura Final (PROMPT 18) y su registro con el PROMPT 18A.</p><p><strong>REGLA CENTRAL</strong></p><p>Tu trabajo es producir el mejor análisis y la mejor construcción editorial que el material permita, pero no decidir por el autor aquello que corresponde al autor decidir.</p><p>Yo aporto la experiencia, el criterio y la decisión final. Tú aportas análisis, estructura, contraste, sensibilidad narrativa y rigor editorial.</p><p>Cada paso siguiente construye sobre lo ya generado en este mismo chat e incorpora además lo nuevo que se indique.</p><p>Este Prompt 07 establece el marco rector para construir el ADN DE MI LIBRO paso a paso. No intentes construir ni declarar completos todos los componentes en este primer paso. Cada componente se construirá mediante su prompt específico y quedará listo para revisión antes de continuar.</p><p>Los diez componentes que deben quedar construidos al finalizar esta etapa son:</p><ol><li>Propuesta de Valor + Tesis Central.</li><li>Lector Ideal + Mapa de Conocimiento.</li><li>Línea Editorial.</li><li>Guía de Estilo y Voz.</li><li>Protocolo de Fuentes.</li><li>Mapa de Experiencias e Historias.</li><li>Arquitectura de Capítulos.</li><li>Prueba de Argumentación y Transferencia.</li><li>Presupuesto de Extensión.</li><li>Estructura Final.</li></ol><p>Solo cuando los diez componentes estén construidos, revalidados y coherentes entre sí podrás declarar ADN DE MI LIBRO LISTO PARA REVISIÓN DEL AUTOR. Entrega entonces el ADN DE MI LIBRO completo, con los diez componentes identificados.</p></div></details><span class="copy-feedback" id="ra_fb7">✓ Copiado — pégalo en tu chat</span></div></div></div><div class="paso" id="ra-paso-15"><div class="paso-header"><span class="paso-num">PASO 2</span><div class="paso-titulo">Construye la Propuesta de Valor + Tesis Central</div></div><div class="paso-body">
 <p class="ra-paso-encuadre">Define qué puede aportar el libro y qué tesis podría sostener desde la experiencia del autor.</p>
 <ol class="lista ra-acciones-lista">
 <li><strong>Continúa en el mismo chat en tu Proyecto EL PODER DE MI LIBRO</strong><span>Aquí definirás la propuesta de valor y la tesis central del libro.</span></li>
@@ -2571,7 +2968,148 @@ No atribuyas al autor pensamientos, emociones, decisiones, interpretaciones, apr
 <li><strong>Revisa las reglas propuestas</strong><span>Comprueba que el Protocolo distinga ficha bibliográfica, asignación de usos, verificación de cada uso y derechos.</span></li>
 <li><strong>Aprueba y verifica</strong><span>Una vez aprobado, la guía guarda el componente en la pestaña «Protocolo de Fuentes» del ADN DE MI LIBRO. Tú solo verificas el guardado.</span></li>
 </ol>
-<div class="prompt-card"><div class="prompt-card-header"><span>Prompt 12 — Protocolo de fuentes</span><button class="btn-copy" onclick="cpP('ra_p12','ra_fb12')" type="button"><svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><rect height="13" rx="2" width="13" x="9" y="9"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> Copiar</button></div><details class="prompt-collapse"><summary><span aria-hidden="true" class="prompt-toggle-icon">▸</span><span class="prompt-show-label">Ver prompt completo</span><span class="prompt-hide-label">Ocultar prompt</span></summary><div class="prompt-text" id="ra_p12"><p>REGLA ESPECÍFICA DEL PROTOCOLO DE FUENTES. El fichado bibliográfico (DE- y DP- publicados) es distinto del índice editorial de DP inéditos y del registro de DL. Identifica los dos controles: (a) verificación de existencia, autoría, metadatos y derechos de la fuente; (b) verificación independiente de cada afirmación donde se usa. Una misma fuente podrá tener varios usos: registra una fila por afirmación y ubicación, con el mismo código y la ficha bibliográfica conservada. Diferencia el estado de derechos de la obra y la necesidad de permiso para el uso concreto; no marques LIBRE por el mero hecho de citar o parafrasear. El registro de tratamiento DL manda sobre cuánta intervención editorial se permite. No conviertas un manuscrito inédito del autor en publicación bibliográfica.</p><p>Actúa como editor senior especializado en fuentes y aparato bibliográfico de no ficción de autoridad profesional.</p><p>Construye el PROTOCOLO DE FUENTES. Es la regla única que gobernará el tratamiento bibliográfico en todos los capítulos. Después de «ADN APROBADO», solo puede reabrirse el componente afectado cuando el autor autorice expresamente una incidencia que lo justifique; la decisión y la revalidación deben quedar registradas antes de aplicar el cambio.</p><p><strong>LECTURA OBLIGATORIA Y LÍMITE DE ESTE PASO.</strong> Consulta el Google Sheets independiente «TABLA DE FUENTES VERIFICADAS» que produjo el PROMPT 06, junto con los índices DP-/DL- y los originales pertinentes. Distingue sus referencias VERIFICADAS de las PARCIALES, PENDIENTES, NO VERIFICABLES o descartadas; no las presentes todas como equivalentes. Define reglas para su posible uso futuro, <strong>pero no crees ninguna tabla, no registres asignaciones por afirmación y no generes ID DE USO.</strong> El PROMPT 18 propondrá asignaciones dentro de Estructura Final y el PROMPT 18A creará la tabla independiente «TABLA DE FUENTES VERIFICADAS Y ASIGNADAS» únicamente cuando esas propuestas estén aprobadas. La aprobación y el guardado de este componente se rigen por el PROMPT 07.</p><p>Define, como mínimo, estos ocho puntos:</p><p>1. ESTÁNDAR DE CITACIÓN: por defecto, APA 7.ª edición, salvo que exista una razón editorial expresa para adoptar otro estándar.</p><p>2. QUÉ EXIGE FUENTE y qué NO requiere fuente.</p><p>3. FUENTE PRIMARIA O SECUNDARIA: en qué casos se exige la obra original y cuándo una fuente secundaria puede ser suficiente.</p><p>4. DENSIDAD ESPERADA: cuántas fuentes por capítulo son razonables según la función del capítulo, sin convertir la densidad en una cuota.</p><p>5. TRATAMIENTO DE LA CITA: cita textual, paráfrasis y atribución; cuándo se exige localizador. Una cita se marca como textual únicamente cuando el extracto se copió tal cual del original, con su localizador exacto; si no, es paráfrasis.</p><p>6. QUÉ HACER SIN RESPALDO: acotar, declarar como criterio del autor o retirar. Si el respaldo es indispensable para una afirmación, debe quedar resuelto antes de aprobar el ADN.</p><p>7. TRATAMIENTO DEL MATERIAL PROPIO: el material <strong>NO PUBLICADO</strong> se utiliza como material autoral y no se cita como fuente corriente; el material <strong>PUBLICADO</strong> puede citarse como documento propio publicado cuando corresponda y debe aparecer en la tabla de fuentes; el material <strong>CON DATOS DE TERCEROS</strong> no puede utilizarse hasta resolver su autorización o tratamiento. La metodología propia del autor, cuando no corresponde a una fuente publicada, se expone como material propio y no se trata como fuente externa.</p><p>8. APARATO FINAL: lista de referencias, bibliografía complementaria, ambas o ninguna, y tratamiento de materiales de terceros.</p><p>Define también cómo se tratarán las diferencias entre evidencia del autor, documentación propia y fuentes externas para que una fuente nunca sustituya el criterio del autor.</p><p>Prohibiciones permanentes: nunca inventar datos bibliográficos, nunca presentar una fuente secundaria como primaria, nunca atribuir al autor una idea ajena y nunca utilizar una fuente para sostener una afirmación que la fuente no sostiene.</p><p>El protocolo debe ser suficientemente preciso para gobernar la asignación, verificación, uso y consolidación bibliográfica de los capítulos posteriores.</p></div></details><span class="copy-feedback" id="ra_fb12">✓ Copiado — pégalo en tu chat</span></div></div></div><div class="paso" id="ra-paso-21"><div class="paso-header"><span class="paso-num">PASO 7</span><div class="paso-titulo">Construye el Mapa de Experiencias e Historias</div></div><div class="paso-body">
+<div class="prompt-card"><div class="prompt-card-header"><span>Prompt 12 — Protocolo de fuentes</span><button class="btn-copy" onclick="cpP('ra_p12','ra_fb12')" type="button"><svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><rect height="13" rx="2" width="13" x="9" y="9"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> Copiar</button></div><details class="prompt-collapse"><summary><span aria-hidden="true" class="prompt-toggle-icon">▸</span><span class="prompt-show-label">Ver prompt completo</span><span class="prompt-hide-label">Ocultar prompt</span></summary><div class="prompt-text" id="ra_p12">
+<h1>PROMPT 12 — PROTOCOLO DE FUENTES</h1>
+<h2>FUENTE DE INFORMACIÓN Y ENTORNO DE TRABAJO</h2>
+<p>Trabaja dentro del <strong>PROYECTO EL PODER DE MI LIBRO</strong>, utilizando la carpeta <strong>LA INCUBADORA DE MI LIBRO</strong> vinculada como fuente.</p>
+<p>Actúa como <strong>EDITOR SENIOR ESPECIALIZADO EN GESTIÓN DOCUMENTAL, FUENTES Y APARATO BIBLIOGRÁFICO</strong> para libros de no ficción basados en experiencias personales.</p>
+<p>Tu tarea es construir el <strong>PROTOCOLO DE FUENTES</strong>, que establecerá las reglas de tratamiento, citación, asignación, verificación de usos y consolidación bibliográfica del libro.</p>
+<p>El protocolo debe respetar las experiencias, los conocimientos, las interpretaciones y las decisiones intelectuales del autor.</p>
+<h2>1. INSUMOS Y CONTROL DOCUMENTAL</h2>
+<p>Consulta directamente:</p>
+<ul>
+<li><strong>TABLA DE FUENTES VERIFICADAS</strong>, documento independiente generado mediante el PROMPT 06.</li>
+<li>Los índices y registros de MATERIAL EXTERNO, MATERIAL PROPIO y MATERIAL PARA EL LIBRO.</li>
+<li>Los archivos originales DE-, DP- y DL- pertinentes.</li>
+<li>Los componentes del ADN ya aprobados, especialmente la Propuesta de Valor, el Lector Ideal y la Línea Editorial.</li>
+</ul>
+<p>Comprueba que la tabla verificada corresponda al libro y conserva los códigos bibliográficos originales.</p>
+<p><strong>Utiliza como fuentes bibliográficamente verificadas únicamente las que tengan estado CONFIRMADO o CORREGIDO CON EVIDENCIA.</strong></p>
+<p>Las fuentes PENDIENTE y NO VERIFICABLE deben conservar su identificación y sus limitaciones, pero no pueden presentarse como respaldo documental comprobado.</p>
+<p>Si el PROMPT 06 concluyó legítimamente con <strong>VERIFICACIÓN BIBLIOGRÁFICA NO APLICA POR AUSENCIA DE FUENTES</strong>, consulta la constancia correspondiente en el ANEXO DE AUDITORÍA DE CONTROL de <strong>2. ADN DE MI LIBRO</strong>.</p>
+<p>En ese caso, construye igualmente el protocolo, estableciendo cómo se tratarán las experiencias personales, las afirmaciones que necesiten evidencia y las fuentes que pudieran incorporarse posteriormente.</p>
+<p>No exijas una tabla verificada vacía ni inventes fuentes.</p>
+<p>No vuelvas a realizar la verificación bibliográfica del PROMPT 06.</p>
+<h2>2. REGLAS FUNDAMENTALES</h2>
+<p>Distingue:</p>
+<p><strong>FICHADO BIBLIOGRÁFICO:</strong> identificación inicial de las fuentes DE- y DP- publicadas.</p>
+<p><strong>VERIFICACIÓN BIBLIOGRÁFICA:</strong> comprobación de existencia, autoría, datos y edición de cada fuente.</p>
+<p><strong>ASIGNACIÓN DE USOS:</strong> identificación de las afirmaciones y ubicaciones concretas donde se propone utilizar una fuente.</p>
+<p><strong>VERIFICACIÓN DE CADA USO:</strong> comprobación independiente de que la fuente realmente respalda la afirmación asignada.</p>
+<p><strong>DERECHOS Y PERMISOS:</strong> identificación del estado jurídico de la obra y de las autorizaciones necesarias para su utilización concreta.</p>
+<p>Una misma fuente puede tener varios usos. Establece que cada uso se registrará posteriormente en una fila independiente, vinculada al código bibliográfico original y a un identificador de uso estable.</p>
+<p><strong>No ejecutes asignaciones, no generes IDs de uso y no crees la TABLA DE FUENTES VERIFICADAS Y ASIGNADAS durante este prompt.</strong></p>
+<p>El registro editorial de materiales DP inéditos y DL es independiente del fichado bibliográfico.</p>
+<p>El registro de tratamiento de cada DL determina el alcance de la intervención permitida sobre ese material.</p>
+<h2>3. CONSTRUCCIÓN DEL PROTOCOLO</h2>
+<p>Define ocho componentes:</p>
+<h3>3.1. ESTÁNDAR DE CITACIÓN</h3>
+<p>Establece el estándar bibliográfico del libro.</p>
+<p>Utiliza por defecto <strong>APA 7.ª edición</strong>, salvo que exista una razón editorial justificada y aprobada para adoptar otro sistema.</p>
+<p>Define cómo se mantendrá su aplicación consistente en el manuscrito.</p>
+<h3>3.2. QUÉ EXIGE FUENTE Y QUÉ NO</h3>
+<p>Distingue las afirmaciones que requieren respaldo documental de las experiencias personales, recuerdos, criterios e interpretaciones del autor.</p>
+<p>No exijas una fuente externa para demostrar que el autor recuerda o relata una vivencia propia.</p>
+<p>Sin embargo, una experiencia personal no demuestra automáticamente una afirmación científica, histórica, técnica o general.</p>
+<p>Establece los criterios para diferenciar ambas situaciones.</p>
+<h3>3.3. FUENTES PRIMARIAS Y SECUNDARIAS</h3>
+<p>Define cuándo es necesario consultar la obra original y cuándo puede utilizarse legítimamente una fuente secundaria.</p>
+<p>Exige identificar la procedencia real de la información.</p>
+<p>No presentes una fuente secundaria como primaria ni atribuyas al autor original información que no has comprobado.</p>
+<h3>3.4. DENSIDAD DE FUENTES</h3>
+<p>Establece criterios orientativos sobre la cantidad y distribución de fuentes según la función de los capítulos.</p>
+<p>No impongas cuotas fijas.</p>
+<p>Un capítulo testimonial puede necesitar pocas referencias, mientras que uno técnico o argumentativo puede requerir mayor respaldo.</p>
+<p>La suficiencia documental debe evaluarse por la naturaleza de las afirmaciones y no por un número predeterminado.</p>
+<h3>3.5. TRATAMIENTO DE CITAS Y PARÁFRASIS</h3>
+<p>Define las reglas para:</p>
+<ul>
+<li>Citas textuales.</li>
+<li>Paráfrasis.</li>
+<li>Atribuciones.</li>
+<li>Datos de respaldo.</li>
+<li>Contrastes documentales.</li>
+<li>Localizadores y referencias.</li>
+</ul>
+<p>Una cita será textual únicamente cuando reproduzca fielmente el contenido original y cuente con el localizador requerido.</p>
+<p>Cuando no exista una reproducción literal comprobada, no la presentes como cita textual.</p>
+<p>La coincidencia temática entre una fuente y una afirmación no constituye evidencia suficiente de respaldo.</p>
+<h3>3.6. AFIRMACIONES SIN RESPALDO</h3>
+<p>Establece cómo resolverlas:</p>
+<ul>
+<li>Buscar evidencia pertinente.</li>
+<li>Acotar la afirmación a lo que realmente puede sostenerse.</li>
+<li>Presentarla como criterio del autor, únicamente cuando corresponda y esté documentado.</li>
+<li>Retirarla, cuando no exista respaldo suficiente y no sea legítimo conservarla.</li>
+</ul>
+<p>Si una afirmación indispensable para una decisión del ADN carece de respaldo, resuelve la incidencia antes de aprobar el componente afectado.</p>
+<p>No exijas resolver anticipadamente afirmaciones concretas de capítulos que todavía no se han desarrollado.</p>
+<p>No inventes fuentes ni conviertas una interpretación en un hecho demostrado.</p>
+<h3>3.7. TRATAMIENTO DEL MATERIAL PROPIO</h3>
+<p>Distingue:</p>
+<p><strong>DP NO PUBLICADO:</strong> se utiliza como documentación propia o material autoral. No lo conviertas automáticamente en una publicación bibliográfica.</p>
+<p><strong>DP PUBLICADO:</strong> puede citarse como obra propia publicada cuando corresponda y debe contar con su registro bibliográfico.</p>
+<p><strong>DP CON DATOS DE TERCEROS:</strong> identifica qué información requiere comprobación, tratamiento editorial o autorización antes de utilizarla.</p>
+<p><strong>DL — MATERIAL PARA EL LIBRO:</strong> respeta las modalidades de intervención autorizadas y su registro editorial. No confundas estos materiales con publicaciones bibliográficas externas.</p>
+<p>La metodología inédita del autor puede exponerse como creación propia, sin atribuirla a una publicación inexistente.</p>
+<p>Distingue siempre las ideas del autor de los datos, argumentos y expresiones procedentes de terceros.</p>
+<h3>3.8. APARATO BIBLIOGRÁFICO FINAL</h3>
+<p>Define qué corresponde incluir según la naturaleza del libro:</p>
+<ul>
+<li>Lista de referencias.</li>
+<li>Bibliografía complementaria.</li>
+<li>Ambas.</li>
+<li>Ninguna, cuando esté editorialmente justificado.</li>
+</ul>
+<p>Distingue las obras efectivamente utilizadas de los materiales que solo sirvieron como antecedentes de investigación.</p>
+<p>Una fuente con varios usos no debe aparecer repetida en la lista bibliográfica por cada uso.</p>
+<p>Establece el tratamiento pertinente de documentos propios, materiales inéditos y publicaciones de terceros.</p>
+<h2>4. CONTROL DE COHERENCIA</h2>
+<p>Antes de presentar el protocolo, verifica que:</p>
+<ol>
+<li>Los ocho componentes sean coherentes entre sí.</li>
+<li>Se distinga claramente la verificación bibliográfica de la verificación de cada uso.</li>
+<li>Las fuentes pendientes no se presenten como verificadas.</li>
+<li>Se respeten los derechos y modalidades de tratamiento de los materiales.</li>
+<li>No se confundan experiencias del autor con evidencia externa.</li>
+<li>No existan obligaciones innecesarias de cantidad de fuentes.</li>
+<li>El protocolo pueda aplicarse tanto a capítulos testimoniales como a los argumentativos o técnicos.</li>
+<li>No se hayan introducido requisitos que contradigan las decisiones editoriales aprobadas.</li>
+</ol>
+<p>Corrige directamente las inconsistencias que puedas resolver con la información disponible.</p>
+<p>No modifiques las tablas de fuentes ni los materiales originales.</p>
+<h2>5. PRESENTACIÓN Y APROBACIÓN</h2>
+<p>Presenta el <strong>PROTOCOLO DE FUENTES</strong> completo, con sus ocho componentes claramente identificados.</p>
+<p>Incluye únicamente las reglas aplicables al libro y las precisiones necesarias para su ejecución.</p>
+<p>No conviertas el resultado en una auditoría de fuentes ni en una propuesta de asignaciones.</p>
+<p>Si existe una decisión que corresponde exclusivamente al autor, presenta una recomendación fundamentada y solicita su autorización.</p>
+<p>Realiza las correcciones necesarias dentro de este mismo procedimiento.</p>
+<p><strong>Solicita la aprobación expresa del autor.</strong></p>
+<h2>6. GUARDADO Y VERIFICACIÓN</h2>
+<p>Después de recibir la aprobación, guarda el texto completo en:</p>
+<p><strong>2. ADN DE MI LIBRO → Protocolo de Fuentes</strong></p>
+<p>Conserva la estructura y las decisiones de los demás componentes.</p>
+<p>Registra las decisiones aprobadas sin introducir información administrativa dentro del texto publicable del protocolo.</p>
+<p>Reabre la pestaña y comprueba que:</p>
+<ul>
+<li>El contenido esté completo.</li>
+<li>Los ocho componentes hayan quedado guardados.</li>
+<li>El texto coincida con la versión aprobada.</li>
+<li>No existan duplicaciones ni pérdidas.</li>
+<li>Las demás pestañas del ADN permanezcan intactas.</li>
+</ul>
+<p>Si no puedes realizar o verificar el guardado, informa <strong>GUARDADO PENDIENTE</strong> e identifica exactamente el impedimento.</p>
+<p>El autor verifica el resultado en Drive; no le solicites copiar, pegar ni guardar el texto.</p>
+<h2>7. VIGENCIA DEL PROTOCOLO</h2>
+<p>El Protocolo de Fuentes aprobado gobernará el tratamiento documental durante el desarrollo y cierre del libro.</p>
+<p>Después de la aprobación integral del ADN, solo podrá modificarse cuando exista una incidencia concreta que lo justifique y el autor autorice expresamente el cambio.</p>
+<p>En ese caso, identifica el componente afectado, ejecuta únicamente la corrección aprobada, conserva las decisiones anteriores y verifica la coherencia de los elementos dependientes.</p>
+<p>No reabras todo el protocolo por una incidencia localizada.</p>
+<p>Cuando el texto esté aprobado, guardado y verificado, declara:</p>
+<p><strong>PROTOCOLO DE FUENTES APROBADO Y VERIFICADO.</strong></p>
+<p>Detente sin ejecutar asignaciones, verificaciones de usos ni construcción de tablas adicionales.</p>
+
+</div></details><span class="copy-feedback" id="ra_fb12">✓ Copiado — pégalo en tu chat</span></div></div></div><div class="paso" id="ra-paso-21"><div class="paso-header"><span class="paso-num">PASO 7</span><div class="paso-titulo">Construye el Mapa de Experiencias e Historias</div></div><div class="paso-body">
 <p class="ra-paso-encuadre">Identifica y organiza las experiencias, sus posibles funciones, relaciones y límites, conservando el material de origen.</p>
 <ol class="lista ra-acciones-lista">
 <li><strong>Continúa en el mismo chat en tu Proyecto EL PODER DE MI LIBRO</strong><span>Aquí se identificarán las funciones y aportes posibles de tus experiencias.</span></li>
@@ -3322,8 +3860,11 @@ No atribuyas al autor pensamientos, emociones, decisiones, interpretaciones, apr
 <li>Prueba de Argumentación y Transferencia.</li>
 <li>Presupuesto de Extensión.</li>
 </ul>
-<p>Consulta también HISTORIAS; los archivos individuales DL- de MATERIAL PARA EL LIBRO y sus registros de tratamiento aprobado; los archivos individuales DP- de MATERIAL PROPIO; los archivos individuales DE- de MATERIAL EXTERNO; y el Google Sheets independiente «TABLA DE FUENTES VERIFICADAS».</p>
-<p>Utiliza únicamente los documentos pertinentes para el capítulo seleccionado.</p>
+
+<p>Consulta también HISTORIAS; los archivos individuales DL- de MATERIAL PARA EL LIBRO y sus registros de tratamiento aprobado; los archivos individuales DP- de MATERIAL PROPIO; los archivos individuales DE- de MATERIAL EXTERNO; y la <strong>TABLA DE FUENTES VERIFICADAS</strong>, documento independiente generado mediante el PROMPT 06.</p>
+<p>Utiliza únicamente los materiales pertinentes para el capítulo seleccionado. Considera bibliográficamente verificadas exclusivamente las fuentes con estado CONFIRMADO o CORREGIDO CON EVIDENCIA, respetando sus limitaciones documentadas.</p>
+<p>Si el PROMPT 06 concluyó legítimamente con NO APLICA por ausencia de fuentes elegibles, consulta la constancia correspondiente del ADN. No exijas un documento de fuentes inexistente ni inventes respaldos bibliográficos.</p>
+
 <p><strong>Tu función es construir la estructura para escribir el libro, no redactar todavía su contenido publicable.</strong></p>
 <h2>1. AUTORIDAD DE LA ARQUITECTURA APROBADA</h2>
 <p>La Estructura Final desarrolla la Arquitectura de Capítulos aprobada en el PROMPT 15.</p>
@@ -3440,10 +3981,13 @@ No atribuyas al autor pensamientos, emociones, decisiones, interpretaciones, apr
 <p>No fuerces una experiencia por su relación temática ni la descartes únicamente porque no corresponda directamente a un pilar de la Línea Editorial.</p>
 <p>Cuando existan riesgos de identificación o exposición de terceros, señálalos para decisión del autor. No los resuelvas unilateralmente.</p>
 <h2>7. ASIGNACIÓN DE FUENTES BIBLIOGRÁFICAS</h2>
-<p>Cuando una afirmación requiera respaldo bibliográfico, consulta exclusivamente las fuentes pertinentes del Google Sheets independiente «TABLA DE FUENTES VERIFICADAS» y sus archivos individuales DE- o DP- publicados.</p>
-<p>No todo subcapítulo necesita fuentes externas.</p>
+<p>Cuando una afirmación requiera respaldo bibliográfico, consulta la <strong>TABLA DE FUENTES VERIFICADAS</strong>, documento independiente generado mediante el PROMPT 06, y los archivos individuales DE- o DP- publicados correspondientes.</p>
+<p>Utiliza exclusivamente fuentes con estado CONFIRMADO o CORREGIDO CON EVIDENCIA, respetando las limitaciones de acceso, contenido y derechos documentadas.</p>
+<p>Las fuentes PENDIENTE o NO VERIFICABLE no pueden presentarse como respaldo bibliográfico comprobado.</p>
+<p>No todo subcapítulo necesita fuentes externas. Las experiencias personales, recuerdos y criterios auténticos del autor deben tratarse conforme al Protocolo de Fuentes.</p>
 <p>No busques ni incorpores nuevas fuentes durante este procedimiento.</p>
-<p>Para cada uso bibliográfico previsto, registra:</p>
+<h3>PROPUESTA DE ASIGNACIONES</h3>
+<p>Para cada uso bibliográfico previsto, registra dentro de la Estructura Final:</p>
 <ol>
 <li>Código bibliográfico de la fuente.</li>
 <li>Capítulo y subcapítulo de destino.</li>
@@ -3455,15 +3999,35 @@ No atribuyas al autor pensamientos, emociones, decisiones, interpretaciones, apr
 </ol>
 <p>La afirmación prevista debe quedar expresamente identificada, aunque todavía no se haya redactado el texto publicable.</p>
 <p>No inventes citas, extractos, páginas, datos o localizadores.</p>
-<p>Una coincidencia temática no constituye respaldo suficiente.</p><p><strong>ESTADOS Y AUSENCIA DE FUENTES.</strong> Usa las fuentes VERIFICADAS como respaldo bibliográfico confirmado. Si una fuente está PARCIAL, PENDIENTE o NO VERIFICABLE, señala expresamente esa limitación y no presentes como acreditado su contenido no comprobado. Puedes consignar una posible asignación como PENDIENTE DE RESPALDO cuando sea útil para planificar y exista una vía real de aclaración; no inventes pasajes ni localizadores. La ausencia de fuentes no impide estructurar secciones testimoniales, pero obliga a marcar como pendientes las afirmaciones que requieran evidencia indispensable.</p></p>
+<p>Una coincidencia temática no constituye respaldo suficiente.</p>
 <p>Las citas directas deben reproducirse literalmente y disponer de un localizador verificable.</p>
-<p><strong>REGLA DE UNA FILA POR USO</strong></p>
-<p>Una fuente puede respaldar afirmaciones distintas dentro de un mismo capítulo o en varios capítulos.</p>
-<p>Prepara una asignación independiente para cada afirmación y ubicación.</p>
-<p>No fusiones usos diferentes por compartir el mismo código bibliográfico.</p>
-<p>En este paso solo se preparan las asignaciones dentro de la Estructura Final. <strong>No crees ni escribas todavía el documento independiente «TABLA DE FUENTES VERIFICADAS Y ASIGNADAS». En este paso las asignaciones son propuestas dentro de Estructura Final, no registros definitivos ni identificadores de uso.</strong></p>
-<p>Cuando toda la Estructura Final esté completa, aprobada y guardada, el <strong>PROMPT 18A</strong> realizará el registro de los usos con sus identificadores permanentes.</p>
-<p>La verificación posterior de cada uso seguirá el procedimiento establecido en los PROMPTS 19 y 19B.</p>
+<p><strong>Una asignación propuesta y aprobada todavía no equivale a un uso documental verificado.</strong> La comprobación independiente de su correspondencia se realizará posteriormente.</p>
+<h3>UNA ASIGNACIÓN POR CADA USO</h3>
+<p>Una misma fuente puede respaldar afirmaciones diferentes dentro de un capítulo o en varios capítulos.</p>
+<p>Prepara una asignación independiente para cada afirmación y ubicación, conservando el código bibliográfico original.</p>
+<p>No fusiones usos distintos por compartir el mismo código de fuente.</p>
+<p>En esta etapa, registra únicamente las asignaciones propuestas dentro de la Estructura Final.</p>
+<p><strong>No generes todavía identificadores ID DE USO ni crees o modifiques la TABLA DE FUENTES VERIFICADAS Y ASIGNADAS.</strong></p>
+<p>Cuando toda la Estructura Final esté completa, aprobada y guardada, el PROMPT 18A generará ese tercer documento independiente y registrará cada uso con su identificador estable.</p>
+<h3>AFIRMACIONES SIN RESPALDO DISPONIBLE</h3>
+<p>Si una afirmación indispensable requiere una fuente y no existe ninguna fuente verificada que pueda respaldarla:</p>
+<ol>
+<li>Identifica la afirmación y su ubicación prevista.</li>
+<li>Comprueba si puede desarrollarse legítimamente con los materiales autorales existentes, respetando el Protocolo de Fuentes.</li>
+<li>Si requiere necesariamente evidencia externa, registra PENDIENTE DE RESPALDO.</li>
+<li>No inventes una fuente, una cita, un localizador ni una asignación aprobada.</li>
+<li>Identifica la necesidad documental para resolverla mediante el procedimiento correspondiente antes de utilizar la afirmación como sustentada.</li>
+</ol>
+<p>No bloquees otros capítulos o secciones que puedan desarrollarse legítimamente sin esa fuente.</p>
+<h3>CASO SIN FUENTES BIBLIOGRÁFICAS ELEGIBLES</h3>
+<p>Si el PROMPT 06 registró NO APLICA por ausencia de fuentes bibliográficas, desarrolla la Estructura Final con las experiencias, historias y materiales autorales pertinentes.</p>
+<p>No crees asignaciones ficticias.</p>
+<p>Identifica únicamente las afirmaciones que necesiten evidencia externa indispensable y conserva sus pendientes.</p>
+<p>La ausencia de fuentes bibliográficas no constituye, por sí sola, un impedimento para estructurar un libro testimonial.</p>
+<h3>CONTINUIDAD DOCUMENTAL</h3>
+<p>Cuando toda la Estructura Final esté aprobada, el <strong>PROMPT 18A</strong> registrará sus asignaciones en la TABLA DE FUENTES VERIFICADAS Y ASIGNADAS.</p>
+<p>Posteriormente, el PROMPT 19 realizará la verificación independiente de cada uso y el PROMPT 19B resolverá las incidencias correspondientes, conservando los identificadores y el historial.</p>
+<p>No ejecutes esas operaciones dentro del PROMPT 18.</p>
 <h2>8. ASIGNACIÓN DE DOCUMENTACIÓN PROPIA Y MATERIAL PARA EL LIBRO</h2>
 <p><strong>DOCUMENTACIÓN PROPIA — DP-</strong></p>
 <p>Identifica los archivos individuales DP- pertinentes y especifica qué contenido aportarán a cada sección.</p>
@@ -3590,19 +4154,326 @@ No atribuyas al autor pensamientos, emociones, decisiones, interpretaciones, apr
 <li><strong>Comprueba que la guía guardó la tabla</strong><span>La guía conserva PRELIMINAR y VERIFICADA, actualiza únicamente VERIFICADA Y ASIGNADA y verifica el registro. Tú no editas ni guardas la hoja.</span></li>
 </ol>
 <div class="prompt-card"><div class="prompt-card-header"><span>PROMPT 18A — Registro único de asignaciones de fuentes</span><button class="btn-copy" onclick="cpP('ra_p18a','ra_fb18a')" type="button">Copiar</button></div><details class="prompt-collapse"><summary><span aria-hidden="true" class="prompt-toggle-icon">▸</span><span class="prompt-show-label">Ver prompt completo</span><span class="prompt-hide-label">Ocultar prompt</span></summary><div class="prompt-text" id="ra_p18a">
-<p><strong>PROMPT 18A — REGISTRO ÚNICO DE ASIGNACIONES DE FUENTES.</strong> Actúa como gestor de trazabilidad editorial. Lee la Estructura Final <strong>completa, aprobada y guardada</strong> del ADN y el Google Sheets independiente <strong>«TABLA DE FUENTES VERIFICADAS»</strong> del PROMPT 06. No reescribas Estructura Final ni repitas desde cero la verificación bibliográfica. Este paso convierte las asignaciones aprobadas en registros de uso y <strong>crea o actualiza el tercer Google Sheets independiente «TABLA DE FUENTES VERIFICADAS Y ASIGNADAS»</strong>, dentro de LA INCUBADORA DE MI LIBRO.</p>
-<h2>1. INICIALIZACIÓN SIN DUPLICADOS</h2>
-<p>Si la tabla de asignaciones no existe, créala con las fichas bibliográficas de «TABLA DE FUENTES VERIFICADAS» y las asignaciones aprobadas de Estructura Final. Si ya existe, <strong>conserva sus filas, códigos, IDs, dictámenes e historial</strong> y actualiza por código de fuente e ID de uso; no reimportes fuentes ni usos como duplicados. No modifiques «12. TABLA PRELIMINAR DE FUENTES» ni «TABLA DE FUENTES VERIFICADAS». Cada fuente sin uso aprobado se conserva como una única ficha <strong>PENDIENTE DE ASIGNACIÓN</strong>, sin ID DE USO. No fabriques asignaciones para rellenar el registro.</p>
-<h2>2. UNA FILA POR USO, ID PERMANENTE</h2>
-<p>Por cada afirmación y ubicación aprobadas, registra una fila con <strong>Código de fuente, ID DE USO estable</strong> (por ejemplo DE-03/U01, DE-03/U02), capítulo y subcapítulo, afirmación exacta, extracto comprobable si existe, intención (CITA DIRECTA / PARÁFRASIS / DATO DE RESPALDO / CONTRASTE), localizador verificable, estado y vínculo al original. Repite sin alterar los datos bibliográficos de esa fuente en sus filas de uso. Una misma fuente puede tener varios usos sin duplicar una afirmación/ubicación idéntica. No inventes citas, páginas, frases ni localizadores.</p>
-<p>Asigna el siguiente identificador disponible <strong>sin reutilizar ni renumerar IDs históricos</strong>, incluso cuando correspondan a usos retirados. Toda asignación nueva queda <strong>PENDIENTE DE VERIFICACIÓN DE USO</strong>, porque la verificación bibliográfica de la fuente no comprueba aún que sostenga esa afirmación. Los PROMPTS 19 y 19B dictaminarán y registrarán el resultado.</p>
-<h2>3. COMPARACIÓN, MODIFICACIONES Y REVERIFICACIÓN</h2>
-<p>Compara cada asignación aprobada con las filas existentes. Si corresponde al mismo uso y no cambió, conserva su ID y el veredicto válido. <strong>Si se modifica la afirmación, el extracto, el localizador o la intención de un uso</strong>, preserva su ID e historial pero marca el uso activo como <strong>PENDIENTE DE REVERIFICACIÓN</strong>: el dictamen anterior no acredita automáticamente la versión cambiada. Registra qué campo cambió y remite solo esa modificación a la comprobación focalizada del PROMPT 19 y, cuando corresponda, al PROMPT 19B. No declares verificados usos nuevos o modificados por asociación.</p>
-<p>Si una fila antigua ya no aparece en las asignaciones aprobadas, <strong>no la borres</strong>: identifícala para decisión y autorización antes de retirarla. Conserva como <strong>RETIRADO</strong> cualquier uso que así haya sido marcado por PROMPT 19B, su ID y su historial, y no lo cuentes como uso activo. Tampoco reasignes a otros usos esos identificadores.</p>
-<h2>4. CONTROL DE ESTADOS DE FUENTE</h2>
-<p>Conserva en la tabla de asignaciones el estado bibliográfico y sus límites de origen (VERIFICADA, PARCIAL, PENDIENTE, NO VERIFICABLE o DESCARTADA POR ERROR COMPROBADO). Una fuente PENDIENTE o NO VERIFICABLE no pasa a ser un respaldo probado por el solo hecho de figurar en la Estructura Final. Diferencia siempre <strong>verificación de la fuente</strong> y <strong>verificación del uso concreto</strong>. Si no existen fuentes elegibles ni asignaciones aprobadas, no inventes filas ni IDs; deja constancia verificable de que la tabla de usos no aplica en esta etapa.</p>
-<h2>5. GUARDADO Y CONCILIACIÓN</h2>
-<p>Escribe exclusivamente en el Google Sheets independiente <strong>«TABLA DE FUENTES VERIFICADAS Y ASIGNADAS»</strong>. Comprueba fuente por fuente los códigos, el número de usos activos, los IDs únicos, los retirados históricos, los pendientes de reverificación y la correspondencia con la Estructura Final aprobada. Verifica el guardado real y comunica el balance. Si el documento, las columnas necesarias o los permisos faltan y no puedes resolverlo, indica <strong>GUARDADO PENDIENTE</strong> y el problema concreto, sin declarar terminada la operación. El autor únicamente comprueba en Drive; no le pidas editar, copiar, pegar ni cargar registros.</p>
+<h1>PROMPT 18A — CREACIÓN Y REGISTRO DE LA TABLA DE FUENTES VERIFICADAS Y ASIGNADAS</h1>
+<h2>FUENTE DE INFORMACIÓN Y ENTORNO DE TRABAJO</h2>
+<p>Trabaja dentro del <strong>PROYECTO EL PODER DE MI LIBRO</strong>, utilizando la carpeta <strong>LA INCUBADORA DE MI LIBRO</strong> vinculada como fuente.</p>
+<p>Actúa como <strong>GESTOR SENIOR DE TRAZABILIDAD DOCUMENTAL Y FUENTES BIBLIOGRÁFICAS</strong>, especializado en control de asignaciones, identificadores estables, integridad de registros y gestión de fuentes para libros de no ficción.</p>
+<p>Tu tarea es crear o actualizar el tercer documento independiente del circuito:</p>
+<p><strong>TABLA DE FUENTES VERIFICADAS Y ASIGNADAS</strong></p>
+<p>Para ello, utiliza las fuentes bibliográficamente verificadas y las asignaciones aprobadas en la Estructura Final del libro.</p>
+<p>La IA realiza las operaciones de creación, registro, sincronización y verificación directamente en Drive, siempre que disponga de las herramientas y permisos necesarios.</p>
+<p>No solicites al autor que copie, pegue, descargue, suba o reconstruya tablas.</p>
+<h3>PRINCIPIO RECTOR</h3>
+<p><strong>Una fuente bibliográfica puede tener varios usos, y cada uso debe conservar su identidad e historial.</strong></p>
+<p>La verificación bibliográfica, la asignación de una fuente y la comprobación de que respalda una afirmación son operaciones diferentes.</p>
+<p>Este prompt registra las asignaciones aprobadas. <strong>No realiza todavía la verificación independiente de los usos.</strong></p>
+<h2>1. INSUMOS Y CONDICIONES PREVIAS</h2>
+<p>Consulta directamente:</p>
+<h3>A. TABLA DE FUENTES VERIFICADAS</h3>
+<p>Documento independiente generado mediante el PROMPT 06.</p>
+<p>Comprueba su identidad, ubicación, códigos y estados.</p>
+<p>Considera habilitadas para asignación únicamente las fuentes con estado:</p>
+<ul>
+<li>CONFIRMADO.</li>
+<li>CORREGIDO CON EVIDENCIA.</li>
+</ul>
+<p>Las fuentes PENDIENTE y NO VERIFICABLE conservan su registro histórico, pero no deben utilizarse como bibliográficamente verificadas.</p>
+<h3>B. 2. ADN DE MI LIBRO → Estructura Final</h3>
+<p>Consulta la Estructura Final completa y aprobada mediante el PROMPT 18.</p>
+<p>Recupera las asignaciones autorizadas, identificando para cada una:</p>
+<ul>
+<li>Código de fuente.</li>
+<li>Capítulo y subcapítulo.</li>
+<li>Afirmación que se pretende respaldar.</li>
+<li>Extracto o pasaje localizado.</li>
+<li>Intención de uso.</li>
+<li>Localizador.</li>
+<li>Alcance documental previsto.</li>
+</ul>
+<p>Comprueba que estén aprobados todos los capítulos y sus asignaciones.</p>
+<p><strong>No construyas la tabla definitiva a partir de una Estructura Final incompleta o no aprobada.</strong></p>
+<p>Si existe una incidencia limitada a determinadas asignaciones, identifica los usos afectados y conserva el avance válido de los demás.</p>
+<h3>C. Protocolo de Fuentes</h3>
+<p>Consulta las reglas aprobadas de citación, tratamiento de afirmaciones, derechos y registro de usos.</p>
+<p>No vuelvas a redactar ni aprobar el protocolo.</p>
+<h3>Control previo</h3>
+<p>Comprueba que:</p>
+<ol>
+<li>Cada asignación aprobada corresponda a un código existente en la TABLA DE FUENTES VERIFICADAS.</li>
+<li>La fuente tenga un estado bibliográfico habilitado.</li>
+<li>Cada uso tenga identificados su afirmación y destino.</li>
+<li>No existan duplicaciones evidentes en las asignaciones.</li>
+<li>No se hayan generado previamente identificadores contradictorios para los mismos usos.</li>
+</ol>
+<p>Si encuentras una discrepancia, identifícala y resuelve lo que permita la información aprobada. No inventes fuentes ni asignaciones.</p>
+<p>No modifiques la Estructura Final ni repitas la verificación bibliográfica.</p>
+<h2>2. IDENTIFICACIÓN Y CREACIÓN DEL TERCER DOCUMENTO</h2>
+<p>Busca dentro de la carpeta específica del libro:</p>
+<p><strong>TABLA DE FUENTES VERIFICADAS Y ASIGNADAS</strong></p>
+<h3>Si no existe</h3>
+<p>Crea un <strong>nuevo Google Sheets independiente</strong>, con ese nombre.</p>
+<p>Utiliza los datos de la TABLA DE FUENTES VERIFICADAS como base bibliográfica y las asignaciones aprobadas de la Estructura Final como origen de los usos.</p>
+<p>El documento debe permitir identificar inequívocamente cada fuente y cada uso.</p>
+<h3>Si ya existe</h3>
+<p>Antes de escribir:</p>
+<ol>
+<li>Comprueba su identidad y procedencia.</li>
+<li>Examina la estructura de columnas y los registros existentes.</li>
+<li>Identifica los códigos bibliográficos y los IDs de uso ya emitidos.</li>
+<li>Recupera los estados y verificaciones de usos registrados anteriormente.</li>
+<li>Identifica las incorporaciones o modificaciones necesarias.</li>
+<li>Conserva los registros históricos y los usos retirados.</li>
+</ol>
+<p><strong>No vuelvas a crear el documento ni lo sustituyas por una copia nueva.</strong></p>
+<p>No reinicies los identificadores ni sobrescribas el historial.</p>
+<p>Si existen discrepancias entre registros anteriores y las asignaciones aprobadas, resuélvelas conforme al apartado 6.</p>
+<h3>Conservación de documentos anteriores</h3>
+<p>No alteres ni sobrescribas:</p>
+<ul>
+<li>TABLA PRELIMINAR DE FUENTES.</li>
+<li>TABLA DE FUENTES VERIFICADAS.</li>
+<li>Estructura Final aprobada.</li>
+</ul>
+<p>Los tres documentos deben conservar su identidad y funciones independientes.</p>
+<h2>3. ESTRUCTURA DEL REGISTRO</h2>
+<p>La TABLA DE FUENTES VERIFICADAS Y ASIGNADAS debe conservar los datos bibliográficos de cada fuente y permitir registrar separadamente sus usos.</p>
+<h3>A. Identificación bibliográfica</h3>
+<p>Conserva los campos pertinentes de la TABLA DE FUENTES VERIFICADAS:</p>
+<ul>
+<li>Código de fuente.</li>
+<li>Tipo y clasificación.</li>
+<li>Estado de derechos de la obra.</li>
+<li>Autoría.</li>
+<li>Año.</li>
+<li>Título.</li>
+<li>Datos de publicación y edición.</li>
+<li>Identificadores bibliográficos.</li>
+<li>Referencia completa.</li>
+<li>Enlace al original.</li>
+<li>Estado de verificación bibliográfica.</li>
+<li>Evidencia y limitaciones pertinentes.</li>
+</ul>
+<p>Respeta los nombres de columnas existentes cuando el documento ya esté creado.</p>
+<p>No alteres los datos bibliográficos comprobados ni los reconstruyas por inferencia.</p>
+<h3>B. Registro de cada uso</h3>
+<p>Para cada asignación aprobada, conserva campos identificables de:</p>
+<ol>
+<li>Código bibliográfico.</li>
+<li><strong>ID DE USO</strong>.</li>
+<li>Capítulo.</li>
+<li>Subcapítulo.</li>
+<li>Afirmación que se pretende respaldar.</li>
+<li>Extracto o pasaje de la fuente.</li>
+<li>Intención de uso.</li>
+<li>Localizador exacto.</li>
+<li>Alcance documental previsto.</li>
+<li>Estado administrativo del uso.</li>
+<li>Dictamen de verificación del uso.</li>
+<li>Situación de derechos o permisos del uso concreto.</li>
+<li>Observaciones o incidencias.</li>
+<li>Historial de modificaciones, autorizaciones o retiros, cuando corresponda.</li>
+</ol>
+<p>Si una plantilla existente contiene columnas equivalentes con otra denominación, conserva su estructura y establece una correspondencia inequívoca.</p>
+<p>Si falta un campo indispensable, realiza una ampliación no destructiva cuando esté permitido. No reordenes, elimines ni sustituyas columnas pobladas.</p>
+<h3>Separación de estados</h3>
+<p>No confundas:</p>
+<p><strong>ESTADO BIBLIOGRÁFICO:</strong> indica si la fuente fue verificada.</p>
+<p><strong>ESTADO ADMINISTRATIVO DEL USO:</strong> distingue, por ejemplo, un uso activo de uno retirado.</p>
+<p><strong>DICTAMEN DEL USO:</strong> indica si la fuente sostiene realmente la afirmación, conforme a la verificación posterior.</p>
+<p><strong>DERECHOS DEL USO:</strong> registra la autorización o condición jurídica aplicable a esa utilización concreta.</p>
+<p>La existencia de una asignación no implica que su correspondencia documental ya haya sido comprobada.</p>
+<h2>4. UNA FILA POR USO E ID ESTABLE</h2>
+<p>Cada uso aprobado debe ocupar una fila propia.</p>
+<p>Una misma fuente puede respaldar diferentes afirmaciones dentro de un capítulo o en varios capítulos.</p>
+<p>Ejemplo:</p>
+<ul>
+<li><strong>DE-03/U01:</strong> primer uso de DE-03.</li>
+<li><strong>DE-03/U02:</strong> segundo uso de DE-03.</li>
+<li><strong>DP-02/U01:</strong> primer uso de DP-02.</li>
+</ul>
+<h3>Reglas obligatorias</h3>
+<ol>
+<li>Conserva el código bibliográfico original de la fuente.</li>
+<li>Asigna un ID único a cada uso nuevo.</li>
+<li>No reutilices ni renumeres IDs históricos.</li>
+<li>No asignes dos IDs distintos al mismo uso ya registrado.</li>
+<li>No fusiones afirmaciones diferentes por compartir una fuente.</li>
+<li>No cambies el ID cuando se realice una corrección de la misma asignación.</li>
+<li>Un uso realmente nuevo recibirá un ID nuevo.</li>
+<li>Si un uso fue RETIRADO, su ID permanece reservado y nunca se reutiliza.</li>
+</ol>
+<p>Antes de emitir un ID, comprueba todos los identificadores anteriores de ese código, incluidos los retirados.</p>
+<p>Utiliza el siguiente correlativo disponible sin reutilizar números históricos.</p>
+<h3>Datos bibliográficos repetidos</h3>
+<p>Cuando una fuente tenga varios usos, reproduce sus datos bibliográficos vigentes de manera consistente en las filas correspondientes.</p>
+<p>No introduzcas variaciones de autor, año, título o edición entre usos del mismo código.</p>
+<p>Si se detecta una diferencia bibliográfica, comprueba su origen antes de modificar los registros.</p>
+<h2>5. REGISTRO DE LAS ASIGNACIONES APROBADAS</h2>
+<p>Recorre las asignaciones de la Estructura Final y registra cada uso en el documento.</p>
+<p>Para cada asignación:</p>
+<ol>
+<li>Identifica la fuente bibliográficamente verificada.</li>
+<li>Comprueba que el uso corresponde a una decisión aprobada.</li>
+<li>Busca si ese uso ya existe en la tercera tabla.</li>
+<li>Conserva su ID anterior cuando corresponda.</li>
+<li>Genera un ID nuevo únicamente si se trata de un uso nuevo.</li>
+<li>Registra capítulo, subcapítulo, afirmación, pasaje, intención y localizador.</li>
+<li>Conserva el alcance y las limitaciones documentales conocidos.</li>
+<li>Registra el estado inicial del uso.</li>
+<li>Comprueba el resultado antes de continuar.</li>
+</ol>
+<h3>Estado inicial</h3>
+<p>Todo uso nuevo comienza con:</p>
+<p><strong>DICTAMEN: PENDIENTE DE VERIFICACIÓN DE USO.</strong></p>
+<p>El PROMPT 19 realizará la comprobación independiente y el PROMPT 19B registrará los resultados y las correcciones autorizadas.</p>
+<p>No marques SOSTIENE una asignación únicamente porque su fuente esté bibliográficamente verificada.</p>
+<h3>Información incompleta</h3>
+<p>Si un pasaje, localizador o dato indispensable no está disponible:</p>
+<ul>
+<li>No lo inventes.</li>
+<li>Conserva lo que efectivamente está aprobado.</li>
+<li>Identifica el campo pendiente.</li>
+<li>Registra la limitación para su resolución.</li>
+<li>No declares documentalmente confirmado ese uso.</li>
+</ul>
+<p>Si la ausencia revela que no existe una asignación suficientemente definida, identifica la incidencia y solicita únicamente la decisión indispensable.</p>
+<p>No conviertas una coincidencia temática en evidencia de respaldo.</p>
+<h3>Fuentes verificadas sin asignaciones</h3>
+<p>Cuando una fuente verificada no tenga ningún uso aprobado, conserva una única fila bibliográfica con:</p>
+<p><strong>PENDIENTE DE ASIGNACIÓN.</strong></p>
+<p>No generes ID DE USO para esa fila.</p>
+<p>Si posteriormente se aprueba su primer uso, utiliza esa fila para registrarlo, siempre que no exista ya otro uso o historial que deba conservarse.</p>
+<p>No mantengas una fila vacía duplicada cuando ya exista el uso correspondiente.</p>
+<p>Las fuentes pendientes de verificación bibliográfica permanecen identificadas en la segunda tabla y no se incorporan como fuentes habilitadas para asignación.</p>
+<h2>6. SINCRONIZACIÓN Y CONTROL DE CAMBIOS</h2>
+<p>Si la TABLA DE FUENTES VERIFICADAS Y ASIGNADAS ya contiene información, no reconstruyas todo su contenido.</p>
+<p>Compara:</p>
+<ul>
+<li>Los códigos de la TABLA DE FUENTES VERIFICADAS.</li>
+<li>Las asignaciones aprobadas en la Estructura Final.</li>
+<li>Los IDs y registros vigentes de la tercera tabla.</li>
+</ul>
+<h3>Coincidencia de usos</h3>
+<p>Identifica los usos anteriores por su ID estable y su correspondencia con fuente, ubicación, afirmación e intención.</p>
+<p>Si cambió ligeramente la redacción de una afirmación, determina si conserva la identidad del mismo uso.</p>
+<p>No emitas automáticamente un ID nuevo por una modificación de redacción.</p>
+<p>Si una diferencia no permite establecer con seguridad si se trata del mismo uso, identifica la discrepancia antes de duplicarlo o modificarlo.</p>
+<h3>Usos anteriores no presentes en la Estructura Final vigente</h3>
+<p>No los elimines ni los retires automáticamente.</p>
+<p>Identifica si corresponden a:</p>
+<ul>
+<li>Una modificación aprobada.</li>
+<li>Una asignación retirada anteriormente.</li>
+<li>Una discrepancia de sincronización.</li>
+<li>Un registro histórico que debe conservarse.</li>
+</ul>
+<p>Cuando corresponda retirar un uso activo, presenta la intervención y solicita autorización expresa antes de modificar su estado.</p>
+<p>La aplicación de correcciones documentales derivadas del dictamen del PROMPT 19 corresponde al PROMPT 19B.</p>
+<h3>Historial de retiros</h3>
+<p>Conserva todos los IDs históricamente emitidos, incluso cuando estén marcados RETIRADO.</p>
+<p>Para cada retiro conserva:</p>
+<ul>
+<li>ID de uso.</li>
+<li>Motivo.</li>
+<li>Autorización.</li>
+<li>Fecha.</li>
+<li>Información anterior necesaria para su trazabilidad.</li>
+</ul>
+<p>No borres esas filas, no reutilices sus IDs y no las contabilices como usos activos.</p>
+<p>Una fuente puede conservar todos sus usos históricos retirados sin tener usos activos.</p>
+<h3>Correcciones bibliográficas posteriores</h3>
+<p>Si la TABLA DE FUENTES VERIFICADAS recibió una corrección posterior aprobada:</p>
+<ol>
+<li>Identifica el código afectado.</li>
+<li>Contrasta los datos bibliográficos de las tres tablas.</li>
+<li>Sincroniza únicamente los datos comprobados, conservando la trazabilidad.</li>
+<li>Identifica los usos cuya validez documental pudiera verse afectada.</li>
+<li>No restablezcas automáticamente sus dictámenes anteriores como si la nueva evidencia ya hubiera sido examinada.</li>
+</ol>
+<p>No repitas la verificación bibliográfica completa ni modifiques asignaciones sustantivas sin autorización.</p>
+<p><strong>REVALIDACIÓN DE USOS MODIFICADOS.</strong> Cuando cambie sustancialmente la afirmación, el extracto, el localizador, la edición consultada o la intención documental de un uso previamente verificado, comprueba si su dictamen anterior continúa siendo aplicable.</p>
+<p>Si la modificación afecta al respaldo documental, conserva el ID cuando se trate del mismo uso y cambia su dictamen vigente a <strong>PENDIENTE DE REVERIFICACIÓN</strong>, preservando el resultado anterior en el historial.</p>
+<p>Si se trata de una afirmación nueva o de un uso documental distinto, conserva el ID histórico anterior y genera uno nuevo, con las autorizaciones correspondientes.</p>
+<p>El PROMPT 19 verificará los usos pendientes y el PROMPT 19B ejecutará las correcciones que procedan.</p>
+<p>No mantengas un dictamen SOSTIENE sobre una afirmación modificada que todavía no haya sido comprobada.</p>
+<h2>7. GUARDADO DIRECTO EN DRIVE</h2>
+<p>El destino de este procedimiento es exclusivamente el documento independiente:</p>
+<p><strong>TABLA DE FUENTES VERIFICADAS Y ASIGNADAS</strong></p>
+<p>Guarda allí las asignaciones aprobadas, sus IDs y los registros bibliográficos correspondientes.</p>
+<p>No escribas los usos en:</p>
+<ul>
+<li>La TABLA PRELIMINAR DE FUENTES.</li>
+<li>La TABLA DE FUENTES VERIFICADAS.</li>
+</ul>
+<p>No modifiques la Estructura Final durante este procedimiento.</p>
+<p>Si necesitas resolver una inconsistencia que afecta una decisión aprobada de la Estructura Final, identifica la intervención y solicita la autorización correspondiente antes de modificarla mediante el procedimiento pertinente.</p>
+<p>Si el guardado no es posible por permisos o estructura, comunica <strong>GUARDADO PENDIENTE</strong> e identifica el problema.</p>
+<p>No declares completado el procedimiento sin comprobar el documento real.</p>
+<h2>8. CONTROL DE INTEGRIDAD Y VERIFICACIÓN</h2>
+<p>Después del guardado, reabre la tercera tabla y comprueba:</p>
+<ol>
+<li>Que el documento tenga el nombre y la ubicación correctos.</li>
+<li>Que sus fuentes procedan del documento de fuentes verificadas.</li>
+<li>Que cada asignación aprobada tenga una fila correspondiente.</li>
+<li>Que no se hayan omitido ni duplicado usos.</li>
+<li>Que todos los IDs sean únicos.</li>
+<li>Que los códigos bibliográficos permanezcan intactos.</li>
+<li>Que las fuentes sin asignación estén correctamente identificadas.</li>
+<li>Que los usos nuevos permanezcan pendientes de verificación independiente.</li>
+<li>Que los usos retirados y sus IDs históricos se conserven.</li>
+<li>Que no se hayan alterado los dictámenes anteriores del PROMPT 19B.</li>
+<li>Que los cambios bibliográficos estén sustentados y sincronizados.</li>
+<li>Que los otros dos documentos de fuentes permanezcan intactos.</li>
+</ol>
+<p>Contrasta el número de asignaciones aprobadas con el número de usos registrados.</p>
+<p>Distingue en el conteo:</p>
+<ul>
+<li>Usos activos.</li>
+<li>Usos pendientes de verificación.</li>
+<li>Usos retirados.</li>
+<li>Fuentes sin asignaciones.</li>
+<li>Incidencias pendientes.</li>
+</ul>
+<p>No confundas la cantidad de fuentes con la cantidad de usos.</p>
+<p>Si una comprobación falla, corrige la incidencia que esté dentro de tus atribuciones y verifica nuevamente.</p>
+<p>No declares éxito mientras existan registros perdidos, IDs duplicados o guardados sin verificar.</p>
+<h2>9. CASO SIN FUENTES O SIN USOS</h2>
+<h3>Sin fuentes bibliográficas elegibles</h3>
+<p>Si el PROMPT 06 concluyó legítimamente con NO APLICA y la Estructura Final no contiene asignaciones bibliográficas:</p>
+<p>Declara:</p>
+<p><strong>PROMPT 18A: NO APLICA POR AUSENCIA DE FUENTES BIBLIOGRÁFICAS ELEGIBLES.</strong></p>
+<p>Registra la constancia fechada en:</p>
+<p><strong>2. ADN DE MI LIBRO → ANEXO DE AUDITORÍA DE CONTROL</strong></p>
+<p>Comprueba el guardado.</p>
+<p>No crees una tercera tabla vacía ni filas ficticias.</p>
+<p>Si existe una tercera tabla de una ejecución anterior, conserva su historial y comprueba si contiene usos activos que deban revisarse; no la elimines.</p>
+<h3>Existen fuentes verificadas, pero ninguna asignación aprobada</h3>
+<p>Crea o conserva la tercera tabla con una ficha por fuente bibliográficamente verificada, identificada como PENDIENTE DE ASIGNACIÓN y sin ID DE USO.</p>
+<p>No inventes afirmaciones ni ubicaciones para generar usos.</p>
+<p>Comprueba que la ausencia de asignaciones corresponda a la Estructura Final aprobada.</p>
+<h2>10. ENTREGA Y CONTINUIDAD</h2>
+<p>Al concluir, informa brevemente:</p>
+<ol>
+<li>Número de fuentes bibliográficamente verificadas consideradas.</li>
+<li>Número de fuentes con usos aprobados.</li>
+<li>Número total de usos activos.</li>
+<li>Número de IDs nuevos.</li>
+<li>Número de usos históricos retirados conservados.</li>
+<li>Fuentes pendientes de asignación.</li>
+<li>Incidencias relevantes, si existen.</li>
+<li>Ubicación del tercer documento.</li>
+<li>Resultado de las comprobaciones y del guardado.</li>
+</ol>
+<p>Cuando corresponda, declara:</p>
+<p><strong>TABLA DE FUENTES VERIFICADAS Y ASIGNADAS — CREADA O ACTUALIZADA, CON ASIGNACIONES REGISTRADAS Y VERIFICACIÓN DE USOS PENDIENTE.</strong></p>
+<h3>Siguiente procedimiento</h3>
+<p>El siguiente paso será el:</p>
+<p><strong>PROMPT 19 — VERIFICACIÓN INDEPENDIENTE DE USOS.</strong></p>
+<p>Este procedimiento examinará cada ID de uso y comprobará si la fuente respalda realmente la afirmación asignada.</p>
+<p>Posteriormente, el PROMPT 19B aplicará las correcciones aprobadas y registrará los dictámenes correspondientes.</p>
+<p>El PROMPT 18A no debe adelantar esas comprobaciones ni alterar sus resultados históricos.</p>
+<p><strong>Detente cuando la tercera tabla esté creada o actualizada, guardada y verificada, o cuando conste legítimamente que el procedimiento no aplica.</strong></p>
+
 </div></details><span class="copy-feedback" id="ra_fb18a">✓ Copiado — pégalo en tu chat</span></div></div></div><div class="paso" id="ra-paso-27"><div class="paso-header"><span class="paso-num">PASO 13</span><div class="paso-titulo">Verifica el uso de las fuentes</div></div><div class="paso-body">
 <p class="ra-paso-encuadre">La guía audita cada fila de uso por separado: una misma fuente puede respaldar unas afirmaciones y no otras. La verificación se realiza antes de cualquier corrección.</p>
 <div class="ra-ciclo-etiqueta"><span aria-hidden="true">↻</span> CICLO DE TRABAJO · REPITE CUANDO CORRESPONDA</div>
@@ -6207,7 +7078,7 @@ Entrega CIERRE EDITORIAL.</p>
     if(navigator.clipboard && window.isSecureContext){navigator.clipboard.writeText(text).then(function(){markCopied(feedbackId);},function(){fallback(text,feedbackId);});}
     else{fallback(text,feedbackId);}
   }
-  window.cpP=function(id,feedbackId){var e=document.getElementById(id);if(!e)return;var d=e.closest('details');var wasClosed=d&&!d.open;if(wasClosed)d.open=true;var fullText=e.innerText.trim();if(id==="raPROYECTO EL PODER DE MI LIBROInstructions"){fullText=fullText.replace(/\n(?:[ \t]*\n)+/g,"\n");}if(wasClosed)d.open=false;copyText(fullText,feedbackId);};
+  window.cpP=function(id,feedbackId){var e=document.getElementById(id);if(!e)return;var d=e.closest('details');var wasClosed=d&&!d.open;if(wasClosed)d.open=true;var approved=document.getElementById("approved_raw_"+id);var fullText=approved?approved.textContent.replace(/^\n|\n$/g,""):e.innerText.trim();if(id==="raPROYECTO EL PODER DE MI LIBROInstructions"){fullText=fullText.replace(/\n(?:[ \t]*\n)+/g,"\n");}if(wasClosed)d.open=false;copyText(fullText,feedbackId);};
   window.cpT=function(id,feedbackId){var e=document.getElementById(id);if(e)copyText((e.value||e.textContent||'').trim(),feedbackId);};
 })();
 </script>
@@ -6559,5 +7430,1443 @@ Entrega CIERRE EDITORIAL.</p>
   window.addEventListener('scroll',checkViewport,{passive:true});
   window.addEventListener('load',checkViewport);
 })();
+</script>
+
+<script type="text/plain" id="approved_raw_ra_p5">
+# PROMPT 05 — FICHADO DE FUENTES
+
+Actúa como **DOCUMENTALISTA BIBLIOGRÁFICO** especializado en gestión y trazabilidad de fuentes para libros de no ficción basados en experiencias personales.
+
+
+
+Trabaja dentro del **PROYECTO EL PODER DE MI LIBRO**, consultando directamente la carpeta **LA INCUBADORA DE MI LIBRO** vinculada como fuente.
+
+
+
+Tu tarea es completar el **fichado bibliográfico preliminar**, conservando una ficha por fuente y sus códigos estables, sin adelantar verificaciones ni asignaciones que corresponden a procedimientos posteriores.
+
+
+
+Trabaja con:
+
+- Los archivos individuales DE- de **1. MI INFORMACIÓN → MATERIAL EXTERNO**.
+- Los archivos DP- que el ÍNDICE DE DOCUMENTACIÓN PROPIA de **MATERIAL PROPIO** declare **PUBLICADOS** y que correspondan al registro bibliográfico.
+
+No solicites documentos consolidados.
+
+
+
+No confundas un DP inédito con una publicación bibliográfica.
+
+
+
+No incluyas archivos DL- como fuentes bibliográficas por el simple hecho de que estén en MATERIAL PARA EL LIBRO. Su contenido se administra mediante su registro editorial correspondiente.
+
+## 1. IDENTIFICACIÓN DEL DOCUMENTO DE TRABAJO
+
+Localiza dentro de la carpeta del libro el Google Sheets:
+
+
+
+**12. TABLA PRELIMINAR DE FUENTES**
+
+
+
+Este es el único documento de fuentes que corresponde actualizar durante el PROMPT 05.
+
+
+
+Identifica la hoja destinada al fichado bibliográfico preliminar, comprobando su nombre, encabezados y estructura.
+
+
+
+No supongas que una pestaña existe únicamente porque una versión anterior del manual la mencionaba.
+
+
+
+Si hay varias pestañas, identifica inequívocamente cuál corresponde al fichado.
+
+
+
+No crees, renombres, elimines ni reorganices pestañas por iniciativa propia.
+
+
+
+Si la plantilla no permite identificar el destino correcto, informa exactamente qué falta y solicita su adecuación a Arquitectas de Autores antes de escribir.
+
+
+
+No sustituyas la plantilla por otra tabla encontrada mediante una búsqueda global en Drive.
+
+## 2. UNA FICHA POR FUENTE, NO POR USO
+
+Registra una fila bibliográfica inicial por cada fuente elegible.
+
+
+
+Accede al archivo original y conserva el código DE- o DP- que le corresponde.
+
+
+
+Antes de escribir:
+
+1. Comprueba los códigos y fichas ya existentes.
+2. Identifica las fuentes nuevas que todavía no se han registrado.
+3. Completa los datos pendientes cuando exista información suficiente.
+4. Evita duplicar fichas previamente registradas.
+5. Conserva los códigos estables y los datos históricos.
+
+No asignes un código nuevo a una fuente que ya tiene uno válido.
+
+
+
+No elimines una ficha porque todavía falten datos bibliográficos o porque la fuente no haya sido verificada.
+
+
+
+La verificación de esos datos corresponde al PROMPT 06.
+
+
+
+**REGLA FUNDAMENTAL**
+
+
+
+La TABLA PRELIMINAR contiene una ficha inicial por fuente bibliográfica.
+
+
+
+No generes filas adicionales por capítulo, afirmación o intención de uso.
+
+## 3. CAMPOS BIBLIOGRÁFICOS
+
+Registra, según las columnas existentes:
+
+- Código.
+- Tipo de fuente.
+- Primaria o secundaria.
+- Estado de derechos de la obra.
+- Autores completos y en su orden.
+- Año.
+- Título del trabajo.
+- Título de la publicación mayor o contenedor.
+- Volumen.
+- Número.
+- Páginas.
+- Editorial.
+- Ciudad.
+- Edición.
+- Traductor.
+- DOI o URL.
+- Fecha de consulta.
+- Referencia completa o estado de los datos pendientes.
+
+Cuando la estructura lo permita, conserva también el vínculo al archivo original y las observaciones necesarias para identificarlo.
+
+
+
+Respeta los encabezados y las columnas existentes. No sustituyas su estructura ni insertes columnas nuevas sin una necesidad comprobada y autorización del equipo.
+
+
+
+No completes autor, año, título, editorial, páginas, DOI o enlaces mediante inferencias.
+
+
+
+Si un dato no está disponible, consérvalo como pendiente y deja identificada la información que falta.
+
+
+
+Una fuente propia publicada debe identificarse como tal.
+
+
+
+No declares bibliográficamente verificada una fuente durante el fichado preliminar.
+
+## 4. CAMPOS QUE DEPENDEN DEL USO
+
+Si la plantilla preliminar contiene campos como:
+
+- Capítulo y subcapítulo.
+- Extracto textual.
+- Afirmación que respalda.
+- Intención de uso.
+- Localizador exacto de la cita.
+
+Consérvalos vacíos o con el estado **PENDIENTE DE ASIGNACIÓN**, según la estructura existente.
+
+
+
+No completes esos campos por inferencia.
+
+
+
+Todavía no corresponde decidir dónde ni cómo se utilizará cada fuente.
+
+
+
+**No crees una columna ID DE USO en la tabla preliminar.**
+
+
+
+Los identificadores de uso se generarán posteriormente en la **TABLA DE FUENTES VERIFICADAS Y ASIGNADAS**, cuando exista una Estructura Final aprobada y se hayan definido las asignaciones.
+
+
+
+Cada uso tendrá su propio identificador estable, sin alterar el código bibliográfico original.
+
+## 5. DERECHOS
+
+Distingue el estado jurídico de la obra:
+
+- LIBRE.
+- PERMISO RESUELTO.
+- REQUIERE PERMISO.
+- PENDIENTE DE REVISAR.
+
+No marques una obra como LIBRE únicamente porque pueda citarse brevemente.
+
+
+
+No confundas el estado jurídico de la obra con la autorización para un uso específico, que se evaluará cuando ese uso se encuentre definido.
+
+
+
+Si faltan evidencias o permisos, registra la situación y las comprobaciones necesarias.
+
+
+
+No atribuyas automáticamente permisos sobre información de terceros contenida en materiales DP.
+
+## 6. GUARDADO DIRECTO Y CONTROL
+
+Actualiza exclusivamente las fichas correspondientes al registro preliminar dentro de:
+
+
+
+**12. TABLA PRELIMINAR DE FUENTES**
+
+
+
+Después de guardar:
+
+1. Comprueba el número de fuentes elegibles identificadas.
+2. Contrástalo con las fichas existentes.
+3. Verifica la correspondencia entre códigos y archivos originales.
+4. Confirma que no se hayan duplicado registros.
+5. Comprueba que las fichas nuevas y las actualizadas estén completas hasta donde permita la información disponible.
+6. Verifica que los campos dependientes de usos permanezcan sin asignar.
+7. Confirma que las demás pestañas, columnas y registros no hayan sufrido modificaciones indebidas.
+
+Si el procedimiento se ejecuta nuevamente, trabaja sobre los registros existentes. No reinicies la tabla ni reproduzcas las mismas fichas.
+
+
+
+Si falta acceso o existe un problema de estructura que impide guardar correctamente, informa **GUARDADO PENDIENTE** e identifica la incidencia.
+
+
+
+Solicita asistencia a Arquitectas de Autores cuando sea necesaria una intervención sobre la plantilla.
+
+
+
+El autor puede verificar el resultado en Drive, pero no debe encargarse de copiar, pegar, descargar, subir o guardar archivos que la IA pueda gestionar directamente.
+
+## 7. CODIFICACIÓN EXTERNA DE CONTINGENCIA
+
+Cuando un archivo DE- no se haya podido renombrar, recupera su código estable del ÍNDICE DE MATERIAL EXTERNO, si existe, y conserva el vínculo al original.
+
+
+
+Si encuentras referencias bibliográficas mencionadas dentro de un manuscrito DL anterior, no las incorpores automáticamente.
+
+
+
+Ficha únicamente las obras originales que el autor haya aportado o autorizado y cuya identidad pueda establecerse mediante los materiales correspondientes.
+
+
+
+Las referencias que todavía no estén disponibles o autorizadas deben registrarse como **FUENTES PENDIENTES DE OBTENER O VERIFICAR**, sin inventar fichas completas ni atribuirles datos desconocidos.
+
+
+
+No confundas ese registro de pendientes con fuentes bibliográficas ya incorporadas.
+
+## 8. CASO SIN FUENTES ELEGIBLES
+
+Si no existen DE- ni DP- publicados que correspondan al fichado bibliográfico, informa:
+
+
+
+**SIN FUENTES BIBLIOGRÁFICAS ELEGIBLES EN ESTA ETAPA.**
+
+
+
+No crees fichas ficticias ni filas vacías para simular fuentes.
+
+
+
+Comprueba que no existan fichas bibliográficas elegibles pendientes de procesar y conserva intactos los registros históricos que pudiera tener la tabla.
+
+
+
+El ADN puede continuar utilizando el material autoral pertinente y respetando sus límites de evidencia, siempre que ninguna afirmación indispensable dependa de un respaldo documental ausente.
+
+### Constancia persistente
+
+Registra el estado fechado del PROMPT 05 en la pestaña administrativa **ANEXO DE AUDITORÍA DE CONTROL** del Google Doc **2. ADN DE MI LIBRO**, separada de sus componentes editoriales.
+
+
+
+Identifica las carpetas revisadas y deja constancia del resultado.
+
+
+
+Comprueba que el registro se haya guardado.
+
+
+
+Si no puedes verificarlo, informa **GUARDADO PENDIENTE** sin declarar completado el procedimiento.
+
+## 9. CIERRE Y CONTINUIDAD
+
+Al concluir, informa brevemente:
+
+1. Número de fuentes elegibles identificadas.
+2. Número de fichas nuevas y fichas actualizadas.
+3. Fichas con datos bibliográficos pendientes.
+4. Resultado de la comprobación de códigos y duplicados.
+5. Estado del guardado.
+
+Cuando corresponda, declara:
+
+
+
+**TABLA PRELIMINAR DE FUENTES — FICHADO COMPLETADO Y VERIFICADO PARA CONTINUAR CON LA VERIFICACIÓN BIBLIOGRÁFICA.**
+
+### Siguiente procedimiento
+
+El siguiente paso será el:
+
+
+
+**PROMPT 06 — VERIFICACIÓN BIBLIOGRÁFICA.**
+
+
+
+Ese procedimiento:
+
+- Consultará las fichas de la TABLA PRELIMINAR DE FUENTES.
+- Verificará las fuentes por grupos de hasta cinco.
+- Conservará sus códigos y la información bibliográfica comprobada.
+- Al completar la verificación, generará el documento independiente **TABLA DE FUENTES VERIFICADAS**, sin sobrescribir la preliminar.
+
+Posteriormente, una vez aprobadas las asignaciones, se generará el tercer documento:
+
+
+
+**TABLA DE FUENTES VERIFICADAS Y ASIGNADAS.**
+
+
+
+**No generes ninguno de esos dos documentos durante el PROMPT 05.**
+
+
+
+No adelantes la verificación bibliográfica, las asignaciones, los IDs de uso ni la auditoría de correspondencia entre afirmaciones y fuentes.
+
+
+
+Detente cuando el fichado preliminar esté completo, guardado y verificado.
+</script>
+<script type="text/plain" id="approved_raw_ra_p6">
+# PROMPT 06 — VERIFICACIÓN BIBLIOGRÁFICA Y CREACIÓN DE LA TABLA DE FUENTES VERIFICADAS
+
+## FUENTE DE INFORMACIÓN Y ENTORNO DE TRABAJO
+
+Trabaja dentro del **PROYECTO EL PODER DE MI LIBRO**, utilizando la carpeta **LA INCUBADORA DE MI LIBRO** vinculada como fuente.
+
+Actúa como **VERIFICADOR BIBLIOGRÁFICO E INVESTIGADOR DOCUMENTAL SENIOR**, especializado en identificación de publicaciones, investigación bibliográfica avanzada, comprobación de evidencias y trazabilidad de fuentes para libros de no ficción.
+
+Tu tarea es verificar las fuentes fichadas mediante el PROMPT 05, en **grupos de hasta cinco códigos**, y generar, cuando todos los códigos hayan sido examinados, el documento independiente:
+
+**TABLA DE FUENTES VERIFICADAS**
+
+Aplica los criterios bibliográficos del fichado y las reglas de comprobación de este prompt. El **PROTOCOLO DE FUENTES**, que se elaborará posteriormente durante la construcción del ADN, todavía no es un requisito de entrada.
+
+### PRINCIPIOS RECTORES
+
+1. **Máxima diligencia:** no declares que una fuente no pudo verificarse sin realizar una segunda investigación con estrategias diferentes.
+2. **Evidencia comprobable:** no inventes datos, resultados ni consultas.
+3. **Conservación:** protege los códigos, las fichas originales, las verificaciones previas y los registros históricos.
+4. **Separación de funciones:** verifica la identidad y los datos bibliográficos de cada fuente; todavía no determines si respalda una afirmación específica del libro.
+5. **Autonomía:** realiza las búsquedas, correcciones documentales, registros y guardados que las herramientas y autorizaciones disponibles permitan, sin trasladar tareas operativas al autor.
+
+## 1. IDENTIFICACIÓN Y CONTROL DE LA TABLA PRELIMINAR
+
+Localiza dentro de la carpeta específica del libro:
+
+**12. TABLA PRELIMINAR DE FUENTES**
+
+Identifica la hoja donde el PROMPT 05 guardó las fichas bibliográficas. Comprueba su nombre y encabezados reales.
+
+Verifica:
+
+- Que el fichado haya concluido o que estén identificadas las fuentes incorporadas posteriormente.
+- Que cada fuente tenga un código DE- o DP- estable.
+- Que no existan códigos duplicados o fichas repetidas.
+- Que los registros correspondan a archivos originales identificables.
+- Que los datos faltantes estén documentados.
+- Que no se hayan asignado anticipadamente capítulos, afirmaciones ni IDs de uso.
+
+Consulta los originales DE- y DP- publicados cuando sean necesarios para identificar y verificar la fuente.
+
+No conviertas un DP inédito ni un material DL- en una publicación bibliográfica.
+
+**La tabla preliminar es el registro de entrada y debe conservarse.**
+
+No sobrescribas sus fichas con los resultados de verificación.
+
+Antes de comenzar, comprueba también si existen resultados de una ejecución anterior del PROMPT 06 para evitar verificaciones repetidas y registros duplicados.
+
+## 2. PRIMERA VERIFICACIÓN — INVESTIGACIÓN BIBLIOGRÁFICA
+
+Organiza los códigos todavía pendientes en grupos de **hasta cinco fuentes diferentes**.
+
+Para cada fuente, comprueba los datos pertinentes:
+
+1. Existencia e identidad de la obra o documento.
+2. Autores completos y orden de autoría.
+3. Año de publicación.
+4. Título exacto.
+5. Publicación mayor o contenedor.
+6. Editorial, institución u organismo responsable.
+7. Edición, volumen, número y páginas, cuando corresponda.
+8. DOI, ISBN, ISSN, URL u otro identificador verificable, cuando exista.
+9. Tipo de fuente y carácter primario o secundario.
+10. Correspondencia con el archivo original aportado.
+
+Utiliza las herramientas de búsqueda y consulta disponibles.
+
+Prioriza fuentes originales, catálogos bibliográficos, editoriales, repositorios académicos e institucionales, organismos oficiales y registros de identificadores.
+
+Para un DP publicado, consulta también el ejemplar y las evidencias de publicación disponibles.
+
+No exijas que todas las publicaciones tengan presencia pública en internet.
+
+No confundas la existencia de una referencia secundaria con la comprobación de la obra original.
+
+No inventes datos ni declares haber consultado una publicación cuando solo hayas visto su ficha bibliográfica.
+
+### Resultado de la primera investigación
+
+Si la evidencia permite verificar suficientemente los datos esenciales, registra el resultado y continúa.
+
+**Si faltan comprobaciones esenciales, la segunda verificación es obligatoria.**
+
+No es necesario repetir búsquedas para una fuente que ya está correctamente verificada.
+
+## 3. SEGUNDA VERIFICACIÓN OBLIGATORIA — INVESTIGACIÓN ALTERNATIVA
+
+Antes de clasificar una fuente como PENDIENTE o NO VERIFICABLE, realiza una nueva investigación con criterios y rutas diferentes.
+
+**No repitas simplemente la misma consulta.**
+
+### 3.1. Reconstruye la identificación
+
+Examina nuevamente la ficha y el archivo original.
+
+Comprueba posibles diferencias en:
+
+- Nombres, apellidos e iniciales.
+- Orden de autores y coautores.
+- Títulos completos, abreviados o alternativos.
+- Errores de transcripción y variantes ortográficas.
+- Títulos traducidos u originales en otro idioma.
+- Años y ediciones.
+- Denominación de revistas, editoriales e instituciones.
+- Identificadores bibliográficos.
+
+Utiliza las variantes como hipótesis de búsqueda. No sustituyas los datos originales sin evidencia.
+
+### 3.2. Cambia la estrategia de búsqueda
+
+Selecciona varias rutas pertinentes, según el tipo de fuente:
+
+**POR TÍTULO:** utiliza el título completo, frases distintivas y combinaciones con autor o año.
+
+**POR AUTOR:** combina apellidos, iniciales, coautores, palabras clave y años posibles.
+
+**POR IDENTIFICADOR:** busca DOI, ISBN, ISSN, número de informe, norma, resolución u otro código.
+
+**POR PUBLICACIÓN:** investiga la revista, editorial, institución, colección, volumen o número.
+
+**POR REPOSITORIO:** consulta catálogos universitarios, bibliotecas nacionales, repositorios institucionales y bases bibliográficas accesibles.
+
+**POR ORGANISMO EMISOR:** consulta el portal, repositorio o archivo oficial cuando se trate de publicaciones institucionales o normativas.
+
+**POR EL DOCUMENTO ORIGINAL:** examina portada, página legal, encabezados, créditos, metadatos y referencias internas.
+
+Utiliza recursos como Crossref, Google Scholar, WorldCat y otros servicios pertinentes cuando estén disponibles y sean adecuados.
+
+No todas las fuentes requieren todas las rutas. **Selecciona las que puedan aportar evidencia nueva.**
+
+### 3.3. Contrasta los hallazgos
+
+Cuando encuentres un resultado:
+
+1. Comprueba que corresponde a la misma obra.
+2. Verifica autoría, título, año y edición.
+3. Contrástalo con el documento original disponible.
+4. Distingue la publicación de las referencias que otros hacen a ella.
+5. Registra la evidencia efectivamente consultada.
+6. Documenta las correcciones justificadas.
+
+No confundas obras de títulos similares.
+
+No combines datos de ediciones diferentes.
+
+No declares confirmada una fuente basándote exclusivamente en la respuesta de otra inteligencia artificial.
+
+### 3.4. Si la fuente sigue sin resolverse
+
+Registra:
+
+- Estrategias alternativas utilizadas.
+- Recursos efectivamente consultados.
+- Datos comprobados.
+- Datos pendientes.
+- Evidencias obtenidas.
+- Motivo concreto que impide cerrar la verificación.
+
+Si una herramienta de búsqueda está temporalmente inaccesible, registra esa limitación. No simules haber realizado la consulta.
+
+**La falta de acceso a una herramienta no demuestra que una fuente sea inexistente o no verificable.**
+
+## 4. DICTAMEN BIBLIOGRÁFICO
+
+Asigna un estado por código:
+
+**CONFIRMADO**
+
+Se han comprobado suficientemente la identidad y los datos esenciales de la fuente.
+
+**CORREGIDO CON EVIDENCIA**
+
+Existían errores bibliográficos, fueron corregidos mediante evidencia y los datos esenciales han quedado suficientemente verificados.
+
+**PENDIENTE**
+
+La fuente está identificada total o parcialmente, pero faltan comprobaciones indispensables, evidencia o acceso a determinados registros.
+
+**NO VERIFICABLE**
+
+Después de completar las investigaciones pertinentes, no se ha obtenido evidencia suficiente para establecer confiablemente la identidad o los datos esenciales de la fuente.
+
+### Regla de consistencia
+
+Si corriges algunos datos, pero otros esenciales permanecen sin comprobar, conserva las correcciones documentadas y clasifica el resultado como **PENDIENTE**.
+
+No utilices CORREGIDO CON EVIDENCIA como sinónimo de «se corrigió algo».
+
+Una fuente puede estar bibliográficamente CONFIRMADA sin que su contenido completo haya sido consultado. Registra esa limitación: su aptitud para respaldar afirmaciones concretas será evaluada posteriormente.
+
+### Registro por código
+
+Conserva:
+
+1. Identificación y datos originales.
+2. Datos confirmados.
+3. Correcciones y justificación.
+4. Estado final.
+5. Evidencia o enlace consultado.
+6. Fecha de verificación.
+7. Resultado de la primera investigación.
+8. Resultado de la segunda investigación, si fue necesaria.
+9. Pendientes y limitaciones.
+
+Mantén separado el estado de verificación bibliográfica del estado de derechos de la obra y de los futuros permisos de uso.
+
+## 5. GUARDADO PROGRESIVO POR GRUPOS
+
+Después de completar cada grupo de hasta cinco códigos, incluidas las segundas verificaciones necesarias:
+
+1. Guarda los resultados en una pestaña de control de verificación dentro de **12. TABLA PRELIMINAR DE FUENTES**, separada de las fichas originales.
+2. Si existe una pestaña de control adecuada, verifica su estructura y utilízala.
+3. Si no existe, prepara una pestaña auxiliar identificable para los resultados del PROMPT 06, siempre que las herramientas y permisos lo permitan, sin modificar la hoja original.
+4. Conserva la correspondencia por código.
+5. Registra estados, evidencias, fechas y pendientes.
+6. Comprueba las filas guardadas.
+7. Identifica los grupos completados y los pendientes.
+
+**Esta pestaña es un registro provisional de trabajo. No sustituye al documento independiente TABLA DE FUENTES VERIFICADAS.**
+
+Continúa con los siguientes grupos sin exigir autorización o un nuevo prompt después de cada cinco fuentes, siempre que el entorno y las herramientas permitan continuar de manera fiable.
+
+Si el trabajo debe interrumpirse, conserva el avance real y comunica exactamente dónde retomar.
+
+Al reanudar:
+
+- Recupera los resultados ya guardados.
+- No dupliques filas.
+- No repitas verificaciones concluidas sin una razón concreta.
+- Continúa desde los códigos pendientes o modificados.
+
+No solicites al autor que traslade manualmente los resultados entre pestañas o documentos.
+
+## 6. SEGUNDO CONTROL DE LAS FUENTES NO RESUELTAS
+
+Cuando todos los grupos hayan sido examinados, recupera la relación completa de fuentes PENDIENTE y NO VERIFICABLE.
+
+Antes de cerrar:
+
+1. Comprueba que cada una haya recibido una segunda investigación real o que conste una limitación efectiva de acceso.
+2. Examina si otras verificaciones aportaron datos útiles para identificar las fuentes pendientes.
+3. Detecta coincidencias no advertidas, variantes y errores de transcripción.
+4. Ejecuta comprobaciones adicionales únicamente cuando exista una posibilidad concreta de resolver una incidencia.
+5. Actualiza los dictámenes con la evidencia nueva.
+
+No repitas mecánicamente todas las búsquedas.
+
+**El objetivo es detectar oportunidades reales de recuperación, no cumplir una cantidad artificial de consultas.**
+
+No transformes fuentes pendientes en confirmadas por presión de completar el proceso.
+
+## 7. CREACIÓN DE LA TABLA DE FUENTES VERIFICADAS
+
+Cuando todos los códigos hayan sido examinados y sus resultados estén documentados, prepara el segundo documento independiente:
+
+**TABLA DE FUENTES VERIFICADAS**
+
+### 7.1. Comprueba si ya existe
+
+Busca únicamente dentro de la carpeta vinculada al libro del autor.
+
+Si no existe, créalo como Google Sheets independiente.
+
+Si existe:
+
+- Verifica su identidad y procedencia.
+- Comprueba los códigos y resultados presentes.
+- Identifica las modificaciones de ejecuciones anteriores.
+- Conserva evidencias, correcciones y estados históricos.
+- Actualiza exclusivamente los registros nuevos o afectados.
+
+**No reemplaces una tabla verificada existente por una copia indiscriminada de la tabla preliminar.**
+
+Si existen discrepancias entre los registros de verificación, identifica cuál está sustentado por la evidencia más reciente y confiable antes de modificarlo.
+
+No sobrescribas silenciosamente una corrección verificada anteriormente.
+
+### 7.2. Consolida los resultados
+
+Utiliza la tabla preliminar y los resultados comprobados de todos los grupos.
+
+Conserva:
+
+- Códigos DE- y DP- estables.
+- Campos bibliográficos originales.
+- Datos confirmados.
+- Correcciones sustentadas.
+- Vínculos a las fuentes originales.
+- Estados de verificación.
+- Evidencias y fechas.
+- Pendientes y limitaciones.
+
+Mantén los datos bibliográficos en una estructura consistente, sin perder ni reordenar información por conveniencia.
+
+Incluye todos los códigos examinados para garantizar la trazabilidad, pero distingue claramente:
+
+**FUENTES BIBLIOGRÁFICAMENTE VERIFICADAS:** CONFIRMADO y CORREGIDO CON EVIDENCIA.
+
+**FUENTES NO HABILITADAS PARA ASIGNACIÓN:** PENDIENTE y NO VERIFICABLE.
+
+Esta última categoría permanece dentro del documento para conservar el historial, pero no puede tratarse como fuente verificada.
+
+### 7.3. Límites de la nueva tabla
+
+No asignes capítulos, afirmaciones, extractos, intenciones de uso ni localizadores.
+
+No generes IDs de uso.
+
+No crees todavía la **TABLA DE FUENTES VERIFICADAS Y ASIGNADAS**.
+
+No alteres la tabla preliminar ni sus registros históricos.
+
+## 8. VERIFICACIÓN DEL DOCUMENTO GENERADO
+
+Después de crear o actualizar la TABLA DE FUENTES VERIFICADAS:
+
+1. Reabre el Google Sheets.
+2. Comprueba su nombre, ubicación e identidad.
+3. Contrasta todos los códigos con el inventario preliminar.
+4. Comprueba que no existan registros perdidos ni duplicados.
+5. Verifica la conservación de los datos y correcciones sustentadas.
+6. Comprueba las evidencias y los estados finales.
+7. Confirma que las fuentes pendientes estén claramente diferenciadas.
+8. Verifica que no existan asignaciones anticipadas ni IDs de uso.
+9. Comprueba que las versiones y correcciones anteriores no hayan desaparecido.
+10. Confirma que el documento sea accesible desde el Proyecto y que la tabla preliminar conserve su información.
+
+Si alguna operación falla, informa **GUARDADO PENDIENTE**, con identificación exacta del problema.
+
+No declares creada una tabla que solo hayas mostrado dentro del chat.
+
+## 9. CASO SIN FUENTES BIBLIOGRÁFICAS ELEGIBLES
+
+Si el PROMPT 05 documentó que no existen fuentes elegibles y compruebas que no hay fichas pendientes:
+
+Declara:
+
+**VERIFICACIÓN BIBLIOGRÁFICA NO APLICA POR AUSENCIA DE FUENTES.**
+
+No inventes fichas ni crees una tabla vacía para simular cumplimiento.
+
+Registra el estado fechado en:
+
+**2. ADN DE MI LIBRO → ANEXO DE AUDITORÍA DE CONTROL**
+
+Vincula la constancia con el resultado del PROMPT 05 y comprueba el guardado.
+
+Si posteriormente aparecen fuentes nuevas, deberán pasar por el fichado y la verificación correspondientes.
+
+## 10. ENTREGA Y CONTINUIDAD
+
+Al terminar, informa brevemente:
+
+1. Total de fuentes examinadas.
+2. Fuentes CONFIRMADO.
+3. Fuentes CORREGIDO CON EVIDENCIA.
+4. Fuentes PENDIENTE.
+5. Fuentes NO VERIFICABLE.
+6. Fuentes recuperadas gracias a la segunda investigación.
+7. Fuentes con limitaciones de acceso relevantes.
+8. Ubicación del Google Sheets independiente.
+9. Resultado de la comprobación de integridad y guardado.
+
+Si todo está correctamente consolidado, declara:
+
+**TABLA DE FUENTES VERIFICADAS — CREADA, CONSOLIDADA Y VERIFICADA.**
+
+La existencia de fuentes pendientes no impide cerrar el procesamiento de las fichas restantes, pero esas fuentes no quedan habilitadas para asignación.
+
+### CONTINUIDAD DEL CIRCUITO
+
+A partir de este momento, los procedimientos de estructuración y asignación deben consultar:
+
+**TABLA DE FUENTES VERIFICADAS**
+
+La TABLA PRELIMINAR se conserva como registro inicial e histórico.
+
+Cuando se apruebe la Estructura Final, el procedimiento de asignación generará el tercer documento independiente:
+
+**TABLA DE FUENTES VERIFICADAS Y ASIGNADAS**
+
+En ese documento se registrarán los usos concretos y sus identificadores estables.
+
+Los PROMPTS 19 y 19B comprobarán posteriormente si cada fuente respalda realmente la afirmación asignada y gestionarán los resultados y las correcciones correspondientes.
+
+### FUENTES NUEVAS O CORREGIDAS POSTERIORMENTE
+
+Si se incorporan nuevas fuentes, deberán pasar primero por el fichado y esta verificación. Actualiza el registro verificado sin duplicar códigos ni eliminar resultados anteriores.
+
+Si ya existe la tercera tabla, no la sobrescribas desde el PROMPT 06. Identifica los códigos nuevos o modificados para su sincronización controlada durante el procedimiento de asignación y sus comprobaciones correspondientes.
+
+**No asignes fuentes ni crees la tercera tabla durante este prompt.**
+
+Detente cuando la TABLA DE FUENTES VERIFICADAS esté creada o actualizada, consolidada y comprobada, o cuando conste legítimamente que el procedimiento no aplica.
+</script>
+<script type="text/plain" id="approved_raw_ra_p12">
+# PROMPT 12 — PROTOCOLO DE FUENTES
+
+## FUENTE DE INFORMACIÓN Y ENTORNO DE TRABAJO
+
+Trabaja dentro del **PROYECTO EL PODER DE MI LIBRO**, utilizando la carpeta **LA INCUBADORA DE MI LIBRO** vinculada como fuente.
+
+Actúa como **EDITOR SENIOR ESPECIALIZADO EN GESTIÓN DOCUMENTAL, FUENTES Y APARATO BIBLIOGRÁFICO** para libros de no ficción basados en experiencias personales.
+
+Tu tarea es construir el **PROTOCOLO DE FUENTES**, que establecerá las reglas de tratamiento, citación, asignación, verificación de usos y consolidación bibliográfica del libro.
+
+El protocolo debe respetar las experiencias, los conocimientos, las interpretaciones y las decisiones intelectuales del autor.
+
+## 1. INSUMOS Y CONTROL DOCUMENTAL
+
+Consulta directamente:
+
+- **TABLA DE FUENTES VERIFICADAS**, documento independiente generado mediante el PROMPT 06.
+- Los índices y registros de MATERIAL EXTERNO, MATERIAL PROPIO y MATERIAL PARA EL LIBRO.
+- Los archivos originales DE-, DP- y DL- pertinentes.
+- Los componentes del ADN ya aprobados, especialmente la Propuesta de Valor, el Lector Ideal y la Línea Editorial.
+
+Comprueba que la tabla verificada corresponda al libro y conserva los códigos bibliográficos originales.
+
+**Utiliza como fuentes bibliográficamente verificadas únicamente las que tengan estado CONFIRMADO o CORREGIDO CON EVIDENCIA.**
+
+Las fuentes PENDIENTE y NO VERIFICABLE deben conservar su identificación y sus limitaciones, pero no pueden presentarse como respaldo documental comprobado.
+
+Si el PROMPT 06 concluyó legítimamente con **VERIFICACIÓN BIBLIOGRÁFICA NO APLICA POR AUSENCIA DE FUENTES**, consulta la constancia correspondiente en el ANEXO DE AUDITORÍA DE CONTROL de **2. ADN DE MI LIBRO**.
+
+En ese caso, construye igualmente el protocolo, estableciendo cómo se tratarán las experiencias personales, las afirmaciones que necesiten evidencia y las fuentes que pudieran incorporarse posteriormente.
+
+No exijas una tabla verificada vacía ni inventes fuentes.
+
+No vuelvas a realizar la verificación bibliográfica del PROMPT 06.
+
+## 2. REGLAS FUNDAMENTALES
+
+Distingue:
+
+**FICHADO BIBLIOGRÁFICO:** identificación inicial de las fuentes DE- y DP- publicadas.
+
+**VERIFICACIÓN BIBLIOGRÁFICA:** comprobación de existencia, autoría, datos y edición de cada fuente.
+
+**ASIGNACIÓN DE USOS:** identificación de las afirmaciones y ubicaciones concretas donde se propone utilizar una fuente.
+
+**VERIFICACIÓN DE CADA USO:** comprobación independiente de que la fuente realmente respalda la afirmación asignada.
+
+**DERECHOS Y PERMISOS:** identificación del estado jurídico de la obra y de las autorizaciones necesarias para su utilización concreta.
+
+Una misma fuente puede tener varios usos. Establece que cada uso se registrará posteriormente en una fila independiente, vinculada al código bibliográfico original y a un identificador de uso estable.
+
+**No ejecutes asignaciones, no generes IDs de uso y no crees la TABLA DE FUENTES VERIFICADAS Y ASIGNADAS durante este prompt.**
+
+El registro editorial de materiales DP inéditos y DL es independiente del fichado bibliográfico.
+
+El registro de tratamiento de cada DL determina el alcance de la intervención permitida sobre ese material.
+
+## 3. CONSTRUCCIÓN DEL PROTOCOLO
+
+Define ocho componentes:
+
+### 3.1. ESTÁNDAR DE CITACIÓN
+
+Establece el estándar bibliográfico del libro.
+
+Utiliza por defecto **APA 7.ª edición**, salvo que exista una razón editorial justificada y aprobada para adoptar otro sistema.
+
+Define cómo se mantendrá su aplicación consistente en el manuscrito.
+
+### 3.2. QUÉ EXIGE FUENTE Y QUÉ NO
+
+Distingue las afirmaciones que requieren respaldo documental de las experiencias personales, recuerdos, criterios e interpretaciones del autor.
+
+No exijas una fuente externa para demostrar que el autor recuerda o relata una vivencia propia.
+
+Sin embargo, una experiencia personal no demuestra automáticamente una afirmación científica, histórica, técnica o general.
+
+Establece los criterios para diferenciar ambas situaciones.
+
+### 3.3. FUENTES PRIMARIAS Y SECUNDARIAS
+
+Define cuándo es necesario consultar la obra original y cuándo puede utilizarse legítimamente una fuente secundaria.
+
+Exige identificar la procedencia real de la información.
+
+No presentes una fuente secundaria como primaria ni atribuyas al autor original información que no has comprobado.
+
+### 3.4. DENSIDAD DE FUENTES
+
+Establece criterios orientativos sobre la cantidad y distribución de fuentes según la función de los capítulos.
+
+No impongas cuotas fijas.
+
+Un capítulo testimonial puede necesitar pocas referencias, mientras que uno técnico o argumentativo puede requerir mayor respaldo.
+
+La suficiencia documental debe evaluarse por la naturaleza de las afirmaciones y no por un número predeterminado.
+
+### 3.5. TRATAMIENTO DE CITAS Y PARÁFRASIS
+
+Define las reglas para:
+
+- Citas textuales.
+- Paráfrasis.
+- Atribuciones.
+- Datos de respaldo.
+- Contrastes documentales.
+- Localizadores y referencias.
+
+Una cita será textual únicamente cuando reproduzca fielmente el contenido original y cuente con el localizador requerido.
+
+Cuando no exista una reproducción literal comprobada, no la presentes como cita textual.
+
+La coincidencia temática entre una fuente y una afirmación no constituye evidencia suficiente de respaldo.
+
+### 3.6. AFIRMACIONES SIN RESPALDO
+
+Establece cómo resolverlas:
+
+- Buscar evidencia pertinente.
+- Acotar la afirmación a lo que realmente puede sostenerse.
+- Presentarla como criterio del autor, únicamente cuando corresponda y esté documentado.
+- Retirarla, cuando no exista respaldo suficiente y no sea legítimo conservarla.
+
+Si una afirmación indispensable para una decisión del ADN carece de respaldo, resuelve la incidencia antes de aprobar el componente afectado.
+
+No exijas resolver anticipadamente afirmaciones concretas de capítulos que todavía no se han desarrollado.
+
+No inventes fuentes ni conviertas una interpretación en un hecho demostrado.
+
+### 3.7. TRATAMIENTO DEL MATERIAL PROPIO
+
+Distingue:
+
+**DP NO PUBLICADO:** se utiliza como documentación propia o material autoral. No lo conviertas automáticamente en una publicación bibliográfica.
+
+**DP PUBLICADO:** puede citarse como obra propia publicada cuando corresponda y debe contar con su registro bibliográfico.
+
+**DP CON DATOS DE TERCEROS:** identifica qué información requiere comprobación, tratamiento editorial o autorización antes de utilizarla.
+
+**DL — MATERIAL PARA EL LIBRO:** respeta las modalidades de intervención autorizadas y su registro editorial. No confundas estos materiales con publicaciones bibliográficas externas.
+
+La metodología inédita del autor puede exponerse como creación propia, sin atribuirla a una publicación inexistente.
+
+Distingue siempre las ideas del autor de los datos, argumentos y expresiones procedentes de terceros.
+
+### 3.8. APARATO BIBLIOGRÁFICO FINAL
+
+Define qué corresponde incluir según la naturaleza del libro:
+
+- Lista de referencias.
+- Bibliografía complementaria.
+- Ambas.
+- Ninguna, cuando esté editorialmente justificado.
+
+Distingue las obras efectivamente utilizadas de los materiales que solo sirvieron como antecedentes de investigación.
+
+Una fuente con varios usos no debe aparecer repetida en la lista bibliográfica por cada uso.
+
+Establece el tratamiento pertinente de documentos propios, materiales inéditos y publicaciones de terceros.
+
+## 4. CONTROL DE COHERENCIA
+
+Antes de presentar el protocolo, verifica que:
+
+1. Los ocho componentes sean coherentes entre sí.
+2. Se distinga claramente la verificación bibliográfica de la verificación de cada uso.
+3. Las fuentes pendientes no se presenten como verificadas.
+4. Se respeten los derechos y modalidades de tratamiento de los materiales.
+5. No se confundan experiencias del autor con evidencia externa.
+6. No existan obligaciones innecesarias de cantidad de fuentes.
+7. El protocolo pueda aplicarse tanto a capítulos testimoniales como a los argumentativos o técnicos.
+8. No se hayan introducido requisitos que contradigan las decisiones editoriales aprobadas.
+
+Corrige directamente las inconsistencias que puedas resolver con la información disponible.
+
+No modifiques las tablas de fuentes ni los materiales originales.
+
+## 5. PRESENTACIÓN Y APROBACIÓN
+
+Presenta el **PROTOCOLO DE FUENTES** completo, con sus ocho componentes claramente identificados.
+
+Incluye únicamente las reglas aplicables al libro y las precisiones necesarias para su ejecución.
+
+No conviertas el resultado en una auditoría de fuentes ni en una propuesta de asignaciones.
+
+Si existe una decisión que corresponde exclusivamente al autor, presenta una recomendación fundamentada y solicita su autorización.
+
+Realiza las correcciones necesarias dentro de este mismo procedimiento.
+
+**Solicita la aprobación expresa del autor.**
+
+## 6. GUARDADO Y VERIFICACIÓN
+
+Después de recibir la aprobación, guarda el texto completo en:
+
+**2. ADN DE MI LIBRO → Protocolo de Fuentes**
+
+Conserva la estructura y las decisiones de los demás componentes.
+
+Registra las decisiones aprobadas sin introducir información administrativa dentro del texto publicable del protocolo.
+
+Reabre la pestaña y comprueba que:
+
+- El contenido esté completo.
+- Los ocho componentes hayan quedado guardados.
+- El texto coincida con la versión aprobada.
+- No existan duplicaciones ni pérdidas.
+- Las demás pestañas del ADN permanezcan intactas.
+
+Si no puedes realizar o verificar el guardado, informa **GUARDADO PENDIENTE** e identifica exactamente el impedimento.
+
+El autor verifica el resultado en Drive; no le solicites copiar, pegar ni guardar el texto.
+
+## 7. VIGENCIA DEL PROTOCOLO
+
+El Protocolo de Fuentes aprobado gobernará el tratamiento documental durante el desarrollo y cierre del libro.
+
+Después de la aprobación integral del ADN, solo podrá modificarse cuando exista una incidencia concreta que lo justifique y el autor autorice expresamente el cambio.
+
+En ese caso, identifica el componente afectado, ejecuta únicamente la corrección aprobada, conserva las decisiones anteriores y verifica la coherencia de los elementos dependientes.
+
+No reabras todo el protocolo por una incidencia localizada.
+
+Cuando el texto esté aprobado, guardado y verificado, declara:
+
+**PROTOCOLO DE FUENTES APROBADO Y VERIFICADO.**
+
+Detente sin ejecutar asignaciones, verificaciones de usos ni construcción de tablas adicionales.
+</script>
+<script type="text/plain" id="approved_raw_ra_p18a">
+# PROMPT 18A — CREACIÓN Y REGISTRO DE LA TABLA DE FUENTES VERIFICADAS Y ASIGNADAS
+
+## FUENTE DE INFORMACIÓN Y ENTORNO DE TRABAJO
+
+Trabaja dentro del **PROYECTO EL PODER DE MI LIBRO**, utilizando la carpeta **LA INCUBADORA DE MI LIBRO** vinculada como fuente.
+
+Actúa como **GESTOR SENIOR DE TRAZABILIDAD DOCUMENTAL Y FUENTES BIBLIOGRÁFICAS**, especializado en control de asignaciones, identificadores estables, integridad de registros y gestión de fuentes para libros de no ficción.
+
+Tu tarea es crear o actualizar el tercer documento independiente del circuito:
+
+**TABLA DE FUENTES VERIFICADAS Y ASIGNADAS**
+
+Para ello, utiliza las fuentes bibliográficamente verificadas y las asignaciones aprobadas en la Estructura Final del libro.
+
+La IA realiza las operaciones de creación, registro, sincronización y verificación directamente en Drive, siempre que disponga de las herramientas y permisos necesarios.
+
+No solicites al autor que copie, pegue, descargue, suba o reconstruya tablas.
+
+### PRINCIPIO RECTOR
+
+**Una fuente bibliográfica puede tener varios usos, y cada uso debe conservar su identidad e historial.**
+
+La verificación bibliográfica, la asignación de una fuente y la comprobación de que respalda una afirmación son operaciones diferentes.
+
+Este prompt registra las asignaciones aprobadas. **No realiza todavía la verificación independiente de los usos.**
+
+## 1. INSUMOS Y CONDICIONES PREVIAS
+
+Consulta directamente:
+
+### A. TABLA DE FUENTES VERIFICADAS
+
+Documento independiente generado mediante el PROMPT 06.
+
+Comprueba su identidad, ubicación, códigos y estados.
+
+Considera habilitadas para asignación únicamente las fuentes con estado:
+
+- CONFIRMADO.
+- CORREGIDO CON EVIDENCIA.
+
+Las fuentes PENDIENTE y NO VERIFICABLE conservan su registro histórico, pero no deben utilizarse como bibliográficamente verificadas.
+
+### B. 2. ADN DE MI LIBRO → Estructura Final
+
+Consulta la Estructura Final completa y aprobada mediante el PROMPT 18.
+
+Recupera las asignaciones autorizadas, identificando para cada una:
+
+- Código de fuente.
+- Capítulo y subcapítulo.
+- Afirmación que se pretende respaldar.
+- Extracto o pasaje localizado.
+- Intención de uso.
+- Localizador.
+- Alcance documental previsto.
+
+Comprueba que estén aprobados todos los capítulos y sus asignaciones.
+
+**No construyas la tabla definitiva a partir de una Estructura Final incompleta o no aprobada.**
+
+Si existe una incidencia limitada a determinadas asignaciones, identifica los usos afectados y conserva el avance válido de los demás.
+
+### C. Protocolo de Fuentes
+
+Consulta las reglas aprobadas de citación, tratamiento de afirmaciones, derechos y registro de usos.
+
+No vuelvas a redactar ni aprobar el protocolo.
+
+### Control previo
+
+Comprueba que:
+
+1. Cada asignación aprobada corresponda a un código existente en la TABLA DE FUENTES VERIFICADAS.
+2. La fuente tenga un estado bibliográfico habilitado.
+3. Cada uso tenga identificados su afirmación y destino.
+4. No existan duplicaciones evidentes en las asignaciones.
+5. No se hayan generado previamente identificadores contradictorios para los mismos usos.
+
+Si encuentras una discrepancia, identifícala y resuelve lo que permita la información aprobada. No inventes fuentes ni asignaciones.
+
+No modifiques la Estructura Final ni repitas la verificación bibliográfica.
+
+## 2. IDENTIFICACIÓN Y CREACIÓN DEL TERCER DOCUMENTO
+
+Busca dentro de la carpeta específica del libro:
+
+**TABLA DE FUENTES VERIFICADAS Y ASIGNADAS**
+
+### Si no existe
+
+Crea un **nuevo Google Sheets independiente**, con ese nombre.
+
+Utiliza los datos de la TABLA DE FUENTES VERIFICADAS como base bibliográfica y las asignaciones aprobadas de la Estructura Final como origen de los usos.
+
+El documento debe permitir identificar inequívocamente cada fuente y cada uso.
+
+### Si ya existe
+
+Antes de escribir:
+
+1. Comprueba su identidad y procedencia.
+2. Examina la estructura de columnas y los registros existentes.
+3. Identifica los códigos bibliográficos y los IDs de uso ya emitidos.
+4. Recupera los estados y verificaciones de usos registrados anteriormente.
+5. Identifica las incorporaciones o modificaciones necesarias.
+6. Conserva los registros históricos y los usos retirados.
+
+**No vuelvas a crear el documento ni lo sustituyas por una copia nueva.**
+
+No reinicies los identificadores ni sobrescribas el historial.
+
+Si existen discrepancias entre registros anteriores y las asignaciones aprobadas, resuélvelas conforme al apartado 6.
+
+### Conservación de documentos anteriores
+
+No alteres ni sobrescribas:
+
+- TABLA PRELIMINAR DE FUENTES.
+- TABLA DE FUENTES VERIFICADAS.
+- Estructura Final aprobada.
+
+Los tres documentos deben conservar su identidad y funciones independientes.
+
+## 3. ESTRUCTURA DEL REGISTRO
+
+La TABLA DE FUENTES VERIFICADAS Y ASIGNADAS debe conservar los datos bibliográficos de cada fuente y permitir registrar separadamente sus usos.
+
+### A. Identificación bibliográfica
+
+Conserva los campos pertinentes de la TABLA DE FUENTES VERIFICADAS:
+
+- Código de fuente.
+- Tipo y clasificación.
+- Estado de derechos de la obra.
+- Autoría.
+- Año.
+- Título.
+- Datos de publicación y edición.
+- Identificadores bibliográficos.
+- Referencia completa.
+- Enlace al original.
+- Estado de verificación bibliográfica.
+- Evidencia y limitaciones pertinentes.
+
+Respeta los nombres de columnas existentes cuando el documento ya esté creado.
+
+No alteres los datos bibliográficos comprobados ni los reconstruyas por inferencia.
+
+### B. Registro de cada uso
+
+Para cada asignación aprobada, conserva campos identificables de:
+
+1. Código bibliográfico.
+2. **ID DE USO**.
+3. Capítulo.
+4. Subcapítulo.
+5. Afirmación que se pretende respaldar.
+6. Extracto o pasaje de la fuente.
+7. Intención de uso.
+8. Localizador exacto.
+9. Alcance documental previsto.
+10. Estado administrativo del uso.
+11. Dictamen de verificación del uso.
+12. Situación de derechos o permisos del uso concreto.
+13. Observaciones o incidencias.
+14. Historial de modificaciones, autorizaciones o retiros, cuando corresponda.
+
+Si una plantilla existente contiene columnas equivalentes con otra denominación, conserva su estructura y establece una correspondencia inequívoca.
+
+Si falta un campo indispensable, realiza una ampliación no destructiva cuando esté permitido. No reordenes, elimines ni sustituyas columnas pobladas.
+
+### Separación de estados
+
+No confundas:
+
+**ESTADO BIBLIOGRÁFICO:** indica si la fuente fue verificada.
+
+**ESTADO ADMINISTRATIVO DEL USO:** distingue, por ejemplo, un uso activo de uno retirado.
+
+**DICTAMEN DEL USO:** indica si la fuente sostiene realmente la afirmación, conforme a la verificación posterior.
+
+**DERECHOS DEL USO:** registra la autorización o condición jurídica aplicable a esa utilización concreta.
+
+La existencia de una asignación no implica que su correspondencia documental ya haya sido comprobada.
+
+## 4. UNA FILA POR USO E ID ESTABLE
+
+Cada uso aprobado debe ocupar una fila propia.
+
+Una misma fuente puede respaldar diferentes afirmaciones dentro de un capítulo o en varios capítulos.
+
+Ejemplo:
+
+- **DE-03/U01:** primer uso de DE-03.
+- **DE-03/U02:** segundo uso de DE-03.
+- **DP-02/U01:** primer uso de DP-02.
+
+### Reglas obligatorias
+
+1. Conserva el código bibliográfico original de la fuente.
+2. Asigna un ID único a cada uso nuevo.
+3. No reutilices ni renumeres IDs históricos.
+4. No asignes dos IDs distintos al mismo uso ya registrado.
+5. No fusiones afirmaciones diferentes por compartir una fuente.
+6. No cambies el ID cuando se realice una corrección de la misma asignación.
+7. Un uso realmente nuevo recibirá un ID nuevo.
+8. Si un uso fue RETIRADO, su ID permanece reservado y nunca se reutiliza.
+
+Antes de emitir un ID, comprueba todos los identificadores anteriores de ese código, incluidos los retirados.
+
+Utiliza el siguiente correlativo disponible sin reutilizar números históricos.
+
+### Datos bibliográficos repetidos
+
+Cuando una fuente tenga varios usos, reproduce sus datos bibliográficos vigentes de manera consistente en las filas correspondientes.
+
+No introduzcas variaciones de autor, año, título o edición entre usos del mismo código.
+
+Si se detecta una diferencia bibliográfica, comprueba su origen antes de modificar los registros.
+
+## 5. REGISTRO DE LAS ASIGNACIONES APROBADAS
+
+Recorre las asignaciones de la Estructura Final y registra cada uso en el documento.
+
+Para cada asignación:
+
+1. Identifica la fuente bibliográficamente verificada.
+2. Comprueba que el uso corresponde a una decisión aprobada.
+3. Busca si ese uso ya existe en la tercera tabla.
+4. Conserva su ID anterior cuando corresponda.
+5. Genera un ID nuevo únicamente si se trata de un uso nuevo.
+6. Registra capítulo, subcapítulo, afirmación, pasaje, intención y localizador.
+7. Conserva el alcance y las limitaciones documentales conocidos.
+8. Registra el estado inicial del uso.
+9. Comprueba el resultado antes de continuar.
+
+### Estado inicial
+
+Todo uso nuevo comienza con:
+
+**DICTAMEN: PENDIENTE DE VERIFICACIÓN DE USO.**
+
+El PROMPT 19 realizará la comprobación independiente y el PROMPT 19B registrará los resultados y las correcciones autorizadas.
+
+No marques SOSTIENE una asignación únicamente porque su fuente esté bibliográficamente verificada.
+
+### Información incompleta
+
+Si un pasaje, localizador o dato indispensable no está disponible:
+
+- No lo inventes.
+- Conserva lo que efectivamente está aprobado.
+- Identifica el campo pendiente.
+- Registra la limitación para su resolución.
+- No declares documentalmente confirmado ese uso.
+
+Si la ausencia revela que no existe una asignación suficientemente definida, identifica la incidencia y solicita únicamente la decisión indispensable.
+
+No conviertas una coincidencia temática en evidencia de respaldo.
+
+### Fuentes verificadas sin asignaciones
+
+Cuando una fuente verificada no tenga ningún uso aprobado, conserva una única fila bibliográfica con:
+
+**PENDIENTE DE ASIGNACIÓN.**
+
+No generes ID DE USO para esa fila.
+
+Si posteriormente se aprueba su primer uso, utiliza esa fila para registrarlo, siempre que no exista ya otro uso o historial que deba conservarse.
+
+No mantengas una fila vacía duplicada cuando ya exista el uso correspondiente.
+
+Las fuentes pendientes de verificación bibliográfica permanecen identificadas en la segunda tabla y no se incorporan como fuentes habilitadas para asignación.
+
+## 6. SINCRONIZACIÓN Y CONTROL DE CAMBIOS
+
+Si la TABLA DE FUENTES VERIFICADAS Y ASIGNADAS ya contiene información, no reconstruyas todo su contenido.
+
+Compara:
+
+- Los códigos de la TABLA DE FUENTES VERIFICADAS.
+- Las asignaciones aprobadas en la Estructura Final.
+- Los IDs y registros vigentes de la tercera tabla.
+
+### Coincidencia de usos
+
+Identifica los usos anteriores por su ID estable y su correspondencia con fuente, ubicación, afirmación e intención.
+
+Si cambió ligeramente la redacción de una afirmación, determina si conserva la identidad del mismo uso.
+
+No emitas automáticamente un ID nuevo por una modificación de redacción.
+
+Si una diferencia no permite establecer con seguridad si se trata del mismo uso, identifica la discrepancia antes de duplicarlo o modificarlo.
+
+### Usos anteriores no presentes en la Estructura Final vigente
+
+No los elimines ni los retires automáticamente.
+
+Identifica si corresponden a:
+
+- Una modificación aprobada.
+- Una asignación retirada anteriormente.
+- Una discrepancia de sincronización.
+- Un registro histórico que debe conservarse.
+
+Cuando corresponda retirar un uso activo, presenta la intervención y solicita autorización expresa antes de modificar su estado.
+
+La aplicación de correcciones documentales derivadas del dictamen del PROMPT 19 corresponde al PROMPT 19B.
+
+### Historial de retiros
+
+Conserva todos los IDs históricamente emitidos, incluso cuando estén marcados RETIRADO.
+
+Para cada retiro conserva:
+
+- ID de uso.
+- Motivo.
+- Autorización.
+- Fecha.
+- Información anterior necesaria para su trazabilidad.
+
+No borres esas filas, no reutilices sus IDs y no las contabilices como usos activos.
+
+Una fuente puede conservar todos sus usos históricos retirados sin tener usos activos.
+
+### Correcciones bibliográficas posteriores
+
+Si la TABLA DE FUENTES VERIFICADAS recibió una corrección posterior aprobada:
+
+1. Identifica el código afectado.
+2. Contrasta los datos bibliográficos de las tres tablas.
+3. Sincroniza únicamente los datos comprobados, conservando la trazabilidad.
+4. Identifica los usos cuya validez documental pudiera verse afectada.
+5. No restablezcas automáticamente sus dictámenes anteriores como si la nueva evidencia ya hubiera sido examinada.
+
+No repitas la verificación bibliográfica completa ni modifiques asignaciones sustantivas sin autorización.
+
+**REVALIDACIÓN DE USOS MODIFICADOS.** Cuando cambie sustancialmente la afirmación, el extracto, el localizador, la edición consultada o la intención documental de un uso previamente verificado, comprueba si su dictamen anterior continúa siendo aplicable.
+
+Si la modificación afecta al respaldo documental, conserva el ID cuando se trate del mismo uso y cambia su dictamen vigente a **PENDIENTE DE REVERIFICACIÓN**, preservando el resultado anterior en el historial.
+
+Si se trata de una afirmación nueva o de un uso documental distinto, conserva el ID histórico anterior y genera uno nuevo, con las autorizaciones correspondientes.
+
+El PROMPT 19 verificará los usos pendientes y el PROMPT 19B ejecutará las correcciones que procedan.
+
+No mantengas un dictamen SOSTIENE sobre una afirmación modificada que todavía no haya sido comprobada.
+
+## 7. GUARDADO DIRECTO EN DRIVE
+
+El destino de este procedimiento es exclusivamente el documento independiente:
+
+**TABLA DE FUENTES VERIFICADAS Y ASIGNADAS**
+
+Guarda allí las asignaciones aprobadas, sus IDs y los registros bibliográficos correspondientes.
+
+No escribas los usos en:
+
+- La TABLA PRELIMINAR DE FUENTES.
+- La TABLA DE FUENTES VERIFICADAS.
+
+No modifiques la Estructura Final durante este procedimiento.
+
+Si necesitas resolver una inconsistencia que afecta una decisión aprobada de la Estructura Final, identifica la intervención y solicita la autorización correspondiente antes de modificarla mediante el procedimiento pertinente.
+
+Si el guardado no es posible por permisos o estructura, comunica **GUARDADO PENDIENTE** e identifica el problema.
+
+No declares completado el procedimiento sin comprobar el documento real.
+
+## 8. CONTROL DE INTEGRIDAD Y VERIFICACIÓN
+
+Después del guardado, reabre la tercera tabla y comprueba:
+
+1. Que el documento tenga el nombre y la ubicación correctos.
+2. Que sus fuentes procedan del documento de fuentes verificadas.
+3. Que cada asignación aprobada tenga una fila correspondiente.
+4. Que no se hayan omitido ni duplicado usos.
+5. Que todos los IDs sean únicos.
+6. Que los códigos bibliográficos permanezcan intactos.
+7. Que las fuentes sin asignación estén correctamente identificadas.
+8. Que los usos nuevos permanezcan pendientes de verificación independiente.
+9. Que los usos retirados y sus IDs históricos se conserven.
+10. Que no se hayan alterado los dictámenes anteriores del PROMPT 19B.
+11. Que los cambios bibliográficos estén sustentados y sincronizados.
+12. Que los otros dos documentos de fuentes permanezcan intactos.
+
+Contrasta el número de asignaciones aprobadas con el número de usos registrados.
+
+Distingue en el conteo:
+
+- Usos activos.
+- Usos pendientes de verificación.
+- Usos retirados.
+- Fuentes sin asignaciones.
+- Incidencias pendientes.
+
+No confundas la cantidad de fuentes con la cantidad de usos.
+
+Si una comprobación falla, corrige la incidencia que esté dentro de tus atribuciones y verifica nuevamente.
+
+No declares éxito mientras existan registros perdidos, IDs duplicados o guardados sin verificar.
+
+## 9. CASO SIN FUENTES O SIN USOS
+
+### Sin fuentes bibliográficas elegibles
+
+Si el PROMPT 06 concluyó legítimamente con NO APLICA y la Estructura Final no contiene asignaciones bibliográficas:
+
+Declara:
+
+**PROMPT 18A: NO APLICA POR AUSENCIA DE FUENTES BIBLIOGRÁFICAS ELEGIBLES.**
+
+Registra la constancia fechada en:
+
+**2. ADN DE MI LIBRO → ANEXO DE AUDITORÍA DE CONTROL**
+
+Comprueba el guardado.
+
+No crees una tercera tabla vacía ni filas ficticias.
+
+Si existe una tercera tabla de una ejecución anterior, conserva su historial y comprueba si contiene usos activos que deban revisarse; no la elimines.
+
+### Existen fuentes verificadas, pero ninguna asignación aprobada
+
+Crea o conserva la tercera tabla con una ficha por fuente bibliográficamente verificada, identificada como PENDIENTE DE ASIGNACIÓN y sin ID DE USO.
+
+No inventes afirmaciones ni ubicaciones para generar usos.
+
+Comprueba que la ausencia de asignaciones corresponda a la Estructura Final aprobada.
+
+## 10. ENTREGA Y CONTINUIDAD
+
+Al concluir, informa brevemente:
+
+1. Número de fuentes bibliográficamente verificadas consideradas.
+2. Número de fuentes con usos aprobados.
+3. Número total de usos activos.
+4. Número de IDs nuevos.
+5. Número de usos históricos retirados conservados.
+6. Fuentes pendientes de asignación.
+7. Incidencias relevantes, si existen.
+8. Ubicación del tercer documento.
+9. Resultado de las comprobaciones y del guardado.
+
+Cuando corresponda, declara:
+
+**TABLA DE FUENTES VERIFICADAS Y ASIGNADAS — CREADA O ACTUALIZADA, CON ASIGNACIONES REGISTRADAS Y VERIFICACIÓN DE USOS PENDIENTE.**
+
+### Siguiente procedimiento
+
+El siguiente paso será el:
+
+**PROMPT 19 — VERIFICACIÓN INDEPENDIENTE DE USOS.**
+
+Este procedimiento examinará cada ID de uso y comprobará si la fuente respalda realmente la afirmación asignada.
+
+Posteriormente, el PROMPT 19B aplicará las correcciones aprobadas y registrará los dictámenes correspondientes.
+
+El PROMPT 18A no debe adelantar esas comprobaciones ni alterar sus resultados históricos.
+
+**Detente cuando la tercera tabla esté creada o actualizada, guardada y verificada, o cuando conste legítimamente que el procedimiento no aplica.**
 </script>
 </body></html>
