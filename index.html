@@ -1311,7 +1311,7 @@ ol.lista li,ul.lista li{font-size:13.5px!important;line-height:1.5!important;mar
   border-color: #2E9E5B;
   color: white;
 }
-.sidenav a.nav-done .cb::after { content: "✓"; }
+.sidenav a.nav-done .cb::after { content: none; }
 .sidenav a.nav-done { opacity: 0.55; }
 .sidenav a.nav-done b { text-decoration: line-through; text-decoration-color: #aaa; }
 .sidenav a .nav-text { flex: 1; min-width: 0; display: block; }
@@ -2255,86 +2255,128 @@ main.doc .intro.bienvenida .bv-deseo{font-family:Georgia,'Times New Roman',serif
 <div style="font-size:0.93em;color:#78350f;line-height:1.5;">
 <p style="margin:0;"><strong>IMPORTANTE — NO MODIFIQUES ESTA ESTRUCTURA</strong></p>
 </div>
-</div><p>Así debe verse tu carpeta de trabajo <strong>LA INCUBADORA DE MI LIBRO</strong>:</p><div aria-label="Estructura de LA INCUBADORA DE MI LIBRO" class="tree"><div class="lc-title">ESTRUCTURA DE GOOGLE DRIVE · DOCUMENTOS DE TRABAJO</div><ul class="tree-root"><li class="tree-item tree-folder"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v11a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1Z"></path></svg><span>LA INCUBADORA DE MI LIBRO</span></div><ul><li class="tree-item tree-doc"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"></path><path d="M14 2v6h5M8 12h7M8 16h7"></path></svg><span>FUNDAMENTOS LITERARIOS PARA LIBROS DE NO FICCIÓN.pdf <small style="font-weight:400;color:var(--text-soft)">(PDF de consulta metodológica de la IA)</small></span></div></li><li class="tree-item tree-folder"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v11a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1Z"></path></svg><span>1. MI INFORMACIÓN</span></div><ul><li class="tree-item tree-doc"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"></path><path d="M14 2v6h5M8 12h7M8 16h7"></path></svg><span>Cuestionario N.º 1: Criterio y voz del autor</span></div></li><li class="tree-item tree-doc"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"></path><path d="M14 2v6h5M8 12h7M8 16h7"></path></svg><span>Cuestionario N.º 2: Mi lector</span></div></li><li class="tree-item tree-doc"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"></path><path d="M14 2v6h5M8 12h7M8 16h7"></path></svg><span>HISTORIAS <small style="font-weight:400;color:var(--text-soft)">(pestañas Historia N — Título, a medida que se aprueben)</small></span></div></li><li class="tree-item tree-folder"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v11a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1Z"></path></svg><span>MATERIAL PROPIO</span></div></li><li class="tree-item tree-folder"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v11a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1Z"></path></svg><span>MATERIAL EXTERNO</span></div></li><li class="tree-item tree-folder"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v11a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1Z"></path></svg><span>MATERIAL PARA EL LIBRO</span></div></li></ul></li><li class="tree-item tree-doc"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"></path><path d="M14 2v6h5M8 12h7M8 16h7"></path></svg><span>2. ADN DE MI LIBRO</span></div><ul><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>Propuesta de Valor + Tesis Central</span></div></li><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>Lector Ideal + Mapa de Conocimiento</span></div></li><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>Línea Editorial</span></div></li><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>Guía de Estilo y Voz</span></div></li><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>Protocolo de Fuentes</span></div></li><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>Mapa de Experiencias e Historias</span></div></li><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>Arquitectura de Capítulos</span></div></li><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>Prueba de Argumentación y Transferencia</span></div></li><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>Presupuesto de Extensión</span></div></li><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>Estructura Final</span></div></li><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>ANEXO DE AUDITORÍA DE CONTROL</span></div></li></ul></li><li class="tree-item tree-doc"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"></path><path d="M14 2v6h5M8 12h7M8 16h7"></path></svg><span>3. CICLO 1 <small style="font-weight:400;color:var(--text-soft)">(pestañas de capítulos según la ejecución)</small></span></div><ul><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>Fichas de Continuidad</span></div></li></ul></li><li class="tree-item tree-doc"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"></path><path d="M14 2v6h5M8 12h7M8 16h7"></path></svg><span>4. DIAGNÓSTICO DE CICLO 1</span></div></li><li class="tree-item tree-doc"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"></path><path d="M14 2v6h5M8 12h7M8 16h7"></path></svg><span>5. CICLO 2 <small style="font-weight:400;color:var(--text-soft)">(al ejecutar el Prompt 31: copia íntegra de CICLO 1 REVISADO; conserva sus pestañas)</small></span></div></li><li class="tree-item tree-doc"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"></path><path d="M14 2v6h5M8 12h7M8 16h7"></path></svg><span>6. BASE MAESTRA DE EJECUCIÓN</span></div></li><li class="tree-item tree-doc"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"></path><path d="M14 2v6h5M8 12h7M8 16h7"></path></svg><span>7. LECTURA DEL AUTOR</span></div></li><li class="tree-item tree-doc"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"></path><path d="M14 2v6h5M8 12h7M8 16h7"></path></svg><span>8. REPORTE DE INTERVENCIÓN Y PERFIL DE VICIOS</span></div></li><li class="tree-item tree-doc"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"></path><path d="M14 2v6h5M8 12h7M8 16h7"></path></svg><span>9. CIERRE EDITORIAL</span></div><ul><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>Diagnóstico Final</span></div></li><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>Correcciones por Capítulo</span></div></li><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>Auditoría de Experiencias y Terceros</span></div></li><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>Versiones Pulidas Aprobadas</span></div></li><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>Introducción</span></div></li><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>Lista de Referencias y aparato bibliográfico</span></div></li><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>Auditoría Final</span></div></li><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>Páginas Adicionales</span></div></li></ul></li><li class="tree-item tree-doc"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"></path><path d="M14 2v6h5M8 12h7M8 16h7"></path></svg><span>10. MANUSCRITO FINAL</span></div></li><li class="tree-item tree-doc"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"></path><path d="M14 2v6h5M8 12h7M8 16h7"></path></svg><span>11. PRODUCCIÓN Y PUBLICACIÓN <small style="font-weight:400;color:var(--text-soft)">(19 pestañas; se muestran las dos utilizadas por este manual)</small></span></div><ul><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>Título</span></div></li><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>Posicionamiento comercial</span></div></li></ul></li><li class="tree-item tree-doc"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"></path><path d="M14 2v6h5M8 12h7M8 16h7"></path></svg><span>12. TABLA PRELIMINAR DE FUENTES <small style="font-weight:400;color:var(--text-soft)">(Google Sheets; hoja de fichado y control de verificación según el Prompt 06)</small></span></div></li></ul></li></ul><div class="tree-note"><strong>Documentos que se generan durante la ruta, en la carpeta principal</strong><ul style="margin-top:7px"><li class="tree-item tree-doc"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"></path><path d="M14 2v6h5M8 12h7M8 16h7"></path></svg><span>TABLA DE FUENTES VERIFICADAS <small style="font-weight:400;color:var(--text-soft)">(Google Sheets · Prompt 06, si corresponde)</small></span></div></li><li class="tree-item tree-doc"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"></path><path d="M14 2v6h5M8 12h7M8 16h7"></path></svg><span>TABLA DE FUENTES VERIFICADAS Y ASIGNADAS <small style="font-weight:400;color:var(--text-soft)">(Google Sheets · Prompt 18A, si corresponde)</small></span></div></li><li class="tree-item tree-doc"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"></path><path d="M14 2v6h5M8 12h7M8 16h7"></path></svg><span>CICLO 1 REVISADO <small style="font-weight:400;color:var(--text-soft)">(copia de trabajo · Prompt 28)</small></span></div></li><li class="tree-item tree-doc"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"></path><path d="M14 2v6h5M8 12h7M8 16h7"></path></svg><span>PDF de MANUSCRITO FINAL <small style="font-weight:400;color:var(--text-soft)">(archivo generado desde la versión aprobada · Prompt 39)</small></span></div></li></ul>Estos archivos no se exigen al recibir la carpeta. Los nombres de las pestañas no enumeradas en el manual se comprueban en la plantilla real; no se crean ni renombran por suposición. Los materiales DE-, DP- y DL- y las historias se incorporan conforme al trabajo del autor.</div></div>
+</div><p>Así debe verse tu carpeta de trabajo <strong>LA INCUBADORA DE MI LIBRO</strong>:</p><div aria-label="Estructura de LA INCUBADORA DE MI LIBRO" class="tree"><div class="lc-title">ESTRUCTURA DE GOOGLE DRIVE · DOCUMENTOS DE TRABAJO</div><ul class="tree-root"><li class="tree-item tree-folder"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v11a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1Z"></path></svg><span>LA INCUBADORA DE MI LIBRO</span></div><ul><li class="tree-item tree-doc"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"></path><path d="M14 2v6h5M8 12h7M8 16h7"></path></svg><span>FUNDAMENTOS LITERARIOS PARA LIBROS DE NO FICCIÓN.pdf <small style="font-weight:400;color:var(--text-soft)">(PDF de consulta metodológica de la IA)</small></span></div></li><li class="tree-item tree-folder"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v11a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1Z"></path></svg><span>1. MI INFORMACIÓN</span></div><ul><li class="tree-item tree-doc"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"></path><path d="M14 2v6h5M8 12h7M8 16h7"></path></svg><span>Cuestionario N.º 1: Criterio y voz del autor</span></div></li><li class="tree-item tree-doc"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"></path><path d="M14 2v6h5M8 12h7M8 16h7"></path></svg><span>Cuestionario N.º 2: Mi lector</span></div></li><li class="tree-item tree-doc"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"></path><path d="M14 2v6h5M8 12h7M8 16h7"></path></svg><span>HISTORIAS <small style="font-weight:400;color:var(--text-soft)">(pestañas Historia N — Título, a medida que se aprueben)</small></span></div></li><li class="tree-item tree-folder"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v11a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1Z"></path></svg><span>MATERIAL PROPIO</span></div></li><li class="tree-item tree-folder"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v11a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1Z"></path></svg><span>MATERIAL EXTERNO</span></div></li><li class="tree-item tree-folder"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v11a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1Z"></path></svg><span>MATERIAL PARA EL LIBRO</span></div></li></ul></li><li class="tree-item tree-doc"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"></path><path d="M14 2v6h5M8 12h7M8 16h7"></path></svg><span>2. ADN DE MI LIBRO</span></div><ul><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>Propuesta de Valor + Tesis Central</span></div></li><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>Lector Ideal + Mapa de Conocimiento</span></div></li><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>Línea Editorial</span></div></li><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>Guía de Estilo y Voz</span></div></li><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>Protocolo de Fuentes</span></div></li><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>Mapa de Experiencias e Historias</span></div></li><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>Arquitectura de Capítulos</span></div></li><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>Prueba de Argumentación y Transferencia</span></div></li><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>Presupuesto de Extensión</span></div></li><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>Estructura Final</span></div></li><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>ANEXO DE AUDITORÍA DE CONTROL</span></div></li></ul></li><li class="tree-item tree-doc"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"></path><path d="M14 2v6h5M8 12h7M8 16h7"></path></svg><span>3. CICLO 1 <small style="font-weight:400;color:var(--text-soft)">(pestañas de capítulos según la ejecución)</small></span></div><ul><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>Fichas de Continuidad</span></div></li></ul></li><li class="tree-item tree-doc"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"></path><path d="M14 2v6h5M8 12h7M8 16h7"></path></svg><span>4. DIAGNÓSTICO DE CICLO 1</span></div></li><li class="tree-item tree-doc"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"></path><path d="M14 2v6h5M8 12h7M8 16h7"></path></svg><span>5. CICLO 2 <small style="font-weight:400;color:var(--text-soft)">(al ejecutar el Prompt 31: copia íntegra de CICLO 1 REVISADO; conserva sus pestañas)</small></span></div></li><li class="tree-item tree-doc"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"></path><path d="M14 2v6h5M8 12h7M8 16h7"></path></svg><span>6. BASE MAESTRA DE EJECUCIÓN</span></div></li><li class="tree-item tree-doc"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"></path><path d="M14 2v6h5M8 12h7M8 16h7"></path></svg><span>7. LECTURA DEL AUTOR</span></div></li><li class="tree-item tree-doc"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"></path><path d="M14 2v6h5M8 12h7M8 16h7"></path></svg><span>8. REPORTE DE INTERVENCIÓN Y PERFIL DE VICIOS</span></div></li><li class="tree-item tree-doc"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"></path><path d="M14 2v6h5M8 12h7M8 16h7"></path></svg><span>9. CIERRE EDITORIAL</span></div><ul><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>Diagnóstico Final</span></div></li><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>Correcciones por Capítulo</span></div></li><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>Auditoría de Experiencias y Terceros</span></div></li><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>Versiones Pulidas Aprobadas</span></div></li><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>Introducción</span></div></li><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>Lista de Referencias y aparato bibliográfico</span></div></li><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>Auditoría Final</span></div></li><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>Páginas Adicionales</span></div></li></ul></li><li class="tree-item tree-doc"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"></path><path d="M14 2v6h5M8 12h7M8 16h7"></path></svg><span>10. MANUSCRITO FINAL</span></div></li><li class="tree-item tree-doc"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"></path><path d="M14 2v6h5M8 12h7M8 16h7"></path></svg><span>11. PRODUCCIÓN Y PUBLICACIÓN <small style="font-weight:400;color:var(--text-soft)">(19 pestañas; se muestran las dos utilizadas por este manual)</small></span></div><ul><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>Título</span></div></li><li class="tree-item tree-tab"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 9h18M8 5v4"></path></svg><span>Posicionamiento comercial</span></div></li></ul></li><li class="tree-item tree-doc"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"></path><path d="M14 2v6h5M8 12h7M8 16h7"></path></svg><span>12. TABLA PRELIMINAR DE FUENTES <small style="font-weight:400;color:var(--text-soft)">(Google Sheets; hoja de fichado y control de verificación según el Prompt 06)</small></span></div></li></ul></li></ul><div class="tree-note"><strong>Documentos que se generan durante la ruta, en la carpeta principal</strong><ul style="margin-top:7px"><li class="tree-item tree-doc"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"></path><path d="M14 2v6h5M8 12h7M8 16h7"></path></svg><span>TABLA DE FUENTES VERIFICADAS <small style="font-weight:400;color:var(--text-soft)">(Google Sheets · Prompt 06, si corresponde)</small></span></div></li><li class="tree-item tree-doc"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"></path><path d="M14 2v6h5M8 12h7M8 16h7"></path></svg><span>TABLA DE FUENTES VERIFICADAS Y ASIGNADAS <small style="font-weight:400;color:var(--text-soft)">(Google Sheets · Prompt 18A, si corresponde)</small></span></div></li><li class="tree-item tree-doc"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"></path><path d="M14 2v6h5M8 12h7M8 16h7"></path></svg><span>CICLO 1 REVISADO <small style="font-weight:400;color:var(--text-soft)">(copia de trabajo · Prompt 28)</small></span></div></li><li class="tree-item tree-doc"><div class="tree-label"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"></path><path d="M14 2v6h5M8 12h7M8 16h7"></path></svg><span>PDF de MANUSCRITO FINAL <small style="font-weight:400;color:var(--text-soft)">(archivo generado desde la versión aprobada · Prompt 39)</small></span></div></li></ul>Estos archivos no se exigen al recibir la carpeta. El código crea las 19 pestañas de PRODUCCIÓN Y PUBLICACIÓN y las demás pestañas iniciales previstas. Las pestañas de historias y capítulos se incorporan durante la ruta. Los materiales DE-, DP- y DL- y las historias se incorporan conforme al trabajo del autor.</div></div>
 <div class="prompt-card" id="tarjeta-script-tutora" style="margin-top:18px"><div class="prompt-card-header"><span>SOLO PARA USO DE LA TUTORA</span><button class="btn-copy" onclick="cpP('ra_script_tutora_drive','ra_script_tutora_feedback')" type="button">Copiar código completo</button></div><details class="prompt-collapse"><summary><span aria-hidden="true" class="prompt-toggle-icon">▸</span><span class="prompt-show-label">Ver código completo</span><span class="prompt-hide-label">Ocultar código</span></summary><div class="prompt-text" id="ra_script_tutora_drive" style="white-space:pre-wrap!important;font-family:Consolas,monospace!important;font-size:11px!important;line-height:1.5!important">/**
  * USO EXCLUSIVO DE LA TUTORA — RUTA A
- * Genera la estructura exacta del Paso 4 mediante copia de la plantilla
- * verificada de LA INCUBADORA DE MI LIBRO.
- * 
- * INSTRUCCIÓN ÚNICA: reemplaza exclusivamente DIRECCIÓN AQUÍ
- * por la dirección de la carpeta MADRE donde alojarás la nueva carpeta.
- * 
- * Ejecuta crearIncubadoraRutaA() desde Google Apps Script.
- * No borra, mueve ni modifica los archivos de la plantilla original.
- * La tutora debe tener acceso de lectura a la plantilla y al PDF de fundamentos.
+ * Crea desde cero la estructura del Paso 4, sin plantilla externa.
+ * INSTRUCCIÓN ÚNICA: reemplaza DIRECCIÓN AQUÍ por la URL de la carpeta madre.
+ * Conserva las comillas. Ejecuta crearIncubadoraRutaA().
+ * Requiere el servicio avanzado Google Docs (Docs) habilitado.
+ * No modifica ni elimina archivos existentes.
  */
 const DIRECCION_DE_ALOJAMIENTO = 'DIRECCIÓN AQUÍ';
-
-// Plantilla verificada que contiene los Docs con sus pestañas.
-// No modificar: este identificador es una referencia técnica del programa.
-const PLANTILLA_INCUBADORA_RUTA_A = '1K1oUzHRb_MoXzIE2-GJgiExUWCTuRRTz';
-// PDF original de la Biblioteca de Fundamentos (identificado por ID, no por nombre).
 const PDF_FUNDAMENTOS_ID = '1eXo9zCKb_sqjUL7rTGLOPPFaE8ZBqtI0';
 const NOMBRE_PDF_FUNDAMENTOS = 'FUNDAMENTOS LITERARIOS PARA LIBROS DE NO FICCIÓN.pdf';
 const NOMBRE_CARPETA_INCUBADORA = 'LA INCUBADORA DE MI LIBRO';
+const CARPETAS_INFO = ['MATERIAL PROPIO', 'MATERIAL EXTERNO', 'MATERIAL PARA EL LIBRO'];
+const DOCS_INFO = ['Cuestionario N.º 1: Criterio y voz del autor', 'Cuestionario N.º 2: Mi lector', 'HISTORIAS'];
+const DOCS_RAIZ = {
+  '2. ADN DE MI LIBRO': [
+    'Propuesta de Valor + Tesis Central', 'Lector Ideal + Mapa de Conocimiento',
+    'Línea Editorial', 'Guía de Estilo y Voz', 'Protocolo de Fuentes',
+    'Mapa de Experiencias e Historias', 'Arquitectura de Capítulos',
+    'Prueba de Argumentación y Transferencia', 'Presupuesto de Extensión',
+    'Estructura Final', 'ANEXO DE AUDITORÍA DE CONTROL'
+  ],
+  '3. CICLO 1': ['Fichas de Continuidad'],
+  '4. DIAGNÓSTICO DE CICLO 1': [],
+  '5. CICLO 2': [],
+  '6. BASE MAESTRA DE EJECUCIÓN': [],
+  '7. LECTURA DEL AUTOR': [],
+  '8. REPORTE DE INTERVENCIÓN Y PERFIL DE VICIOS': [],
+  '9. CIERRE EDITORIAL': [
+    'Diagnóstico Final','Correcciones por Capítulo',
+    'Auditoría de Experiencias y Terceros','Versiones Pulidas Aprobadas',
+    'Introducción','Lista de Referencias y aparato bibliográfico',
+    'Auditoría Final','Páginas Adicionales'
+  ],
+  '10. MANUSCRITO FINAL': [],
+  '11. PRODUCCIÓN Y PUBLICACIÓN': [
+    'Título','Posicionamiento comercial','3. Estructura Interior','4. Prólogo',
+    '5. Endorsements','6. Cierre de Citas y Referencias',
+    '7. Derechos y Permisos','8. Piezas Adicionales','9. Glosario',
+    '10. ISBN, Créditos y Declaración de IA','11. Preflight',
+    '12. Maquetación','13. Índice y Paginación','14. Cubierta',
+    '15. Precio y Regalías','16. Metadatos','17. Carga y Aprobación',
+    '18. Expediente Maestro','19. Incidencias Editoriales'
+  ],
+};
+const NOMBRE_TABLA = '12. TABLA PRELIMINAR DE FUENTES';
+const HOJAS = {
+  'Fichado bibliográfico': ['Código','Tipo de fuente','Primaria o secundaria','Estado de derechos de la obra','Autores completos','Año','Título del trabajo','Título de la publicación mayor o contenedor','Volumen','Número','Páginas','Editorial','Ciudad','Edición','Traductor','DOI o URL','Fecha de consulta','Referencia completa o estado de los datos pendientes','Vínculo al archivo original','Observaciones'],
+  'Control de verificación': ['Código','Datos originales','Datos confirmados','Correcciones y justificación','Estado final','Evidencia o enlace consultado','Fecha de verificación','Primera investigación','Segunda investigación','Pendientes y limitaciones']
+};
 
 function crearIncubadoraRutaA() {
-  const destinoId = extraerIdCarpeta_(DIRECCION_DE_ALOJAMIENTO);
-  if (destinoId === PLANTILLA_INCUBADORA_RUTA_A) {
-    throw new Error('La dirección de alojamiento es la propia plantilla. Elige otra carpeta madre.');
-  }
-  const madre = DriveApp.getFolderById(destinoId);
-  const origen = DriveApp.getFolderById(PLANTILLA_INCUBADORA_RUTA_A);
-  if (origen.getName() !== NOMBRE_CARPETA_INCUBADORA) {
-    throw new Error('La carpeta de referencia no tiene el nombre esperado.');
-  }
-
-  // PREVALIDACIÓN: comprobar la plantilla y el PDF de la biblioteca antes de crear nada.
-  const pdfFundamentos = DriveApp.getFileById(PDF_FUNDAMENTOS_ID);
-  if (pdfFundamentos.getMimeType() !== MimeType.PDF ||
-      pdfFundamentos.getName() !== NOMBRE_PDF_FUNDAMENTOS) {
-    throw new Error('El archivo de fundamentos no coincide con el PDF verificado de la biblioteca.');
-  }
-  comprobarEstructura_(origen, true);
-  impedirDestinoDentroDePlantilla_(madre, origen.getId());
-
-  // Seguridad: no reutilizar ni alterar carpetas existentes con el mismo nombre.
-  const existente = madre.getFoldersByName(NOMBRE_CARPETA_INCUBADORA);
-  if (existente.hasNext()) {
-    throw new Error('La carpeta LA INCUBADORA DE MI LIBRO ya existe en el destino. ' +
-      'Para evitar mezclar documentos o duplicarlos, elige una carpeta madre sin esa carpeta.');
-  }
-
-  const destino = madre.createFolder(NOMBRE_CARPETA_INCUBADORA);
+  const lock = LockService.getScriptLock();
+  lock.waitLock(30000);
   try {
-    copiarArbol_(origen, destino);
-    // El PDF se copia de la biblioteca identificada, nunca de la plantilla anterior.
-    pdfFundamentos.makeCopy(NOMBRE_PDF_FUNDAMENTOS, destino);
-    // Este documento falta en la plantilla y debe existir vacío hasta C2.
-    asegurarDocVacio_(destino, '5. CICLO 2');
-    comprobarEstructura_(destino, false);
-  } catch (error) {
-    // No borrar el trabajo parcial automáticamente: informar su dirección para revisión.
-    Logger.log('COPIA INCOMPLETA: ' + destino.getUrl());
-    throw new Error('No se completó la estructura. Revisa la carpeta ' + destino.getUrl() +
-      '. Causa: ' + error.message);
-  }
-  Logger.log('ESTRUCTURA VERIFICADA. Carpeta creada: ' + destino.getUrl());
-  return destino.getUrl();
+    const madre = DriveApp.getFolderById(extraerIdCarpeta_(DIRECCION_DE_ALOJAMIENTO));
+    if (typeof Docs === 'undefined') throw new Error('Activa Google Docs API en Servicios antes de ejecutar.');
+    const pdf = DriveApp.getFileById(PDF_FUNDAMENTOS_ID);
+    if (pdf.getMimeType() !== MimeType.PDF) throw new Error('El archivo de fundamentos no es un PDF.');
+    if (madre.getFoldersByName(NOMBRE_CARPETA_INCUBADORA).hasNext() || madre.getFilesByName(NOMBRE_CARPETA_INCUBADORA).hasNext()) {
+      throw new Error('Ya existe LA INCUBADORA DE MI LIBRO en el destino. No se modificará.');
+    }
+    const destino = madre.createFolder(NOMBRE_CARPETA_INCUBADORA);
+    try {
+      const info = destino.createFolder('1. MI INFORMACIÓN');
+      CARPETAS_INFO.forEach(n =&gt; info.createFolder(n));
+      DOCS_INFO.forEach(n =&gt; crearDoc_(info, n, []));
+      Object.keys(DOCS_RAIZ).forEach(n =&gt; crearDoc_(destino, n, DOCS_RAIZ[n]));
+      crearTabla_(destino);
+      pdf.makeCopy(NOMBRE_PDF_FUNDAMENTOS, destino);
+      comprobarEstructura_(destino);
+    } catch (error) {
+      Logger.log('ESTRUCTURA INCOMPLETA: ' + destino.getUrl());
+      throw new Error('Revisa la carpeta parcial ' + destino.getUrl() + '. Causa: ' + error.message);
+    }
+    Logger.log('ESTRUCTURA VERIFICADA. Carpeta creada: ' + destino.getUrl());
+    return destino.getUrl();
+  } finally { lock.releaseLock(); }
 }
 
-function impedirDestinoDentroDePlantilla_(madre, plantillaId) {
-  // Impide copiar el origen dentro de sí mismo o de cualquier subcarpeta suya.
-  const vistos = {};
-  let actual = madre;
-  while (actual) {
-    const id = actual.getId();
-    if (id === plantillaId) throw new Error('El destino está dentro de la plantilla original.');
-    if (vistos[id]) break;
-    vistos[id] = true;
-    const padres = actual.getParents();
-    actual = padres.hasNext() ? padres.next() : null;
-  }
+function crearDoc_(carpeta, nombre, pestanas) {
+  const doc = DocumentApp.create(nombre);
+  const id = doc.getId();
+  doc.saveAndClose();
+  DriveApp.getFileById(id).moveTo(carpeta);
+  if (!pestanas.length) return;
+  const inicial = Docs.Documents.get(id, {includeTabsContent: true}).tabs[0].tabProperties.tabId;
+  const requests = [{updateDocumentTabProperties: {tabProperties: {tabId: inicial, title: pestanas[0]}, fields: 'title'}}];
+  pestanas.slice(1).forEach((title, i) =&gt; requests.push({addDocumentTab: {tabProperties: {title: title, index: i + 1}}}));
+  Docs.Documents.batchUpdate({requests: requests}, id);
+}
+
+function crearTabla_(carpeta) {
+  const ss = SpreadsheetApp.create(NOMBRE_TABLA);
+  DriveApp.getFileById(ss.getId()).moveTo(carpeta);
+  Object.keys(HOJAS).forEach((nombre, i) =&gt; {
+    const hoja = i === 0 ? ss.getSheets()[0].setName(nombre) : ss.insertSheet(nombre);
+    const encabezados = HOJAS[nombre];
+    if (hoja.getMaxColumns() &lt; encabezados.length) hoja.insertColumnsAfter(hoja.getMaxColumns(), encabezados.length - hoja.getMaxColumns());
+    hoja.getRange(1, 1, 1, encabezados.length).setValues([encabezados]).setFontWeight('bold');
+    hoja.setFrozenRows(1);
+  });
+  SpreadsheetApp.flush();
+}
+
+function comprobarEstructura_(root) {
+  comprobarNombresExactos_(root, ['1. MI INFORMACIÓN', ...Object.keys(DOCS_RAIZ), NOMBRE_TABLA, NOMBRE_PDF_FUNDAMENTOS]);
+  const info = buscarUnico_(root, '1. MI INFORMACIÓN', MimeType.FOLDER);
+  comprobarNombresExactos_(info, [...CARPETAS_INFO, ...DOCS_INFO]);
+  CARPETAS_INFO.forEach(n =&gt; comprobarNombresExactos_(buscarUnico_(info, n, MimeType.FOLDER), []));
+  DOCS_INFO.forEach(n =&gt; buscarUnico_(info, n, MimeType.GOOGLE_DOCS));
+  Object.keys(DOCS_RAIZ).forEach(n =&gt; {
+    const id = buscarUnico_(root, n, MimeType.GOOGLE_DOCS).getId();
+    if (DOCS_RAIZ[n].length) validarPestanas_(id, DOCS_RAIZ[n]);
+  });
+  buscarUnico_(root, NOMBRE_PDF_FUNDAMENTOS, MimeType.PDF);
+  const ss = SpreadsheetApp.openById(buscarUnico_(root, NOMBRE_TABLA, MimeType.GOOGLE_SHEETS).getId());
+  if (JSON.stringify(ss.getSheets().map(h =&gt; h.getName())) !== JSON.stringify(Object.keys(HOJAS))) throw new Error('Hojas incorrectas en la tabla preliminar.');
+  Object.keys(HOJAS).forEach(n =&gt; {
+    if (JSON.stringify(ss.getSheetByName(n).getRange(1,1,1,HOJAS[n].length).getValues()[0]) !== JSON.stringify(HOJAS[n])) throw new Error('Encabezados incorrectos: ' + n);
+  });
 }
 
 function extraerIdCarpeta_(texto) {
@@ -2346,103 +2388,6 @@ function extraerIdCarpeta_(texto) {
   if (match) return match[1];
   if (/^[\w-]{20,}$/.test(valor)) return valor;
   throw new Error('Usa un enlace válido de una carpeta de Google Drive, no de un archivo.');
-}
-
-function copiarArbol_(origen, destino) {
-  const subcarpetas = origen.getFolders();
-  while (subcarpetas.hasNext()) {
-    const sub = subcarpetas.next();
-    const iguales = destino.getFoldersByName(sub.getName());
-    const copia = iguales.hasNext() ? iguales.next() : destino.createFolder(sub.getName());
-    if (iguales.hasNext()) throw new Error('Carpeta duplicada: ' + sub.getName());
-    copiarArbol_(sub, copia);
-  }
-  const archivos = origen.getFiles();
-  while (archivos.hasNext()) {
-    const archivo = archivos.next();
-    // Omitir el PDF antiguo de la raíz de la plantilla; se usa el ID de la biblioteca.
-    if (origen.getId() === PLANTILLA_INCUBADORA_RUTA_A &amp;&amp;
-        archivo.getName() === NOMBRE_PDF_FUNDAMENTOS) continue;
-    const iguales = destino.getFilesByName(archivo.getName());
-    if (iguales.hasNext()) {
-      const existente = iguales.next();
-      if (iguales.hasNext()) throw new Error('Archivo duplicado: ' + archivo.getName());
-      if (existente.getMimeType() !== archivo.getMimeType()) {
-        throw new Error('Tipo incorrecto en destino: ' + archivo.getName());
-      }
-      continue;
-    }
-    // makeCopy preserva pestañas de Docs, hojas de Sheets y bytes del PDF.
-    archivo.makeCopy(archivo.getName(), destino);
-  }
-}
-
-function asegurarDocVacio_(carpeta, nombre) {
-  const docs = carpeta.getFilesByName(nombre);
-  if (docs.hasNext()) {
-    const archivo = docs.next();
-    if (archivo.getMimeType() !== MimeType.GOOGLE_DOCS || docs.hasNext()) {
-      throw new Error('Documento incorrecto o duplicado: ' + nombre);
-    }
-    return;
-  }
-  const doc = DocumentApp.create(nombre);
-  doc.saveAndClose();
-  DriveApp.getFileById(doc.getId()).moveTo(carpeta);
-}
-
-function comprobarEstructura_(root, permitirCiclo2Ausente) {
-  const fInfo = buscarUnico_(root, '1. MI INFORMACIÓN', MimeType.FOLDER);
-  ['MATERIAL PROPIO', 'MATERIAL EXTERNO', 'MATERIAL PARA EL LIBRO'].forEach(nombre =&gt; {
-    buscarUnico_(fInfo, nombre, MimeType.FOLDER);
-  });
-  ['Cuestionario N.º 1: Criterio y voz del autor',
-   'Cuestionario N.º 2: Mi lector', 'HISTORIAS'].forEach(nombre =&gt; {
-    buscarUnico_(fInfo, nombre, MimeType.GOOGLE_DOCS);
-  });
-
-  // En la plantilla este PDF es opcional; en la copia final es obligatorio.
-  const pdfEnCarpeta = root.getFilesByName(NOMBRE_PDF_FUNDAMENTOS);
-  if (!permitirCiclo2Ausente || pdfEnCarpeta.hasNext()) {
-    buscarUnico_(root, NOMBRE_PDF_FUNDAMENTOS, MimeType.PDF);
-  }
-  const docs = [
-    '2. ADN DE MI LIBRO','3. CICLO 1','4. DIAGNÓSTICO DE CICLO 1',
-    '6. BASE MAESTRA DE EJECUCIÓN','7. LECTURA DEL AUTOR',
-    '8. REPORTE DE INTERVENCIÓN Y PERFIL DE VICIOS','9. CIERRE EDITORIAL',
-    '10. MANUSCRITO FINAL','11. PRODUCCIÓN Y PUBLICACIÓN'
-  ];
-  const ids = {};
-  docs.forEach(nombre =&gt; { ids[nombre] = buscarUnico_(root, nombre, MimeType.GOOGLE_DOCS).getId(); });
-  if (!permitirCiclo2Ausente) buscarUnico_(root, '5. CICLO 2', MimeType.GOOGLE_DOCS);
-  buscarUnico_(root, '12. TABLA PRELIMINAR DE FUENTES', MimeType.GOOGLE_SHEETS);
-
-  validarPestanas_(ids['2. ADN DE MI LIBRO'], [
-    'Propuesta de Valor + Tesis Central', 'Lector Ideal + Mapa de Conocimiento',
-    'Línea Editorial', 'Guía de Estilo y Voz', 'Protocolo de Fuentes',
-    'Mapa de Experiencias e Historias', 'Arquitectura de Capítulos',
-    'Prueba de Argumentación y Transferencia', 'Presupuesto de Extensión',
-    'Estructura Final', 'ANEXO DE AUDITORÍA DE CONTROL'
-  ]);
-  validarPestanas_(ids['3. CICLO 1'], ['Fichas de Continuidad']);
-  validarPestanas_(ids['9. CIERRE EDITORIAL'], [
-    'Diagnóstico Final','Correcciones por Capítulo',
-    'Auditoría de Experiencias y Terceros','Versiones Pulidas Aprobadas',
-    'Introducción','Lista de Referencias y aparato bibliográfico',
-    'Auditoría Final','Páginas Adicionales'
-  ]);
-  validarPestanas_(ids['11. PRODUCCIÓN Y PUBLICACIÓN'], [
-    'Título','Posicionamiento comercial','3. Estructura Interior','4. Prólogo',
-    '5. Endorsements','6. Cierre de Citas y Referencias',
-    '7. Derechos y Permisos','8. Piezas Adicionales','9. Glosario',
-    '10. ISBN, Créditos y Declaración de IA','11. Preflight',
-    '12. Maquetación','13. Índice y Paginación','14. Cubierta',
-    '15. Precio y Regalías','16. Metadatos','17. Carga y Aprobación',
-    '18. Expediente Maestro','19. Incidencias Editoriales'
-  ]);
-  // Exactness: reject undocumented extra or missing entries in the initial tree.
-  comprobarInventarioExacto_(root, permitirCiclo2Ausente);
-  Logger.log('Carpetas, documentos, PDF, hoja de cálculo y pestañas: CONFORMES.');
 }
 
 function buscarUnico_(carpeta, nombre, tipo) {
@@ -2464,31 +2409,6 @@ function validarPestanas_(docId, esperadas) {
   }
 }
 
-function comprobarInventarioExacto_(root, permitirCiclo2Ausente) {
-  const raizEsperada = [
-    '1. MI INFORMACIÓN', '2. ADN DE MI LIBRO', '3. CICLO 1',
-    '4. DIAGNÓSTICO DE CICLO 1', '6. BASE MAESTRA DE EJECUCIÓN',
-    '7. LECTURA DEL AUTOR', '8. REPORTE DE INTERVENCIÓN Y PERFIL DE VICIOS',
-    '9. CIERRE EDITORIAL', '10. MANUSCRITO FINAL',
-    '11. PRODUCCIÓN Y PUBLICACIÓN', '12. TABLA PRELIMINAR DE FUENTES'
-  ];
-  if (!permitirCiclo2Ausente) raizEsperada.push('5. CICLO 2');
-  // En origen puede seguir estando el PDF antiguo o no existir; en destino, siempre.
-  if (!permitirCiclo2Ausente || root.getFilesByName(NOMBRE_PDF_FUNDAMENTOS).hasNext()) {
-    raizEsperada.push(NOMBRE_PDF_FUNDAMENTOS);
-  }
-  const info = buscarUnico_(root, '1. MI INFORMACIÓN', MimeType.FOLDER);
-  comprobarNombresExactos_(root, raizEsperada);
-  comprobarNombresExactos_(info, [
-    'Cuestionario N.º 1: Criterio y voz del autor',
-    'Cuestionario N.º 2: Mi lector', 'HISTORIAS',
-    'MATERIAL PROPIO', 'MATERIAL EXTERNO', 'MATERIAL PARA EL LIBRO'
-  ]);
-  ['MATERIAL PROPIO', 'MATERIAL EXTERNO', 'MATERIAL PARA EL LIBRO'].forEach(n =&gt; {
-    comprobarNombresExactos_(buscarUnico_(info, n, MimeType.FOLDER), []);
-  });
-}
-
 function comprobarNombresExactos_(folder, expected) {
   const actual = [];
   const fs = folder.getFiles();
@@ -2502,6 +2422,7 @@ function comprobarNombresExactos_(folder, expected) {
       '. Encontrado: ' + ordenar(actual).join(' | '));
   }
 }
+
 </div></details><span class="copy-feedback" id="ra_script_tutora_feedback"></span></div></div></div>
 <div class="paso" id="ra-setup-5"><div class="paso-header"><span class="paso-num">PASO 5</span><span class="paso-titulo">Vincula LA INCUBADORA DE MI LIBRO a tu Proyecto</span></div><div class="paso-body"><p>Una vez verificada la carpeta <strong>LA INCUBADORA DE MI LIBRO</strong>, copia su enlace en Google Drive y agrégalo como fuente de tu Proyecto <strong>EL PODER DE MI LIBRO</strong>:</p><div class="flujo-casos flujo-lineal"><div class="fc-parte"><div class="fc-parte-label">PARTE A · EN GOOGLE DRIVE: COPIA EL ENLACE DE LA CARPETA</div><div class="fc-node"><span class="fc-num">1</span><div class="fc-txt"><strong>Abre Google Drive y ubica la carpeta compartida</strong><span>LA INCUBADORA DE MI LIBRO</span></div></div><div class="fc-arrow"></div><div class="fc-node"><span class="fc-num">2</span><div class="fc-txt"><strong>Haz clic en los tres puntos (•••) de la carpeta</strong><span>También puedes abrir sus opciones con el botón derecho.</span></div></div><div class="fc-arrow"></div><div class="fc-node"><span class="fc-num">3</span><div class="fc-txt"><strong>Elige «Compartir» y copia el enlace de la carpeta</strong><span>Conserva ese enlace: lo pegarás en el punto 8.</span></div></div></div><div class="fc-arrow fc-arrow-enlace"><span>Llevas el enlace copiado</span></div><div class="fc-parte"><div class="fc-parte-label">PARTE B · EN CHATGPT: AÑADE LA CARPETA AL PROYECTO</div><div class="fc-node"><span class="fc-num">4</span><div class="fc-txt"><strong>Abre un nuevo chat en tu Proyecto EL PODER DE MI LIBRO</strong><span>Identifica el botón «Fuentes» que se encuentra debajo del «+».</span></div></div><div class="fc-arrow"></div><div class="fc-node"><span class="fc-num">5</span><div class="fc-txt"><strong>Abre la sección «Fuentes»</strong><span>Normalmente aparece en el espacio del Proyecto, junto a sus chats.</span></div></div><div class="fc-arrow"></div><div class="fc-node"><span class="fc-num">6</span><div class="fc-txt"><strong>Haz clic en «Añadir fuentes» o «Agregar fuente»</strong></div></div><div class="fc-arrow"></div><div class="fc-node"><span class="fc-num">7</span><div class="fc-txt"><strong>Selecciona «Google Drive»</strong><span>Si se solicita, confirma la conexión de tu cuenta de Google.</span></div></div><div class="fc-arrow"></div><div class="fc-node"><span class="fc-num">8</span><div class="fc-txt"><strong>Pega el enlace que copiaste en el punto 3</strong></div></div><div class="fc-arrow"></div><div class="fc-node fc-final"><span class="fc-num">9</span><div class="fc-txt"><strong>Confirma con «Añadir» o «Agregar»</strong><span>La carpeta quedará vinculada como fuente del Proyecto.</span></div></div></div></div><p>Antes de comenzar, pide a la IA comprobar el acceso real a la carpeta vinculada, incluidos los dos cuestionarios, HISTORIAS y el PDF vigente FUNDAMENTOS LITERARIOS PARA LIBROS DE NO FICCIÓN.pdf (incluido su CONTROL FINAL). Contrasta la respuesta con Drive; vincular la carpeta no garantiza lectura ni edición. Verifica el guardado al realizar la primera operación autorizada. Si falta acceso indispensable, solicita resolverlo con Arquitectas de Autores.</p></div></div><div class="etapa"><div class="etapa-label">Segunda Etapa</div><div class="etapa-title">Aporta la información de tu libro</div></div><div class="objetivo">Objetivo: reunir, ordenar y verificar el material que podrá utilizarse para construir tu libro.</div><div class="acopio-nota"><p>En los siguientes pasos registrarás el material que vamos a revisar para tu libro. Si no tienes fuentes ni otros documentos que aportar y solo contarás tus historias o experiencias, pasa directamente al <strong>Cuestionario N.º 1: Criterio y voz del autor</strong>.</p></div><div class="paso" id="ra-paso-07"><div class="paso-header"><span class="paso-num">PASO 1</span><div class="paso-titulo">Responde el Cuestionario N.º 1: Criterio y voz del autor</div></div><div class="paso-body">
 <ol class="lista ra-acciones-lista">
