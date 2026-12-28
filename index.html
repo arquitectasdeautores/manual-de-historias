@@ -1225,7 +1225,7 @@ ol.lista li,ul.lista li{font-size:13.5px!important;line-height:1.5!important;mar
   position: fixed;
   top: 0;
   left: 0;
-  width: 310px;
+  width: 350px;
   height: 100vh;
   overflow-y: auto;
   overflow-x: hidden;
@@ -1342,7 +1342,7 @@ ol.lista li,ul.lista li{font-size:13.5px!important;line-height:1.5!important;mar
 .main-content {
   flex: 1;
   min-width: 0;
-  margin-left: 310px;
+  margin-left: 350px;
 }
 
 /* ── STICKY HEADER ── */
@@ -1532,6 +1532,7 @@ ol.lista li,ul.lista li{font-size:13.5px!important;line-height:1.5!important;mar
 .nav-toggle-btn:hover { background: #243b73; }
 @media (max-width: 900px) {
   .sidenav {
+    width: min(350px, 100vw);
     transform: translateX(-100%);
     z-index: 41;
   }
@@ -1768,7 +1769,7 @@ body.view-ruta .ruta-view{display:block}
 @media print{.view-tabs,.tracker-route-link{display:none}}
 
 /* Cover: compensate fixed sidenav */
-.cover { margin-left: 310px; }
+.cover { margin-left: 350px; }
 /* ── Menú de navegación más compacto ── */
 .sidenav-title{font-size:12.5px;padding:10px 12px 9px;margin-bottom:10px}
 .sidenav .tracker-box{margin:0 8px 8px;padding:9px 10px 9px}
@@ -1786,8 +1787,8 @@ body.view-ruta .ruta-view{display:block}
 .sidenav .nav-section-label,.sidenav .sidenav-section-label{font-size:9.5px;margin:9px 0 2px;padding:4px 12px}
 .sidenav a{padding:3px 12px 3px 16px;gap:6px;margin-bottom:0}
 .sidenav a .cb{width:14px;height:14px;margin-top:1px;font-size:9px}
-.sidenav a b{font-size:11px;line-height:1.3}
-.sidenav a span.nav-lbl{font-size:10.5px;line-height:1.3}
+.sidenav a b{font-size:10px;line-height:1.3}
+.sidenav a span.nav-lbl{font-size:9.5px;line-height:1.3}
 @media (max-width: 900px) { .cover { margin-left: 0; } }
 
   
@@ -1881,8 +1882,8 @@ body.view-ruta .ruta-view{display:block}
 .side-tab{flex:1;border:1px solid #e3e0d5;background:#fff;color:#16274F;border-radius:6px;padding:6px 4px;font:700 11px -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;cursor:pointer}
 .side-tab.is-active{background:#16274F;border-color:#16274F;color:#fff}
 .sidenav a.cj-link{display:flex;gap:6px;align-items:flex-start;text-decoration:none;color:#333;padding:3px 12px 3px 16px}
-.sidenav a.cj-link b{font-size:11px;color:#9A7A22;min-width:16px;text-align:right}
-.sidenav a.cj-link span{font-size:11px;line-height:1.3}
+.sidenav a.cj-link b{font-size:10px;color:#9A7A22;min-width:16px;text-align:right}
+.sidenav a.cj-link span{font-size:10px;line-height:1.3}
 .sidenav a.cj-link:hover span{color:#9A7A22}
 /* ── VISTA CAJA ── */
 .cj-intro{margin:0 0 22px;scroll-margin-top:80px}
